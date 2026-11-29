@@ -1,0 +1,321 @@
+{
+  "data": "2026-11-29",
+  "publicacoes": [
+    {
+      "slug": "sc-tem-68-5-mil-obras-ativas-e-joinville-lidera-o-ranking",
+      "formato": "Ranking",
+      "titulo": "Santa Catarina tem 68,5 mil obras ativas; Joinville e Florianópolis lideram o ranking da construção",
+      "resumo": "O estado é o quinto do país em obras em andamento, segundo dados do Cadastro Nacional de Obras. A maior parte é residencial.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A maior parte das obras ativas em Santa Catarina é residencial.",
+        "id": "sc-tem-68-5-mil-obras-ativas-e-joinville-lidera-o-ranking",
+        "evitar": [
+          "pixabay:3007488"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Cidades de SC com mais obras ativas",
+        "unidade": "obras",
+        "itens": [
+          {
+            "rotulo": "Joinville",
+            "valor": 3464,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Florianópolis",
+            "valor": 2889,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Chapecó",
+            "valor": 2518,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Blumenau",
+            "valor": 2199,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Criciúma",
+            "valor": 2090,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Palhoça",
+            "valor": 1664,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Jaraguá do Sul",
+            "valor": 1613,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Lages",
+            "valor": 1359,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Araranguá",
+            "valor": 1290,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: CaptaObras, com dados do Cadastro Nacional de Obras da Receita Federal, consulta de 26/11 citada pela NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Santa Catarina tem 68.581 obras de construção ativas, segundo consulta ao CaptaObras, plataforma que reúne dados do Cadastro Nacional de Obras da Receita Federal. É o quinto estado do país com mais obras em andamento, atrás de São Paulo, Minas Gerais, Paraná e Rio Grande do Sul."
+        },
+        {
+          "h": "Joinville na frente"
+        },
+        {
+          "p": "Joinville lidera entre as cidades catarinenses, com 3.464 obras ativas, das quais 2.396 residenciais. Os bairros com mais canteiros são Vila Nova, Costa e Silva, América, Aventureiro, Glória e Saguaçu. Florianópolis vem em segundo, com 2.889 obras, seguida de Chapecó, Blumenau e Criciúma. Itajaí fecha o top 10, com 1.246."
+        },
+        {
+          "h": "O que entra na conta"
+        },
+        {
+          "p": "O levantamento divide as obras em categorias como residencial unifamiliar e multifamiliar, salas e lojas comerciais, galpões industriais, casas populares, edifícios-garagem e conjuntos habitacionais. A maior parte das obras ativas no estado é residencial."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O volume de canteiros mostra onde a demanda por moradia está puxando a construção. Cidades médias como Chapecó, Criciúma e Jaraguá do Sul aparecem lado a lado com as maiores, sinal de que o crescimento imobiliário catarinense está espalhado por todas as regiões."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: SC tem 68,5 mil obras de construção ativas; veja a lista das cidades onde o setor está mais em alta",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/canteiros-de-685-mil-obras-as-cidades-de-sc-onde-a-construcao-civil-mais-esta-em-alta/"
+        }
+      ]
+    },
+    {
+      "slug": "lagom-pereque-em-porto-belo-abre-nova-fase-com-vgv-acima-de-r-700-milhoes",
+      "formato": "Gráfico",
+      "titulo": "Lagom Perequê, em Porto Belo, abre nova fase com VGV acima de R$ 700 milhões",
+      "resumo": "A campanha comercial para a nova etapa prevê mais de R$ 10 milhões em prêmios e comissões a corretores e mira superar R$ 200 milhões em vendas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cidade litorânea. O Lagom Perequê fica em Porto Belo, no Litoral Norte catarinense.",
+        "id": "lagom-pereque-em-porto-belo-abre-nova-fase-com-vgv-acima-de-r-700-milhoes",
+        "evitar": [
+          "pixabay:72263"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Lagom Perequê em números",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "VGV do empreendimento (mais de)",
+            "valor": 700,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Meta de vendas da campanha (mais de)",
+            "valor": 200,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Prêmios e comissões (mais de)",
+            "valor": 10,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: GT Home & ABC, citada pela NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O Lagom Perequê, empreendimento da GT Home & ABC em Porto Belo, no Litoral Norte catarinense, abriu uma nova fase com valor geral de vendas (VGV) superior a R$ 700 milhões. Para acompanhar a etapa, as empresas lançaram uma campanha comercial que mira superar R$ 200 milhões em vendas."
+        },
+        {
+          "h": "Prêmios para corretores"
+        },
+        {
+          "p": "A campanha, voltada a corretores e imobiliárias parceiras, soma mais de R$ 10 milhões entre prêmios e comissões, além de 12 viagens para acompanhar corridas de Fórmula 1 em diferentes países."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Campanhas agressivas de vendas e VGV dessa escala mostram a confiança das incorporadoras na demanda por imóveis em Porto Belo. Para o comprador, é um momento de comparar condições de pagamento, prazo de entrega e histórico das empresas antes de fechar negócio."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: imobiliária oferece viagens para a Fórmula 1 e mais de R$ 10 milhões para atrair corretores em SC",
+          "url": "https://www.nsctotal.com.br/colunista/renato-igor/imobiliaria-oferece-viagens-para-a-formula-1-e-mais-de-r-10-milhoes-para-atrair-corretores-em-sc"
+        }
+      ]
+    },
+    {
+      "slug": "sc-e-piaui-terao-rota-de-cabotagem-direta-a-partir-de-2027",
+      "formato": "Notícia",
+      "titulo": "Santa Catarina e Piauí terão rota de cabotagem direta a partir de 2027, com frete até 30% mais barato",
+      "resumo": "A linha mensal está sendo estruturada pela operadora catarinense SC Portos e pela Investe Piauí. Hoje, 90% das cargas de SC para o Piauí vão por rodovia.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de terminal portuário. A nova rota deve levar contêineres e carga a granel entre os portos catarinenses e o Piauí.",
+        "id": "sc-e-piaui-terao-rota-de-cabotagem-direta-a-partir-de-2027"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Economia no frete",
+            "valor": "20% a 30%",
+            "detalhe": "com cabotagem, em relação à rodovia"
+          },
+          {
+            "rotulo": "Cargas que vão por rodovia hoje",
+            "valor": "90%",
+            "detalhe": "de SC para o Piauí"
+          },
+          {
+            "rotulo": "Início previsto",
+            "valor": "2027",
+            "detalhe": "com frequência mensal"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A operadora portuária catarinense SC Portos e a Investe Piauí, empresa de investimentos do governo piauiense, estão estruturando uma linha de cabotagem mensal entre Santa Catarina e o novo Porto Piauí, também chamado de Porto Luís Correia. A previsão é que a rota comece a operar em 2027, com contêineres e cargas a granel."
+        },
+        {
+          "h": "Frete mais barato"
+        },
+        {
+          "p": "Hoje, 90% das cargas catarinenses enviadas ao Piauí seguem por rodovia. A cabotagem, transporte marítimo entre portos do mesmo país, permite economia de 20% a 30% no custo total do frete. O principal produto é o arroz parboilizado do Sul do estado, mas também seguem para lá revestimentos cerâmicos, frango, suíno, produtos metalmecânicos, louças e papelão."
+        },
+        {
+          "h": "Subsídio no primeiro ano"
+        },
+        {
+          "p": "O governo do Piauí vai subsidiar a operação no primeiro ano para que a linha ganhe escala. O projeto foi apresentado a empresários catarinenses na quinta-feira (26), em Itajaí. A SC Portos atua nos portos de Itajaí, São Francisco do Sul e Imbituba."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novas rotas marítimas ampliam o mercado da indústria catarinense no Nordeste e reforçam o papel dos portos do estado. Mais movimento portuário sustenta empregos e a demanda por galpões, escritórios e moradia em cidades como Itajaí e Navegantes."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Santa Catarina e Piauí terão conexão direta pelo mar, rota de cabotagem é planejada para iniciar em 2027",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/santa-catarina-e-piaui-terao-conexao-direta-pelo-mar-rota-de-cabotagem-e-planejada-para-iniciar-em-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "italiana-gambini-inaugura-fabrica-em-joinville",
+      "formato": "Notícia",
+      "titulo": "Italiana Gambini inaugura em Joinville sua única fábrica no Brasil e mira a América Latina",
+      "resumo": "A unidade de 2,5 mil m² no Perini Business Park vai atender fabricantes de papel tissue, com assistência técnica e peças para toda a região.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A fábrica da Gambini em Joinville vai produzir e dar suporte a máquinas para papel tissue.",
+        "id": "italiana-gambini-inaugura-fabrica-em-joinville",
+        "evitar": [
+          "pixabay:258786"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "2,5 mil m²",
+        "legenda": "de área construída na primeira e única unidade da Gambini no Brasil, em Joinville"
+      },
+      "corpo": [
+        {
+          "p": "A fabricante italiana de máquinas industriais Gambini iniciou as operações de sua unidade brasileira no Perini Business Park, em Joinville, no Norte catarinense. A fábrica tem 2,5 mil m² de área construída e marca a entrada direta da empresa no mercado brasileiro e sul-americano."
+        },
+        {
+          "h": "Foco no papel tissue"
+        },
+        {
+          "p": "A empresa fornece máquinas para fabricantes de papel tissue, usado em papel higiênico, toalhas de papel e guardanapos. Além da produção, a unidade de Joinville, a única do grupo no Brasil, vai oferecer assistência técnica, peças e suporte a clientes de toda a América Latina."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de multinacionais reforça a demanda por galpões e condomínios logísticos na região, além de gerar empregos qualificados que sustentam o mercado residencial da cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: empresa italiana inaugura fábrica em Joinville e amplia mercado de máquinas industriais",
+          "url": "https://www.nsctotal.com.br/economia/multinacional-italiana-inaugura-fabrica-em-joinville-e-amplia-mercado-de-maquinas-industriais"
+        }
+      ]
+    },
+    {
+      "slug": "49-educacao-de-florianopolis-ja-acelerou-5-mil-startups-e-tem-fundador-premiado",
+      "formato": "Em números",
+      "titulo": "49 educação, de Florianópolis, já acelerou 5 mil startups, e fundador é eleito investidor do ano no Sul",
+      "resumo": "As startups aceleradas somam valuation de R$ 2 bilhões. Leandro Piazza recebeu o prêmio Investidor de Startups da Região Sul no Startup Awards 2026.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A 49 educação atua na aceleração de startups desde 2020, em Florianópolis.",
+        "id": "49-educacao-de-florianopolis-ja-acelerou-5-mil-startups-e-tem-fundador-premiado",
+        "evitar": [
+          "pixabay:593296"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Startups aceleradas",
+            "valor": "5 mil",
+            "detalhe": "desde 2020"
+          },
+          {
+            "rotulo": "Valuation somado",
+            "valor": "R$ 2 bilhões",
+            "detalhe": "das startups aceleradas"
+          },
+          {
+            "rotulo": "Negócios com investimento",
+            "valor": "350",
+            "detalhe": "mais de, com aportes intermediados"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O empresário Leandro Piazza, fundador e CEO da 49 educação, recebeu o prêmio Investidor de Startups da Região Sul no Startup Awards 2026, principal premiação do setor no país, organizada pela Associação Brasileira de Startups. A empresa, criada em Florianópolis em 2020, já acelerou 5 mil startups."
+        },
+        {
+          "h": "R$ 2 bilhões em valuation"
+        },
+        {
+          "p": "As startups aceleradas pela 49 educação somam hoje valuation de R$ 2 bilhões, e a empresa intermediou investimentos para mais de 350 negócios. Em dezembro de 2024, lançou a 49 Ventures, que conecta startups a fundos de investimento e empreendedores experientes."
+        },
+        {
+          "h": "Parcerias"
+        },
+        {
+          "p": "Além de formar empreendedores, a empresa opera programas de inovação para grandes empresas, governos e instituições, como Senai, Sebrae e Ministério do Turismo, entre eles o Prêmio Sebrae Startups."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O reconhecimento nacional reforça Florianópolis como um dos principais polos de startups do país. Um ecossistema de inovação ativo atrai profissionais qualificados e capital, o que sustenta a demanda por imóveis residenciais e corporativos na Capital."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: fundador de empresa que já acelerou 5 mil startups, empresário de SC é premiado",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/fundador-de-empresa-que-ja-acelerou-5-mil-startups-empresario-de-sc-e-premiado"
+        }
+      ]
+    }
+  ]
+}
