@@ -1,0 +1,290 @@
+{
+  "data": "2026-11-30",
+  "publicacoes": [
+    {
+      "slug": "itajai-valoriza-54-em-dolar-em-cinco-anos-e-supera-sao-paulo",
+      "formato": "Gráfico",
+      "titulo": "Metro quadrado em Itajaí valoriza 54,4% em dólar em cinco anos, quatro vezes mais que em São Paulo",
+      "resumo": "Itapema e Balneário Camboriú também subiram mais de 50% em termos reais na moeda americana. As quatro cidades do litoral, com Florianópolis, já têm m² médio acima do paulistano.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Itajaí teve valorização do m² em dólar quatro vezes maior que a de São Paulo em cinco anos.",
+        "id": "itajai-valoriza-54-em-dolar-em-cinco-anos-e-supera-sao-paulo"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Valorização real do m² em dólar, out/2021 a out/2026",
+        "unidade": "% em dólar",
+        "itens": [
+          {
+            "rotulo": "Itajaí",
+            "valor": 54.4,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "São Paulo",
+            "valor": 12.5,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: levantamento citado pelo ND Mais, com base no preço médio anunciado do m², descontada a inflação dos Estados Unidos."
+      },
+      "corpo": [
+        {
+          "p": "O preço médio anunciado do metro quadrado em Itajaí subiu 54,4% em dólar entre outubro de 2021 e outubro de 2026, já descontada a inflação dos Estados Unidos. No mesmo período, a alta em São Paulo foi de 12,5%. Itapema e Balneário Camboriú também registraram valorização real superior a 50% na moeda americana."
+        },
+        {
+          "h": "Litoral passou a capital paulista"
+        },
+        {
+          "p": "Há cinco anos, Itajaí, Itapema, Balneário Camboriú e Florianópolis tinham o m² mais barato que o de São Paulo. Hoje, as quatro cidades têm preço médio acima do paulistano. Em reais, o m² em Itajaí avançou 74,4% no período; em dólar nominal, 88,4%, também puxado pela valorização do real."
+        },
+        {
+          "h": "Menos metros por dólar"
+        },
+        {
+          "p": "Em outubro de 2021, US$ 200 mil compravam cerca de 143 m² em Itajaí. Hoje, o mesmo valor compra 76 m², uma redução de 47% na metragem. Mesmo corrigindo o valor pela inflação americana do período, de cerca de 22%, o comprador levaria 35% menos espaço na cidade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Quem comprou no litoral catarinense há cinco anos viu o patrimônio crescer bem acima do mercado paulista, inclusive em moeda forte. Para quem entra agora, a possibilidade de combinar segunda residência com renda de locação de temporada é parte importante da conta de retorno."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Litoral Norte de Santa Catarina valoriza até 54,4% em dólar e supera mercado imobiliário de São Paulo",
+          "url": "https://ndmais.com.br/economia/litoral-norte-de-santa-catarina-valoriza-ate-544-em-dolar-e-supera-mercado-imobiliario-de-sao-paulo/"
+        }
+      ]
+    },
+    {
+      "slug": "porto-belo-tera-avenida-pele-com-acesso-ao-porto-belo-lagos-e-complexo-neymar",
+      "formato": "Notícia",
+      "titulo": "Porto Belo terá Avenida Pelé, com acesso ao bairro planejado Porto Belo Lagos e a complexo de R$ 250 milhões de Neymar",
+      "resumo": "A via, feita em parceria público-privada, deve ser liberada no início de 2027 e oferece entrada na cidade sem passar pelo pedágio. O Porto Belo Lagos tem quase 1 milhão de m².",
+      "foto": {
+        "legenda": "Imagem ilustrativa de quadras esportivas. O Ecossistema Neymar Jr. prevê quadras de padel, de areia e um campo de futebol oficial.",
+        "id": "porto-belo-tera-avenida-pele-com-acesso-ao-porto-belo-lagos-e-complexo-neymar",
+        "evitar": [
+          "pixabay:6612340"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Porto Belo Lagos",
+            "valor": "994 mil m²",
+            "detalhe": "lançamento oficial previsto para 2027"
+          },
+          {
+            "rotulo": "Ecossistema Neymar Jr.",
+            "valor": "R$ 250 milhões",
+            "detalhe": "entrega prevista entre 2026 e 2027"
+          },
+          {
+            "rotulo": "Avenida Pelé",
+            "valor": "Início de 2027",
+            "detalhe": "previsão de liberação ao tráfego"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "Porto Belo, no Litoral Norte catarinense, terá a Avenida Edson Arantes do Nascimento, em homenagem a Pelé. A via está em fase final de sinalização e deve ser liberada no início de 2027. É fruto de uma parceria entre a prefeitura e a JTA Empreendimentos."
+        },
+        {
+          "h": "Acesso a nova centralidade"
+        },
+        {
+          "p": "A avenida será o principal acesso ao Porto Belo Lagos, empreendimento de 994 mil m² que pretende criar uma nova centralidade urbana, com áreas residenciais, esportivas, de lazer e comerciais, e lançamento oficial previsto para 2027. A via também liga a região do Sertão de Santa Luzia e oferece uma entrada na cidade sem pedágio."
+        },
+        {
+          "h": "Complexo esportivo"
+        },
+        {
+          "p": "Dentro do projeto está o Ecossistema Neymar Jr., complexo idealizado com o jogador, com investimento previsto de R$ 250 milhões. Terá sete quadras de padel, seis quadras de areia, campo de futebol oficial, centro de treinamento profissional e um clube temático. A entrega está prevista entre 2026 e 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Bairros planejados com infraestrutura viária pronta e âncoras de lazer costumam valorizar o entorno ainda na fase de implantação. Uma nova entrada na cidade, sem pedágio, também melhora a acessibilidade de toda a região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: praia de SC terá avenida em homenagem a Pelé com acesso a megaprojeto de R$ 250 milhões de Neymar",
+          "url": "https://ndmais.com.br/infraestrutura/praia-de-sc-tera-avenida-em-homenagem-a-pele-com-acesso-a-megaprojeto-de-r-250-milhoes-de-neymar-e-alternativa-ao-pedagio/"
+        }
+      ]
+    },
+    {
+      "slug": "oeste-de-sc-tem-duas-das-quatro-maiores-regioes-produtoras-de-leite-do-pais",
+      "formato": "Gráfico",
+      "titulo": "Oeste catarinense tem duas das quatro maiores regiões produtoras de leite do Brasil",
+      "resumo": "São Miguel do Oeste é a segunda do país, com 856,8 milhões de litros em 2025, e Chapecó, a quarta. Juntas, respondem por quase metade do leite do estado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Santa Catarina é o quarto maior produtor de leite do Brasil.",
+        "id": "oeste-de-sc-tem-duas-das-quatro-maiores-regioes-produtoras-de-leite-do-pais"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Produção de leite em 2025",
+        "unidade": "milhões de litros",
+        "itens": [
+          {
+            "rotulo": "Microrregião de São Miguel do Oeste (2ª do país)",
+            "valor": 856.8,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Microrregião de Chapecó (4ª do país)",
+            "valor": 720.2,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Centro de Inteligência do Leite da Embrapa, com dados do IBGE, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Duas microrregiões do Oeste de Santa Catarina estão entre as quatro maiores produtoras de leite do Brasil, segundo dados de 2025 do Centro de Inteligência do Leite da Embrapa, com base no IBGE. São Miguel do Oeste ocupa a segunda posição nacional, e Chapecó, a quarta."
+        },
+        {
+          "h": "Quase metade do leite catarinense"
+        },
+        {
+          "p": "Juntas, as duas regiões produziram cerca de 1,57 bilhão de litros, quase 46% dos 3,43 bilhões de litros do estado. São Miguel do Oeste chegou a 856,8 milhões de litros, alta de 29,3% em dez anos, com 194,2 milhões de litros a mais que em 2015. Chapecó produziu 720,2 milhões de litros."
+        },
+        {
+          "h": "Sul na liderança"
+        },
+        {
+          "p": "Santa Catarina é o quarto maior produtor de leite do país. A Região Sul retomou a liderança nacional, com 34% de todo o leite produzido, e média de 4.290 litros por vaca ao ano. Os três estados do Sul superaram a marca de 4 mil litros por vaca."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A força do agronegócio sustenta a economia das cidades médias do Oeste, como Chapecó e São Miguel do Oeste. Renda rural estável se traduz em comércio ativo e demanda por imóveis urbanos nessas regiões."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: SC coloca duas regiões entre as quatro maiores produtoras de leite do Brasil com 1,57 bilhão de litros",
+          "url": "https://ndmais.com.br/economia/agronegocios/sc-coloca-duas-regioes-entre-as-quatro-maiores-produtoras-de-leite-do-brasil-com-157-bilhao-de-litros/"
+        }
+      ]
+    },
+    {
+      "slug": "duplicacao-da-br-280-entre-a-br-101-e-guaramirim-chega-a-97",
+      "formato": "Notícia",
+      "titulo": "Duplicação da BR-280 entre a BR-101 e Guaramirim chega a 97%, com entrega prevista até o fim de 2026",
+      "resumo": "O lote de 13,2 km já tem 10,2 km de pista dupla liberados. Faltam a ponte sobre o Rio Piraí e dois viadutos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de construção de viaduto. A duplicação da BR-280 tem ponte e dois viadutos em obras.",
+        "id": "duplicacao-da-br-280-entre-a-br-101-e-guaramirim-chega-a-97",
+        "evitar": [
+          "pixabay:5274077"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "97%",
+        "legenda": "das obras concluídas no Lote 2.1 da BR-280, com investimento de R$ 281,6 milhões"
+      },
+      "corpo": [
+        {
+          "p": "A duplicação da BR-280 no Lote 2.1, entre a BR-101 e Guaramirim, no Norte catarinense, chegou a 97% de execução, segundo o DNIT. O trecho tem 13,2 km, e 10,2 km de pista dupla já estão liberados para os motoristas."
+        },
+        {
+          "h": "O que falta"
+        },
+        {
+          "p": "Seguem em construção a ponte sobre o Rio Piraí, em Araquari, e os viadutos Poço Grande e Dibrape, em Guaramirim, com conclusão prevista até o fim de 2026. Já foram entregues a ponte sobre o Rio Corticeirinha, o viaduto Caixa D'Água e uma passarela para pedestres."
+        },
+        {
+          "h": "Investimento"
+        },
+        {
+          "p": "O lote faz parte do Novo PAC, com investimento de R$ 281,6 milhões. A duplicação completa da rodovia inclui ainda o trecho entre São Francisco do Sul e a BR-101 e o contorno de Guaramirim e Jaraguá do Sul."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A BR-280 é o principal acesso ao Porto de São Francisco do Sul e liga polos industriais como Jaraguá do Sul. Rodovia duplicada reduz tempo de viagem e custo logístico, o que valoriza terrenos, galpões e imóveis ao longo do corredor."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: lote da megaduplicação da BR-280 em SC chega a 97%",
+          "url": "https://ndmais.com.br/infraestrutura/megaduplicacao-da-br-280-sc-chega-97/"
+        }
+      ]
+    },
+    {
+      "slug": "sc-350-sera-restaurada-em-concreto-com-investimento-de-r-84-7-milhoes",
+      "formato": "Em números",
+      "titulo": "SC-350, no Meio-Oeste, será restaurada em concreto com R$ 84,7 milhões; rodovias estaduais boas ou ótimas vão de 26% a 95%",
+      "resumo": "O consórcio vencedor vai recuperar 25,6 km entre Lebon Régis e a BR-116. A obra faz parte do programa Estrada Boa, com mais de R$ 5 bilhões em investimentos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rodovia rural. A SC-350 é rota de escoamento de madeira, papel e produtos agrícolas do Meio-Oeste.",
+        "id": "sc-350-sera-restaurada-em-concreto-com-investimento-de-r-84-7-milhoes",
+        "evitar": [
+          "pixabay:4488462"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Investimento na SC-350",
+            "valor": "R$ 84,7 milhões",
+            "detalhe": "25,6 km em pavimento de concreto"
+          },
+          {
+            "rotulo": "Rodovias estaduais boas ou ótimas",
+            "valor": "95%",
+            "detalhe": "eram 26% há menos de três anos"
+          },
+          {
+            "rotulo": "Programa Estrada Boa",
+            "valor": "R$ 5 bilhões",
+            "detalhe": "mais de, em mais de 3,5 mil km"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O governo de Santa Catarina definiu o consórcio que vai restaurar a SC-350 entre Lebon Régis e a BR-116, em Santa Cecília, no Meio-Oeste. Serão 25,6 km com pavimento rígido de concreto, com investimento de R$ 84,7 milhões e prazo de até 18 meses após a ordem de serviço."
+        },
+        {
+          "h": "Concreto para carga pesada"
+        },
+        {
+          "p": "A obra prevê uma camada de 21 cm de concreto sobre o pavimento atual, novos bueiros e galerias, melhorias em trevos e acessos e duas pontes, sobre os rios Bonito e Passa Dois. O concreto tem maior vida útil e menor custo de manutenção que o asfalto, solução já usada nas serras do Faxinal e do Corvo Branco."
+        },
+        {
+          "h": "Programa Estrada Boa"
+        },
+        {
+          "p": "A SC-350 é rota de escoamento de madeira, papel e produtos agrícolas. A obra integra o programa Estrada Boa, que soma mais de R$ 5 bilhões e mais de 3,5 mil km de rodovias. Segundo o governo, em menos de três anos a fatia de rodovias estaduais consideradas boas ou ótimas passou de 26% para 95%."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Estradas em bom estado reduzem custos de frete e aproximam o interior dos portos e centros consumidores. A melhora da malha estadual torna cidades médias mais atrativas para indústrias, logística e moradia."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Governo de Santa Catarina: definida empresa que vai executar obra em concreto de R$ 84,7 milhões",
+          "url": "https://noticias.sc.gov.br/definida-empresa-que-vai-executar-obra-em-concreto-de-r-847-milhoes-em-santa-catarina/"
+        }
+      ]
+    }
+  ]
+}
