@@ -1,0 +1,294 @@
+{
+  "data": "2026-12-01",
+  "publicacoes": [
+    {
+      "slug": "sc-gera-74-6-mil-empregos-formais-em-2026-e-cresce-acima-da-media-do-pais",
+      "formato": "Gráfico",
+      "titulo": "Santa Catarina gera 74,6 mil empregos formais em 2026 e amplia o estoque acima da média do país",
+      "resumo": "O estoque de empregos com carteira cresceu 2,90% no estado, contra 2,68% no Brasil. Joinville, Itajaí e Navegantes lideram as contratações.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Santa Catarina tem o sexto maior saldo de empregos formais do país em 2026.",
+        "id": "sc-gera-74-6-mil-empregos-formais-em-2026-e-cresce-acima-da-media-do-pais",
+        "evitar": [
+          "pixabay:593296"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Crescimento do estoque de empregos formais, jan a out/2026",
+        "itens": [
+          {
+            "rotulo": "Santa Catarina",
+            "valor": 2.9,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Brasil",
+            "valor": 2.68,
+            "tom": "br"
+          }
+        ],
+        "nota": "Fonte: Novo Caged (MTE), via Secretaria de Estado do Planejamento."
+      },
+      "corpo": [
+        {
+          "p": "Santa Catarina abriu 74.686 vagas de emprego formal entre janeiro e outubro de 2026, segundo o Novo Caged, divulgado pelo Ministério do Trabalho. É o sexto maior saldo do país. O estoque de empregos com carteira cresceu 2,90% no estado, acima da média nacional de 2,68% e dos vizinhos Paraná (2,50%) e Rio Grande do Sul (1,18%)."
+        },
+        {
+          "h": "Onde estão as vagas"
+        },
+        {
+          "p": "Joinville lidera, com 7.925 novos postos, seguida de Itajaí (4.686), Navegantes (3.567), São José (3.468) e Chapecó (3.366). Brusque, Blumenau, Palhoça, Santo Amaro da Imperatriz e Florianópolis completam a lista das dez cidades com mais de 2 mil vagas no ano."
+        },
+        {
+          "h": "Serviços e indústria"
+        },
+        {
+          "p": "Os serviços responderam por 36.478 vagas, com destaque para informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas. A indústria somou 26.249 postos, puxada pela fabricação de alimentos e de veículos. As mulheres ocuparam 54,2% das novas vagas. Em outubro, o estado teve saldo positivo, enquanto Paraná e Rio Grande do Sul fecharam vagas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Emprego formal em alta significa mais renda e mais crédito imobiliário aprovado. A presença de Itajaí, Navegantes, São José e Palhoça no topo do ranking mostra que o crescimento está concentrado em cidades com forte demanda por moradia."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Governo de Santa Catarina: Santa Catarina gera 74,6 mil novos empregos formais de janeiro a outubro de 2026",
+          "url": "https://noticias.sc.gov.br/santa-catarina-gera-746-mil-novos-empregos-formais-de-janeiro-a-outubro-de-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "vila-gale-recebe-licencas-para-hotel-de-r-180-milhoes-no-sapiens-parque",
+      "formato": "Notícia",
+      "titulo": "Hotel Vila Galé de R$ 180 milhões no Sapiens Parque, em Florianópolis, recebe licenças e deve iniciar obras em fevereiro",
+      "resumo": "Primeiro hotel da rede portuguesa em Santa Catarina terá 270 apartamentos no Norte da Ilha. A prefeitura também liberou o alvará de construção.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de quarto de hotel. O hotel da Vila Galé no Sapiens Parque terá 270 apartamentos.",
+        "id": "vila-gale-recebe-licencas-para-hotel-de-r-180-milhoes-no-sapiens-parque",
+        "evitar": [
+          "pixabay:6862159"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Investimento",
+            "valor": "R$ 180 milhões",
+            "detalhe": "primeiro hotel da rede em SC"
+          },
+          {
+            "rotulo": "Apartamentos",
+            "valor": "270",
+            "detalhe": "no Norte da Ilha"
+          },
+          {
+            "rotulo": "Empresas no Sapiens Parque",
+            "valor": "150",
+            "detalhe": "eram 60 em 2023"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O hotel da rede portuguesa Vila Galé no Sapiens Parque, no Norte da Ilha, em Florianópolis, recebeu do Instituto do Meio Ambiente (IMA) a licença ambiental de instalação e a autorização de supressão de vegetação. A prefeitura confirmou a liberação do alvará de construção. O empreendimento prevê investimento de R$ 180 milhões e 270 apartamentos."
+        },
+        {
+          "h": "Máquinas em fevereiro"
+        },
+        {
+          "p": "Com as licenças, o Sapiens Parque pode iniciar as obras de infraestrutura para o hotel. O fundador e presidente da Vila Galé, Jorge Rebelo de Almeida, afirmou que os primeiros maquinários devem chegar ao terreno em fevereiro de 2027. Será o primeiro hotel da rede em Santa Catarina."
+        },
+        {
+          "h": "Parque em expansão"
+        },
+        {
+          "p": "Segundo o governo do estado, o número de empresas instaladas no Sapiens Parque passou de 60 para 150 desde 2023, e o estado investiu mais de R$ 50 milhões em infraestrutura no parque nesse período."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de uma rede hoteleira internacional ao Norte da Ilha reforça a região como polo de turismo e negócios. Mais empresas e hotéis no Sapiens tendem a aquecer a demanda por imóveis em bairros vizinhos como Canasvieiras, Cachoeira do Bom Jesus e Ingleses."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Governo de Santa Catarina: entregues licenças ambientais para obras de infraestrutura de hotel no Sapiens Parque",
+          "url": "https://noticias.sc.gov.br/governo-do-estado-entrega-licencas-ambientais-para-obras-de-infraestrutura-de-hotel-no-sapiens-parque/"
+        }
+      ]
+    },
+    {
+      "slug": "itajai-apresenta-programa-para-viabilizar-5-mil-moradias-populares-e-r-1-5-bilhao",
+      "formato": "Análise",
+      "titulo": "Itajaí apresenta programa para viabilizar 5 mil moradias populares e atrair R$ 1,5 bilhão em investimentos privados",
+      "resumo": "O projeto de lei prevê subsídio municipal para a entrada do financiamento e regras para estimular construtoras a voltar ao Minha Casa, Minha Vida na cidade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de conjunto residencial. O programa de Itajaí pretende viabilizar até 5 mil moradias populares em cinco anos.",
+        "id": "itajai-apresenta-programa-para-viabilizar-5-mil-moradias-populares-e-r-1-5-bilha",
+        "evitar": [
+          "pixabay:1664262"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Moradias previstas",
+            "valor": "5 mil",
+            "detalhe": "em cinco anos"
+          },
+          {
+            "rotulo": "Investimento privado",
+            "valor": "R$ 1,5 bilhão",
+            "detalhe": "estimativa inicial"
+          },
+          {
+            "rotulo": "Empregos",
+            "valor": "33 mil",
+            "detalhe": "mais de, diretos e indiretos"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de Itajaí entregou à Câmara de Vereadores o projeto de lei que cria o Programa Municipal de Habitação de Interesse Social. A proposta tem potencial para viabilizar até 5 mil moradias populares em cinco anos e atrair R$ 1,5 bilhão em investimentos privados, com estimativa de mais de 33 mil empregos diretos e indiretos."
+        },
+        {
+          "h": "Como vai funcionar"
+        },
+        {
+          "p": "A principal medida é um subsídio municipal para ajudar famílias a pagar a entrada do financiamento, uma das maiores barreiras para quem já tem acesso ao crédito. O programa também cria diretrizes urbanísticas para tornar viável a construção de empreendimentos do Minha Casa, Minha Vida, faixa que está há cinco anos sem novos projetos na cidade."
+        },
+        {
+          "h": "Parceria com empresas"
+        },
+        {
+          "p": "A proposta foi baseada em um diagnóstico habitacional financiado pelo Instituto Mais Itajaí, que reúne mais de 60 empresas locais. Agora, o texto será analisado pelos vereadores."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Itajaí é hoje um dos mercados imobiliários mais valorizados do litoral. Um programa que destrava o segmento econômico abre espaço para incorporadoras diversificarem portfólio e amplia a oferta para a mão de obra que sustenta o porto e a indústria da cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: cidade rica de SC ganha projeto de R$ 1,5 bilhão para construir 5 mil moradias populares",
+          "url": "https://ndmais.com.br/infraestrutura/cidade-rica-de-sc-ganha-projeto-de-r-15-bilhao-para-construir-5-mil-moradias-populares/"
+        }
+      ]
+    },
+    {
+      "slug": "area-de-r-50-milhoes-do-beto-carrero-world-ganha-premio-de-criatividade-nos-eua",
+      "formato": "Notícia",
+      "titulo": "Área de R$ 50 milhões do Beto Carrero World ganha prêmio de criatividade em Orlando",
+      "resumo": "A Vila da Galinha Pintadinha, primeira área inteiramente infantil do parque em Penha, levou o troféu Ouro da Associação Brasileira de Parques e Atrações.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de carrossel. A Vila da Galinha Pintadinha ocupa 3 mil m² no Beto Carrero World, em Penha.",
+        "id": "area-de-r-50-milhoes-do-beto-carrero-world-ganha-premio-de-criatividade-nos-eua"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 50 milhões",
+        "legenda": "investidos na Vila da Galinha Pintadinha, área de 3 mil m² inaugurada em 2026"
+      },
+      "corpo": [
+        {
+          "p": "A Vila da Galinha Pintadinha, área temática de R$ 50 milhões do Beto Carrero World, em Penha, conquistou o troféu Ouro na categoria Criatividade da 6ª edição do Prêmio Maurício de Sousa, concedido pela Associação Brasileira de Parques e Atrações (Adibra). A cerimônia foi em 17 de novembro, em Orlando, nos Estados Unidos."
+        },
+        {
+          "h": "Primeira área só para crianças"
+        },
+        {
+          "p": "Inaugurado em 2026, o espaço tem 3 mil m² e é a primeira área temática inteiramente infantil do parque. Foi projetado pela canadense Forrec e é fruto de uma parceria de sete anos com a Bromélia Produções, dona da personagem, que soma mais de 60 bilhões de visualizações no mundo."
+        },
+        {
+          "h": "As atrações"
+        },
+        {
+          "p": "A área reúne espetáculos musicais com cenários 360° e painéis de LED, ambientes interativos, encontros com personagens, alimentação, loja e espaços abertos de convivência."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Investimentos contínuos no parque mantêm Penha e o Litoral Norte no roteiro das famílias o ano todo. A demanda gerada pelo parque sustenta hotéis, pousadas e imóveis de temporada na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: nova área temática de R$ 50 milhões do Beto Carrero World conquista prêmio de criatividade nos Estados Unidos",
+          "url": "https://ndmais.com.br/turismo/nova-area-tematica-de-r-50-milhoes-do-beto-carrero-world-conquista-premio-de-criatividade-nos-estados-unidos/"
+        }
+      ]
+    },
+    {
+      "slug": "aeroporto-da-serra-catarinense-cresce-33-em-passageiros-no-primeiro-ano-da-gol",
+      "formato": "Gráfico",
+      "titulo": "Aeroporto da Serra Catarinense cresce 33,2% em passageiros no primeiro ano de voos da GOL",
+      "resumo": "O terminal de Correia Pinto movimentou 27.801 passageiros. Os aviões maiores elevaram a oferta de assentos em 43,2%.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Os voos entre Correia Pinto e Congonhas usam aviões de 186 lugares.",
+        "id": "aeroporto-da-serra-catarinense-cresce-33-em-passageiros-no-primeiro-ano-da-gol"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Capacidade das aeronaves na rota para São Paulo",
+        "unidade": "lugares",
+        "itens": [
+          {
+            "rotulo": "Aeronave anterior",
+            "valor": 72,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Boeing 737 atual",
+            "valor": 186,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Média de passageiros por voo hoje",
+            "valor": 119,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Secretaria de Portos, Aeroportos e Ferrovias de SC."
+      },
+      "corpo": [
+        {
+          "p": "O Aeroporto da Serra Catarinense, em Correia Pinto, teve alta de 33,2% na movimentação de passageiros no primeiro ano de operação da GOL, iniciada em novembro de 2025. Foram 27.801 passageiros entre embarques e desembarques, segundo a Secretaria de Portos, Aeroportos e Ferrovias do estado."
+        },
+        {
+          "h": "Aviões maiores"
+        },
+        {
+          "p": "Os voos para Congonhas, em São Paulo, usam Boeing 737 de 186 lugares. A média foi de 119 passageiros por voo, acima dos 72 assentos da aeronave que operava antes. A oferta de assentos cresceu 43,2%, e a taxa de ocupação subiu 25% em 12 meses, chegando a 79,5% em novembro."
+        },
+        {
+          "h": "Terminal reformado"
+        },
+        {
+          "p": "O aeroporto ficou fechado entre março e novembro de 2025 para a reforma do terminal, com investimento de R$ 3,3 milhões. Além da rota para São Paulo, recebe voos regionais do programa VOA + SC para Florianópolis e São Miguel do Oeste."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Ligação aérea direta com São Paulo aproxima a Serra Catarinense de turistas e empresários. Para destinos de inverno como Lages, Urubici e São Joaquim, mais assentos disponíveis significam mais visitantes e demanda por hospedagem e imóveis de temporada."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Governo de Santa Catarina: Aeroporto da Serra Catarinense registra crescimento de 33,2% na movimentação de passageiros",
+          "url": "https://noticias.sc.gov.br/aeroporto-da-serra-catarinense-registra-crescimento-de-332-na-movimentacao-de-passageiros-no-primeiro-ano-de-operacao-da-gol/"
+        }
+      ]
+    }
+  ]
+}

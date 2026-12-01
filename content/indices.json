@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-01",
   "indices": [
     {
       "id": "selic",
@@ -112,11 +112,6 @@
   },
   "agenda": [
     {
-      "data": "2026-11-30",
-      "evento": "Boletim Focus (expectativas do mercado)",
-      "orgao": "Banco Central"
-    },
-    {
       "data": "2026-12-09",
       "evento": "Decisão da Selic, última reunião do ano",
       "orgao": "Copom"
@@ -125,17 +120,17 @@
   "ticker": [
     {
       "nome": "Dólar",
-      "valor": "R$ 5,52",
-      "var": "-3,97%",
-      "dir": "baixa",
-      "ref": "fechamento 27/11"
+      "valor": "R$ 5,57",
+      "var": "+1,00%",
+      "dir": "alta",
+      "ref": "fechamento 30/11"
     },
     {
       "nome": "Ibovespa",
-      "valor": "176.573 pts",
-      "var": "-0,13%",
-      "dir": "baixa",
-      "ref": "fechamento 27/11"
+      "valor": "178.348 pts",
+      "var": "+1,01%",
+      "dir": "alta",
+      "ref": "fechamento 30/11"
     },
     {
       "nome": "Selic",
@@ -192,6 +187,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 27/11/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 30/11/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }
