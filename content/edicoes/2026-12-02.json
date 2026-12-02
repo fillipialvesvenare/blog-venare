@@ -1,0 +1,307 @@
+{
+  "data": "2026-12-02",
+  "publicacoes": [
+    {
+      "slug": "the-ocean-race-2027-deve-movimentar-r-270-milhoes-em-itajai",
+      "formato": "Gráfico",
+      "titulo": "The Ocean Race 2027 deve movimentar R$ 270 milhões em Itajaí, única parada da regata na América Latina",
+      "resumo": "A Vila da Regata, com entrada gratuita, funcionará de 31 de março a 18 de abril e deve receber até 500 mil visitantes. Em 2023, o impacto foi de R$ 195,6 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Itajaí recebe a The Ocean Race entre 31 de março e 18 de abril de 2027.",
+        "id": "the-ocean-race-2027-deve-movimentar-r-270-milhoes-em-itajai"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Impacto econômico da The Ocean Race em Itajaí",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Edição de 2023",
+            "valor": 195.6,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Projeção para 2027",
+            "valor": 270,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Prefeitura de Itajaí, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Itajaí será a única parada da América Latina na The Ocean Race 2027, a maior regata de volta ao mundo. A prefeitura projeta movimentação de R$ 270 milhões em comércio, indústria, hotelaria e serviços com a edição, acima dos R$ 195,6 milhões registrados em 2023. A expectativa é de 420 mil visitantes, podendo chegar a 500 mil."
+        },
+        {
+          "h": "Vila gratuita por 19 dias"
+        },
+        {
+          "p": "A Vila da Regata será montada no Centreventos Governador Luiz Henrique da Silveira e ficará aberta ao público de 31 de março a 18 de abril de 2027, com entrada gratuita. O lançamento oficial, nesta quarta-feira (2), apresenta a identidade visual da edição, a cerveja oficial criada por cinco cervejarias da cidade e uma atração especial anunciada pela família Schurmann."
+        },
+        {
+          "h": "Educação oceânica"
+        },
+        {
+          "p": "A preparação inclui o Programa de Aprendizado The Ocean Race Itajaí 2027, que formou professores da rede municipal em cultura oceânica."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um evento internacional em abril, fora do pico do verão, prolonga a temporada de ocupação no Litoral Norte. Para quem tem imóveis de locação em Itajaí, Balneário Camboriú e Navegantes, é uma janela extra de demanda e de visibilidade da região no exterior."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: The Ocean Race retorna a Itajaí e deve atrair 500 mil visitantes e movimentar R$ 270 milhões",
+          "url": "https://ndmais.com.br/esportes/outros-esportes/com-vila-gratuita-por-19-dias-the-ocean-race-maior-regata-de-volta-ao-mundo-retorna-a-itajai-e-deve-atrair-500-mil-visitantes-e-movimentar-r-270-milhoes/"
+        }
+      ]
+    },
+    {
+      "slug": "banco-mundial-assina-financiamento-e-brt-eletrico-vai-ligar-11-cidades-do-litoral-norte",
+      "formato": "Análise",
+      "titulo": "Banco Mundial assina US$ 90 milhões e BRT elétrico de R$ 667 milhões vai ligar 11 cidades do Litoral Norte",
+      "resumo": "O Promobis prevê ônibus elétricos com estações de alto padrão, três ramais entre Balneário Piçarras e Bombinhas e o túnel subaquático entre Itajaí e Navegantes.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de interior de ônibus. O BRT do Litoral Norte prevê ônibus elétricos e estações com padrão de conforto elevado.",
+        "id": "banco-mundial-assina-financiamento-e-brt-eletrico-vai-ligar-11-cidades-do-litora",
+        "evitar": [
+          "pixabay:8936971"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Investimento total",
+            "valor": "R$ 667 milhões",
+            "detalhe": "cerca de US$ 120 milhões"
+          },
+          {
+            "rotulo": "Municípios ligados",
+            "valor": "11",
+            "detalhe": "de Balneário Piçarras a Bombinhas"
+          },
+          {
+            "rotulo": "BC ao aeroporto de Navegantes",
+            "valor": "30 a 40 min",
+            "detalhe": "em linha expressa, segundo estimativa inicial"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O financiamento de US$ 90 milhões do Banco Mundial para o Programa de Mobilidade Integrada Sustentável da Amfri (Promobis) foi assinado. Com investimento total de cerca de US$ 120 milhões, ou R$ 667 milhões, o programa prevê um BRT regional com ônibus elétricos, obras de integração urbana em Balneário Camboriú e Camboriú e o túnel subaquático entre Itajaí e Navegantes."
+        },
+        {
+          "h": "Três ramais"
+        },
+        {
+          "p": "O sistema deve ligar Balneário Camboriú, Balneário Piçarras, Bombinhas, Camboriú, Ilhota, Itajaí, Itapema, Luiz Alves, Navegantes, Penha e Porto Belo. O ramal Central, entre Camboriú, Balneário Camboriú, Itajaí e Navegantes, deve concentrar cerca de 80% das viagens. Os outros dois seguem ao Norte, até Balneário Piçarras, e ao Sul, até Bombinhas. Haverá linhas expressas e paradoras."
+        },
+        {
+          "h": "Estações de alto padrão"
+        },
+        {
+          "p": "As estações devem ter conforto inspirado em metrôs japoneses e salas VIP de aeroportos, para atrair quem hoje usa carro. Estão previstos um terminal em Navegantes ligado ao aeroporto e outro entre Camboriú e Balneário Camboriú, junto à BR-101. Uma viagem expressa de Balneário Camboriú ao aeroporto deve levar de 30 a 40 minutos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Transporte de massa costuma valorizar os imóveis próximos às estações. Com o traçado inicial passando por avenidas como a das Flores e a do Estado, em Balneário Camboriú, e a Osvaldo Reis, em Itajaí, vale acompanhar a definição final das paradas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: ônibus rápido com estações premium vai ligar praias de SC em megaprojeto de R$ 667 milhões com túnel subaquático",
+          "url": "https://ndmais.com.br/transportes/onibus-rapido-com-estacoes-premium-vai-ligar-praias-de-sc-em-megaprojeto-de-r-667-milhoes-com-tunel-subaquatico/"
+        }
+      ]
+    },
+    {
+      "slug": "voos-regionais-voa-sc-fazem-vendas-de-passagens-crescer-162",
+      "formato": "Ranking",
+      "titulo": "Voos regionais do VOA + SC fazem vendas de passagens crescerem 162%; Joaçaba lidera a ocupação",
+      "resumo": "No primeiro mês, 398 passageiros voaram em 103 voos entre nove aeroportos do interior e Florianópolis. A ocupação média foi de 44,5%.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. O VOA + SC liga nove cidades do interior a Florianópolis.",
+        "id": "voos-regionais-voa-sc-fazem-vendas-de-passagens-crescer-162"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Ocupação dos voos regionais em novembro",
+        "unidade": "% de ocupação",
+        "itens": [
+          {
+            "rotulo": "Joaçaba",
+            "valor": 75.4,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Correia Pinto",
+            "valor": 63.3,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Caçador",
+            "valor": 57.6,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Criciúma",
+            "valor": 42.2,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "São Miguel do Oeste",
+            "valor": 38.8,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Joinville",
+            "valor": 32.1,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Secretaria de Portos, Aeroportos e Ferrovias de SC, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "As vendas de passagens dos voos regionais em Santa Catarina cresceram 162% depois do início do programa VOA + SC, em 3 de novembro, segundo a Azul Conecta, que opera as rotas. No primeiro mês, foram 398 passageiros em 103 voos, com ocupação média de 44,5%."
+        },
+        {
+          "h": "Joaçaba na frente"
+        },
+        {
+          "p": "Joaçaba, no Meio-Oeste, teve a maior ocupação entre os nove aeroportos atendidos, com 75,4% dos assentos preenchidos e 95 passageiros em 14 voos para Florianópolis, num trajeto de cerca de 1h30. Na sequência vieram Correia Pinto (63,3%) e Caçador (57,6%)."
+        },
+        {
+          "h": "Preços tabelados"
+        },
+        {
+          "p": "As passagens têm valor tabelado e não variam conforme a procura. O governo do estado vai usar a demanda do primeiro mês para avaliar ajustes na malha, e outras cidades já manifestaram interesse em receber voos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Ligação aérea rápida com a Capital aproxima o interior de negócios e turismo. Para cidades médias do Meio-Oeste e do Oeste, mais conectividade tende a atrair empresas e profissionais, com reflexo na demanda por imóveis."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: vendas de passagens aéreas em voos regionais disparam 162% e podem impulsionar novas rotas em SC",
+          "url": "https://ndmais.com.br/transportes/vendas-de-passagens-aereas-em-voos-regionais-disparam-162-e-podem-impulsionar-novas-rotas-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "ponte-anemonas-em-joinville-chega-a-80-e-deve-ficar-pronta-em-20-de-dezembro",
+      "formato": "Notícia",
+      "titulo": "Ponte Anêmonas, de R$ 25,9 milhões, chega a 80% em Joinville e deve ficar pronta em 20 de dezembro",
+      "resumo": "Com 198 metros sobre o Rio Itaum-Açu, a ponte vai ligar os bairros Fátima e Guanabara e terá ciclovias nos dois lados.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de construção de ponte. A Ponte Anêmonas terá duas pistas, calçadas e ciclovias.",
+        "id": "ponte-anemonas-em-joinville-chega-a-80-e-deve-ficar-pronta-em-20-de-dezembro",
+        "evitar": [
+          "pixabay:1803504"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "80%",
+        "legenda": "da obra da Ponte Anêmonas concluída, com entrega prevista para 20 de dezembro"
+      },
+      "corpo": [
+        {
+          "p": "A Ponte Anêmonas, que vai ligar os bairros Fátima e Guanabara, na zona Sul de Joinville, chegou a 80% de execução física e tem conclusão prevista para 20 de dezembro. A obra, de R$ 25,9 milhões, é financiada pelo Banco Interamericano de Desenvolvimento (BID), pelo projeto Viva Cidade 2."
+        },
+        {
+          "h": "A estrutura"
+        },
+        {
+          "p": "A ponte terá 198 metros de extensão, dos quais 182,36 metros sobre o Rio Itaum-Açu, e 14 metros de largura, com duas pistas para veículos, calçadas e ciclovias nos dois lados. Depois do concreto, serão instalados guarda-corpos, barreiras de proteção e iluminação."
+        },
+        {
+          "h": "Menos congestionamento"
+        },
+        {
+          "p": "A nova ligação entre as ruas Anêmonas e Esteves Júnior cria uma alternativa de trajeto para desafogar o trânsito na região. A prefeitura prevê ainda vagas de estacionamento nas vias próximas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novas ligações viárias encurtam deslocamentos e tornam bairros mais acessíveis. Imóveis no entorno de obras de mobilidade tendem a ganhar atratividade quando a estrutura entra em operação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: ponte de quase 200 metros e R$ 25,9 milhões chega a 80% da obra em Joinville",
+          "url": "https://ndmais.com.br/infraestrutura/ponte-anemonas-joinville-obra-data-conclusao/"
+        }
+      ]
+    },
+    {
+      "slug": "celta-primeira-incubadora-tecnologica-do-brasil-completa-40-anos-em-florianopolis",
+      "formato": "Em números",
+      "titulo": "Primeira incubadora tecnológica do Brasil completa 40 anos em Florianópolis, com 142 empresas graduadas",
+      "resumo": "O Celta, da Fundação Certi, tem taxa de sobrevivência de 95% entre suas startups. As 28 empresas incubadas hoje projetam faturar R$ 70 milhões em 2026.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. O Celta apoia empresas de base tecnológica em Florianópolis desde 1986.",
+        "id": "celta-primeira-incubadora-tecnologica-do-brasil-completa-40-anos-em-florianopoli"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Empresas graduadas",
+            "valor": "142",
+            "detalhe": "desde 1986"
+          },
+          {
+            "rotulo": "Taxa de sobrevivência",
+            "valor": "95%",
+            "detalhe": "das startups apoiadas"
+          },
+          {
+            "rotulo": "Faturamento das incubadas",
+            "valor": "R$ 70 milhões",
+            "detalhe": "projeção para 2026, com 28 empresas"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O Celta, incubadora da Fundação Certi em Florianópolis e primeira incubadora tecnológica do Brasil, completou 40 anos. Desde 1986, graduou 142 empresas, com taxa de sobrevivência de 95% entre as startups apoiadas. Passaram por lá negócios como Reivax, Audaces, Nanovetores e Global Drones."
+        },
+        {
+          "h": "Incubadas hoje"
+        },
+        {
+          "p": "As 28 empresas atualmente incubadas projetam faturamento conjunto de R$ 70 milhões em 2026, e as graduadas esperam crescer 30% sobre o ano anterior. Os negócios atuais atuam em indústria, saúde, saneamento e sustentabilidade, como motores elétricos, próteses de membros superiores e valorização de resíduos industriais."
+        },
+        {
+          "h": "Premiados"
+        },
+        {
+          "p": "Na celebração, a incubadora premiou a Verus, de soluções para agronegócio e indústria, e a Predialize, de gestão para a construção civil, além de homenagear empresas que marcaram sua história, como a Agriness."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Quatro décadas de empresas de tecnologia formadas na Capital ajudam a explicar a força do ecossistema de inovação de Florianópolis. Esse polo atrai profissionais de alta renda e sustenta a demanda por imóveis residenciais e corporativos na cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: primeira incubadora tecnológica do Brasil completa 40 anos com 142 empresas graduadas",
+          "url": "https://economiasc.com/2026/12/01/primeira-incubadora-tecnologica-do-brasil-completa-40-anos-com-142-empresas-graduadas/"
+        }
+      ]
+    }
+  ]
+}
