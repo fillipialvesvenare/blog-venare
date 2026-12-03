@@ -1,0 +1,295 @@
+{
+  "data": "2026-12-03",
+  "publicacoes": [
+    {
+      "slug": "fabrica-da-bmw-em-araquari-chega-a-60-mil-suvs-x1-produzidos",
+      "formato": "Gráfico",
+      "titulo": "Fábrica da BMW em Araquari chega a 60 mil SUVs X1 produzidos, e o modelo lidera as vendas da marca em 2026",
+      "resumo": "A unidade catarinense, que já soma 125 mil veículos fabricados, produz o X1 desde 2014. Foram 3.949 unidades emplacadas de janeiro a outubro.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de linha de montagem de veículos. A fábrica da BMW em Araquari já produziu 125 mil veículos.",
+        "id": "fabrica-da-bmw-em-araquari-chega-a-60-mil-suvs-x1-produzidos",
+        "evitar": [
+          "pixabay:2612056"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Produção da fábrica de Araquari",
+        "unidade": "mil veículos",
+        "itens": [
+          {
+            "rotulo": "Total produzido na fábrica",
+            "valor": 125,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Só do SUV X1",
+            "valor": 60,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: BMW Group Brasil, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A fábrica do BMW Group em Araquari, no Norte catarinense, alcançou a marca de 60 mil unidades do SUV X1 produzidas. Fabricado na cidade desde 2014, o modelo está na terceira geração e é o líder de vendas da marca no acumulado de 2026, com 3.949 unidades emplacadas entre janeiro e outubro."
+        },
+        {
+          "h": "125 mil veículos"
+        },
+        {
+          "p": "A unidade de Araquari já soma 125 mil veículos fabricados. O X1 foi o segundo modelo a entrar na linha de produção, depois do Série 3, e hoje é produzido em três versões, todas com motor 2.0 turbo de 204 cavalos."
+        },
+        {
+          "h": "Premiado"
+        },
+        {
+          "p": "Neste ano, o X1 venceu a categoria SUV premium do prêmio Qual Comprar, da revista Autoesporte, que avalia equipamentos e custos de manutenção, garantia e revenda."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma fábrica de alto valor agregado em operação contínua há mais de uma década sustenta empregos qualificados e uma cadeia de fornecedores no eixo Joinville–Araquari. É um dos motores da demanda por imóveis residenciais e galpões na região Norte do estado."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: BMW chega a 60 mil SUVs produzidos em fábrica de SC após 12 anos",
+          "url": "https://ndmais.com.br/economia/negocios/bmw-60-mil-suvs-fabrica-araquari/"
+        }
+      ]
+    },
+    {
+      "slug": "engie-recebe-licenca-para-linha-de-transmissao-de-r-1-25-bilhao-em-sc",
+      "formato": "Gráfico",
+      "titulo": "ENGIE recebe licença para linha de transmissão de R$ 1,25 bilhão que vai cruzar 13 cidades catarinenses",
+      "resumo": "O trecho de 251 km entre Abdon Batista e Curitiba faz parte do Projeto Graúna, que soma 740 km de linhas e deve gerar 1,5 mil empregos durante as obras.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de torre de transmissão. A nova linha vai reforçar o transporte de energia entre Santa Catarina e o Paraná.",
+        "id": "engie-recebe-licenca-para-linha-de-transmissao-de-r-1-25-bilhao-em-sc",
+        "evitar": [
+          "pixabay:5175396"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Projeto Graúna, extensão das linhas",
+        "unidade": "km",
+        "itens": [
+          {
+            "rotulo": "Projeto completo (4 estados)",
+            "valor": 740,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Trecho licenciado (SC e PR)",
+            "valor": 251,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Só nas 5 cidades do Norte de SC",
+            "valor": 84.52,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: ENGIE e IMA, citados pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Instituto do Meio Ambiente de Santa Catarina (IMA) concedeu à ENGIE Brasil a licença de instalação de uma linha de transmissão de 251 km entre as subestações Abdon Batista, em SC, e Curitiba Oeste, no Paraná. O trecho integra o Projeto Graúna, com investimento estimado em R$ 1,25 bilhão."
+        },
+        {
+          "h": "Por onde passa"
+        },
+        {
+          "p": "Em Santa Catarina, a linha cruza Mafra, Major Vieira, Monte Castelo, Papanduva, Três Barras, Abdon Batista, Brunópolis, Curitibanos, Fraiburgo, Frei Rogério, Lebon Régis, Santa Cecília e Vargem. Só nas cinco cidades do Norte serão 84,52 km e 174 torres metálicas. No total, o projeto vai alcançar 21 municípios catarinenses."
+        },
+        {
+          "h": "Obras e empregos"
+        },
+        {
+          "p": "A construção deve durar 21 meses e gerar cerca de 1,5 mil empregos temporários. O Projeto Graúna prevê cerca de 740 km de linhas entre São Paulo, Minas Gerais, Paraná e Santa Catarina, para ampliar a segurança do Sistema Interligado Nacional."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Capacidade de transmissão é pré-requisito para novas indústrias e data centers. O reforço da rede no Meio-Oeste e no Planalto Norte melhora as condições para investimentos produtivos nessas regiões."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: megaobra de energia de R$ 1,25 bilhão recebe licença em SC e prevê 1,5 mil empregos em 21 cidades",
+          "url": "https://ndmais.com.br/infraestrutura/megaobra-energia-engie-125-bilhao-licenca-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-tera-nova-estacao-de-tratamento-de-agua-de-r-181-milhoes",
+      "formato": "Notícia",
+      "titulo": "Joinville define consórcio para nova estação de tratamento de água de R$ 181,4 milhões, que vai atender 170 mil moradores",
+      "resumo": "A ETA Piraí Sul, financiada pelo BID, terá capacidade de 750 litros por segundo e será a terceira unidade de produção de água da cidade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A ETA Piraí Sul vai dividir o abastecimento de Joinville com as estações Cubatão e Piraí.",
+        "id": "joinville-tera-nova-estacao-de-tratamento-de-agua-de-r-181-milhoes"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Investimento",
+            "valor": "R$ 181,4 milhões",
+            "detalhe": "com financiamento do BID"
+          },
+          {
+            "rotulo": "Capacidade",
+            "valor": "750 l/s",
+            "detalhe": "capacidade inicial de tratamento"
+          },
+          {
+            "rotulo": "Moradores atendidos",
+            "valor": "170 mil",
+            "detalhe": "aproximadamente"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O Consórcio ZAC, formado pelas empresas Zambrano, Archel e CMR4, venceu a licitação internacional para construir a Estação de Tratamento de Água (ETA) Piraí Sul, em Joinville. O investimento previsto é de R$ 181,4 milhões, com financiamento do Banco Interamericano de Desenvolvimento (BID)."
+        },
+        {
+          "h": "Terceira estação da cidade"
+        },
+        {
+          "p": "A nova unidade, no bairro Nova Brasília, vai captar água do trecho Sul do rio Piraí, com capacidade inicial de 750 litros por segundo, e deve atender cerca de 170 mil moradores. Hoje, o abastecimento depende das ETAs Cubatão, responsável por 78%, e Piraí, por 22%."
+        },
+        {
+          "h": "Próximos passos"
+        },
+        {
+          "p": "O contrato inclui projetos básico e executivo, obra e pré-operação do sistema. A próxima etapa é a assinatura do contrato e o início da elaboração dos projetos. Segundo a Águas de Joinville, a nova estação dará mais flexibilidade ao abastecimento."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Capacidade de abastecimento é condição para o crescimento urbano. Em uma cidade que lidera a geração de empregos no estado, a nova estação abre espaço para a expansão de bairros residenciais na zona atendida."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: nova estação de tratamento de água de R$ 181,4 milhões avança em Joinville",
+          "url": "https://ndmais.com.br/infraestrutura/nova-estacao-tratamento-agua-181-milhoes-joinville/"
+        }
+      ]
+    },
+    {
+      "slug": "meia-praia-em-itapema-troca-predios-antigos-por-novo-empreendimento-de-alto-padrao",
+      "formato": "Análise",
+      "titulo": "Meia Praia, em Itapema, troca condomínio antigo por novo empreendimento, sinal da renovação urbana da orla",
+      "resumo": "Três blocos de apartamentos estão sendo demolidos perto da rua Nereu Ramos para dar lugar a um novo projeto imobiliário. Itapema já liderou o ranking de valorização do FipeZAP.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Itapema já ocupou o primeiro lugar no Índice FipeZAP de venda residencial.",
+        "id": "meia-praia-em-itapema-troca-predios-antigos-por-novo-empreendimento-de-alto-padr"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "3 blocos",
+        "legenda": "de um condomínio residencial em demolição na Meia Praia para dar lugar a novo empreendimento"
+      },
+      "corpo": [
+        {
+          "p": "Um condomínio residencial formado por três blocos de apartamentos está sendo demolido na Meia Praia, em Itapema, nas proximidades da rua Nereu Ramos, para dar lugar a um novo empreendimento imobiliário. A demolição foi registrada em vídeos publicados em 13 de novembro e 1º de dezembro por um corretor que acompanha o mercado da cidade e de Porto Belo."
+        },
+        {
+          "h": "Prédios antigos dão lugar a novos padrões"
+        },
+        {
+          "p": "Segundo o corretor, edifícios que fizeram parte da história da cidade estão abrindo espaço para projetos com propostas e padrões diferentes. O movimento chama atenção pela dimensão das estruturas que estão sendo derrubadas."
+        },
+        {
+          "h": "Cidade entre as mais valorizadas"
+        },
+        {
+          "p": "Itapema figura entre as cidades mais valorizadas do país e já ocupou o primeiro lugar no Índice FipeZAP de venda residencial."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Quando terrenos bem localizados ficam escassos, a substituição de prédios antigos por novos empreendimentos é sinal de mercado maduro e de terreno valorizado. Para quem tem imóvel antigo em área nobre da orla, o valor do terreno pode superar o da construção."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: prédios inteiros vêm abaixo em bairro famoso de praia supervalorizada de SC para dar lugar a novo empreendimento de luxo",
+          "url": "https://ndmais.com.br/economia/negocios/predios-inteiros-vem-abaixo-em-bairro-famoso-de-praia-supervalorizada-de-sc-para-dar-lugar-a-novo-empreendimento-de-luxo/"
+        }
+      ]
+    },
+    {
+      "slug": "rota-das-aguas-em-gaspar-espera-350-mil-turistas-no-verao",
+      "formato": "Notícia",
+      "titulo": "Rota das Águas, em Gaspar, maior roteiro de parques aquáticos de SC, espera 350 mil turistas no verão",
+      "resumo": "Sete parques e recantos naturais entre o Belchior e o Arraial D'Ouro funcionam de novembro a março. Um deles foi eleito o melhor parque aquático do Sul no TripAdvisor.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de toboáguas. Os parques da Rota das Águas, em Gaspar, abrem na temporada de verão.",
+        "id": "rota-das-aguas-em-gaspar-espera-350-mil-turistas-no-verao",
+        "evitar": [
+          "pixabay:1867692"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Turistas esperados",
+            "valor": "350 mil",
+            "detalhe": "na temporada de verão"
+          },
+          {
+            "rotulo": "Parques e recantos",
+            "valor": "7",
+            "detalhe": "entre o Belchior e o Arraial D'Ouro"
+          },
+          {
+            "rotulo": "Temporada",
+            "valor": "Nov a mar",
+            "detalhe": "período de funcionamento dos parques"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Rota das Águas, em Gaspar, no Vale do Itajaí, espera receber cerca de 350 mil turistas durante a temporada de verão, segundo a Secretaria de Desenvolvimento Econômico, Renda e Turismo do município. A cidade concentra o maior número de parques aquáticos do estado."
+        },
+        {
+          "h": "Sete atrações"
+        },
+        {
+          "p": "O roteiro reúne sete parques e recantos naturais entre o distrito do Belchior e o bairro Arraial D'Ouro, com piscinas, toboáguas e cascatas naturais em meio ao verde. Entre eles está o Parque Aquático Cascanéia, eleito o melhor do Sul do Brasil e o 5º melhor do país no TripAdvisor."
+        },
+        {
+          "h": "Visitantes do Mercosul"
+        },
+        {
+          "p": "Segundo a prefeitura, os parques recebem turistas de várias regiões de Santa Catarina, de outros estados e de países do Mercosul. Funcionam apenas na temporada de verão, de novembro a março, e alguns oferecem hospedagem."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O turismo de verão no Vale do Itajaí vai além do litoral. Destinos de lazer próximos de Blumenau e do Litoral Norte ampliam a demanda por pousadas, sítios e imóveis de temporada no interior."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: maior rota de parques aquáticos de SC espera atrair 350 mil turistas no verão",
+          "url": "https://ndmais.com.br/turismo/maior-rota-de-parques-aquaticos-de-sc-espera-atrair-onda-de-350-mil-turistas-e-movimentar-a-economia-no-verao/"
+        }
+      ]
+    }
+  ]
+}
