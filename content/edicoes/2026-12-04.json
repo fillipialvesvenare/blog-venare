@@ -1,0 +1,284 @@
+{
+  "data": "2026-12-04",
+  "publicacoes": [
+    {
+      "slug": "porto-belo-tera-praia-artificial-de-r-500-milhoes-em-projeto-de-vgv-de-r-20-bilhoes",
+      "formato": "Análise",
+      "titulo": "Porto Belo terá praia artificial de R$ 500 milhões em projeto com VGV de R$ 20 bilhões",
+      "resumo": "O All Resort Club Residence prevê a maior piscina de ondas do Brasil, golfe iluminado e o primeiro centro de tênis Rafa Nadal da América do Sul. As fases vão até 2040.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de surfe. A praia artificial do All Resort Club terá piscina de ondas com ondas de até 2 metros.",
+        "id": "porto-belo-tera-praia-artificial-de-r-500-milhoes-em-projeto-de-vgv-de-r-20-bilh",
+        "evitar": [
+          "pixabay:4671748"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Principais equipamentos do projeto",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Praia artificial com piscina de ondas",
+            "valor": 500,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Porto Belo Golf (já em operação)",
+            "valor": 400,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: All Wert Empreendimentos e Sort Investimentos, citados pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A All Wert Empreendimentos desenvolve em Porto Belo, no Litoral Norte catarinense, o All Resort Club Residence, projeto com valor geral de vendas (VGV) estimado em R$ 20 bilhões. Haverá apartamentos de até R$ 20 milhões, lotes de 400 m² a 1.200 m² e unidades verticais de até 931 m². As fases devem ser concluídas até 2040."
+        },
+        {
+          "h": "Praia artificial e golfe"
+        },
+        {
+          "p": "A praia artificial, com investimento previsto de R$ 500 milhões, terá 1 km de faixa de areia e piscina de ondas com tecnologia Wavegarden, apresentada como a maior do Brasil, com ondas de até 2 metros. O Porto Belo Golf, já em operação, é apontado como o primeiro campo de golfe iluminado da América Latina, com investimento de R$ 400 milhões e expansão prevista de 9 para 18 buracos."
+        },
+        {
+          "h": "Uma nova cidade"
+        },
+        {
+          "p": "O projeto terá ainda o primeiro Rafa Nadal Tennis Center da América do Sul, com 17 quadras, além de mais de 25 quadras esportivas, spas, hotel, shopping de serviços e parque linear. Segundo a Sort Investimentos, a área equivale a cerca de 70% do território de Balneário Camboriú. Na vizinha Itajaí, a escola internacional Saint Claire Academy começa a receber alunos em 2027, voltada ao mesmo público."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Projetos de escala bilionária e voltados ao topo da pirâmide reforçam o Litoral Norte como destino de alta renda. Para o investidor, o efeito tende a se espalhar pelo entorno, com valorização de terrenos e imóveis em Porto Belo, Itapema e Bombinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Porto Belo terá praia artificial de R$ 500 milhões",
+          "url": "https://ndmais.com.br/economia/negocios/porto-belo-sc-praia-artificial/"
+        }
+      ]
+    },
+    {
+      "slug": "mansao-mais-cara-a-venda-em-florianopolis-custa-r-59-milhoes-em-jurere",
+      "formato": "Gráfico",
+      "titulo": "Mansão mais cara à venda em Florianópolis custa R$ 59 milhões em Jurerê Internacional, com m² três vezes acima da média do bairro",
+      "resumo": "A casa de 964 m² de frente para o mar sai a R$ 61.265 por m², 207% acima da mediana de casas em Jurerê, segundo levantamento de corretor.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de casa com piscina e vista para o mar. A mansão anunciada fica em Jurerê Internacional.",
+        "id": "mansao-mais-cara-a-venda-em-florianopolis-custa-r-59-milhoes-em-jurere"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço do m² em Jurerê Internacional",
+        "unidade": "R$ por m²",
+        "itens": [
+          {
+            "rotulo": "Mansão à venda",
+            "valor": 61265,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Mediana de casas no bairro",
+            "valor": 19967,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: levantamento do corretor Vinicius Domingues, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Uma residência de frente para o mar em Jurerê Internacional, no Norte da Ilha, anunciada por R$ 58.998.000, é a mansão mais cara à venda em Florianópolis. Com 964 m², o imóvel na Rua dos Fidalgos sai a R$ 61.265 por metro quadrado, 207% acima da mediana de casas no bairro, de R$ 19.967 por m², segundo levantamento do corretor Vinicius Domingues."
+        },
+        {
+          "h": "O imóvel"
+        },
+        {
+          "p": "O projeto é da arquiteta Mariana Maran, do escritório Oka Arquitetura. A casa tem quatro suítes com closet e banheira de hidromassagem, banheiros revestidos em pedra ônix com iluminação embutida, cozinha planejada com eletrodomésticos italianos e piscina com vista para o mar."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Anúncios nesse patamar mostram até onde vai o teto de preço em Florianópolis. Para quem investe em imóveis de alto padrão, a diferença entre a mediana do bairro e os imóveis de frente para o mar indica o prêmio pago pela localização na orla."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: à venda por R$ 59 milhões e de frente para o mar, veja a mansão mais cara de Florianópolis por dentro",
+          "url": "https://ndmais.com.br/arquitetura-e-decoracao/a-venda-por-r-59-milhoes-e-de-frente-para-o-mar-veja-a-mansao-mais-cara-de-florianopolis-por-dentro/"
+        }
+      ]
+    },
+    {
+      "slug": "fazzenda-park-resort-em-gaspar-fatura-r-50-milhoes-e-cresce-54-na-black-friday",
+      "formato": "Notícia",
+      "titulo": "Resort de Gaspar fatura R$ 50 milhões em três dias, cresce 54% e bate recorde com 22 mil diárias vendidas",
+      "resumo": "O Fazzenda Park Resort, no Vale do Itajaí, teve o maior resultado da sua história na campanha de Black Friday. Os pacotes podem ser usados até junho de 2027.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cavalos no campo. O Fazzenda Park Resort, em Gaspar, oferece experiências de fazenda.",
+        "id": "fazzenda-park-resort-em-gaspar-fatura-r-50-milhoes-e-cresce-54-na-black-friday",
+        "evitar": [
+          "pixabay:2358628"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Faturamento na campanha",
+            "valor": "R$ 50 milhões",
+            "detalhe": "mais de, em três dias"
+          },
+          {
+            "rotulo": "Crescimento",
+            "valor": "54%",
+            "detalhe": "sobre a campanha do ano passado"
+          },
+          {
+            "rotulo": "Diárias vendidas",
+            "valor": "22 mil",
+            "detalhe": "mais de, para usar até junho de 2027"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O Fazzenda Park Resort, em Gaspar, no Vale do Itajaí, faturou mais de R$ 50 milhões na campanha de Black Friday, entre 27 e 29 de novembro. O resultado representa crescimento de 54% sobre a ação do ano passado e é o maior da história do empreendimento, com mais de 22 mil diárias vendidas."
+        },
+        {
+          "h": "Pacotes até junho"
+        },
+        {
+          "p": "A campanha ofereceu descontos de até 30%, com pacotes que podem ser usados até junho de 2027. O resort funciona no sistema all inclusive e combina experiências de fazenda, como cavalos e trilhas, com serviços de alto padrão."
+        },
+        {
+          "h": "Turismo no Vale"
+        },
+        {
+          "p": "O resultado reforça Gaspar como destino de lazer no interior catarinense, que também reúne a maior rota de parques aquáticos do estado."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Vendas antecipadas desse volume garantem ocupação ao longo do primeiro semestre, fora da alta temporada. É um sinal de demanda firme pelo turismo do Vale do Itajaí, que sustenta hotelaria, serviços e imóveis de lazer na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: resort de luxo de SC fatura R$ 50 milhões, cresce 54% e bate recorde com a venda de 22 mil diárias",
+          "url": "https://ndmais.com.br/economia/negocios/resort-de-luxo-de-sc-fatura-r-50-milhoes-cresce-54-e-bate-recorde-com-a-venda-de-22-mil-diarias-veja-fotos/"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-lidera-ranking-nacional-de-cidades-inteligentes-em-sua-categoria",
+      "formato": "Notícia",
+      "titulo": "Joinville lidera ranking nacional de cidades inteligentes na faixa de 500 mil a 1 milhão de habitantes",
+      "resumo": "A cidade ficou à frente de Uberlândia, Londrina, Osasco e Vila Velha no ANCITI Awards. Florianópolis teve a Secretária do Ano.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cidade à noite. O ANCITI Awards avalia serviços digitais e infraestrutura de TI das prefeituras.",
+        "id": "joinville-lidera-ranking-nacional-de-cidades-inteligentes-em-sua-categoria",
+        "evitar": [
+          "pixabay:3325692"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1º lugar",
+        "legenda": "de Joinville no ranking de cidades inteligentes entre municípios de 500 mil a 1 milhão de habitantes"
+      },
+      "corpo": [
+        {
+          "p": "Joinville ficou em primeiro lugar no ranking do ANCITI Awards na categoria de cidades de 500 mil a 1 milhão de habitantes, à frente de Uberlândia, Londrina, Osasco e Vila Velha. A premiação é da Associação Nacional das Cidades Inteligentes, Tecnológicas e Inovadoras, em parceria com a Bright Cities."
+        },
+        {
+          "h": "Florianópolis também premiada"
+        },
+        {
+          "p": "A secretária de Planejamento, Habitação e Desenvolvimento Urbano de Florianópolis, Ivanna Tomasi, foi eleita Secretária do Ano. A cerimônia fez parte do Smart Gov ANCITI Floripa 2026, que encerrou o circuito nacional da associação na Capital."
+        },
+        {
+          "h": "Como é a avaliação"
+        },
+        {
+          "p": "O ranking usa indicadores de fontes públicas em cinco eixos: serviços digitais, tecnologia e inovação, segurança da informação, infraestrutura de TI e cidades sustentáveis e resilientes. Foram entregues 30 prêmios, para 20 municípios do ranking principal e 10 cidades em categorias especiais."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Prefeituras com serviços digitais eficientes reduzem a burocracia para empresas e para quem constrói. Em Joinville, que também lidera a geração de empregos no estado, gestão moderna reforça a atratividade da cidade para novos negócios."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: Joinville lidera ranking e Florianópolis tem gestão reconhecida em prêmio de smart cities",
+          "url": "https://economiasc.com/2026/12/02/joinville-lidera-ranking-e-florianopolis-tem-gestao-reconhecida-em-premio-de-smart-cities/"
+        }
+      ]
+    },
+    {
+      "slug": "aurora-conclui-compra-de-complexo-de-pescados-com-receita-de-r-125-milhoes",
+      "formato": "Em números",
+      "titulo": "Catarinense Aurora conclui compra de complexo de pescados com receita de R$ 125 milhões e 440 empregos",
+      "resumo": "O negócio, aprovado pelo Cade, inclui frigorífico, fábrica de ração e fazenda de peixes no Mato Grosso do Sul, com capacidade para processar 80 mil peixes por dia.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A Aurora, cooperativa catarinense, vai ampliar a produção de filés de tilápia.",
+        "id": "aurora-conclui-compra-de-complexo-de-pescados-com-receita-de-r-125-milhoes"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Receita anual estimada",
+            "valor": "R$ 125,5 milhões",
+            "detalhe": "dos ativos adquiridos"
+          },
+          {
+            "rotulo": "Empregos mantidos",
+            "valor": "440",
+            "detalhe": "aproximadamente"
+          },
+          {
+            "rotulo": "Capacidade de processamento",
+            "valor": "80 mil",
+            "detalhe": "peixes por dia, em dois turnos"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Aurora, cooperativa catarinense e terceiro maior grupo agroindustrial de proteína animal do país, concluiu a compra do complexo de pescados Mar & Terra, no Mato Grosso do Sul, após aprovação do Cade. O valor não foi divulgado. Os ativos têm receita bruta anual estimada em R$ 125,5 milhões e mantêm cerca de 440 empregos."
+        },
+        {
+          "h": "O que entra no negócio"
+        },
+        {
+          "p": "A aquisição inclui um frigorífico de peixes em Itaporã, uma fábrica de rações em Dourados e uma fazenda de produção, com base de 23 propriedades parceiras. Hoje, a unidade processa cerca de 40 mil peixes por dia, mas pode dobrar para 80 mil em dois turnos, chegando a cerca de 500 toneladas de filés por mês. Tem habilitação para exportar a 14 países, entre eles Estados Unidos, Canadá e Japão."
+        },
+        {
+          "h": "Integração com piscicultores"
+        },
+        {
+          "p": "A cooperativa planeja criar um modelo próprio de integração com piscicultores, com possibilidade de expansão para outras regiões, inclusive Santa Catarina."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A expansão de grandes cooperativas catarinenses para novas proteínas fortalece a sede e a cadeia de fornecedores no Oeste do estado. Um eventual modelo de integração em SC pode abrir uma nova frente de renda no campo catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Aurora finaliza compra de empresa de pescados que fatura R$ 125 milhões e gera 440 empregos",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/aurora-finaliza-compra-de-empresa-de-pescados-que-fatura-r-125-milhoes-e-gera-440-empregos"
+        }
+      ]
+    }
+  ]
+}
