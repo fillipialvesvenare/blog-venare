@@ -1,0 +1,288 @@
+{
+  "data": "2026-12-05",
+  "publicacoes": [
+    {
+      "slug": "imoveis-de-frente-para-o-mar-em-florianopolis-valorizam-30-em-dois-anos",
+      "formato": "Gráfico",
+      "titulo": "Imóveis de frente para o mar em Florianópolis valorizam 30% em pouco mais de dois anos, acima da média da Capital",
+      "resumo": "Levantamento com base nas tabelas de um empreendimento no Novo Campeche mostra alta 50% maior que a média da cidade, de 20% no mesmo período.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio com varandas. Imóveis de frente para o mar valorizaram 30% em Florianópolis.",
+        "id": "imoveis-de-frente-para-o-mar-em-florianopolis-valorizam-30-em-dois-anos",
+        "evitar": [
+          "pixabay:1799006"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Valorização em Florianópolis, jul/2024 a out/2026",
+        "unidade": "% de valorização",
+        "itens": [
+          {
+            "rotulo": "Frente para o mar (Makai Beachfront)",
+            "valor": 30,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Média dos imóveis da Capital",
+            "valor": 20,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Grupo OAD, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Imóveis de frente para o mar em Florianópolis valorizaram 30% entre julho de 2024 e outubro de 2026, segundo levantamento do Grupo OAD. O percentual é 50% maior que a valorização média dos imóveis da Capital no mesmo período, de 20%. Os dados vêm das tabelas de preço do Makai Beachfront, no Novo Campeche, com VGV acima de R$ 750 milhões e mais de 80% das 438 unidades vendidas."
+        },
+        {
+          "h": "Capital no topo do luxo"
+        },
+        {
+          "p": "Pelo Índice FipeZAP, o m² médio em Florianópolis passou de R$ 11.404, em julho de 2024, para R$ 13.690, em outubro de 2026. Levantamento da Brain Inteligência Estratégica aponta a cidade com o m² mais valorizado do país na faixa de R$ 2 milhões a R$ 4 milhões, com média de R$ 22.918, e em segundo lugar acima de R$ 4 milhões, atrás só de São Paulo."
+        },
+        {
+          "h": "Por que o Sul da Ilha"
+        },
+        {
+          "p": "A população da Capital cresceu 27,5% entre 2010 e 2022, contra 6,5% no país, e as restrições ambientais limitam a oferta de terrenos. Com Centro e Norte da Ilha consolidados, os lançamentos migraram para o Sul. O Campeche concentra 77% do VGV de imóveis novos da região, mais de R$ 509 milhões, segundo a Alphaplan e o Sinduscon. A proximidade do aeroporto, terceiro do país em passageiros internacionais, também pesa."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Na Ilha, terreno de frente para o mar é um recurso finito, e isso aparece no preço. O Sul de Florianópolis reúne hoje oferta nova, acesso ao aeroporto e espaço para valorização, combinação que atrai tanto moradores quanto investidores de locação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: imóveis de luxo e de frente para o mar têm alta de 30% em SC e superam média geral",
+          "url": "https://ndmais.com.br/economia/negocios/imoveis-de-luxo-e-de-frente-para-o-mar-tem-alta-de-30-em-sc-e-superam-media-geral-em-levantamento-do-mercado-imobiliario/"
+        }
+      ]
+    },
+    {
+      "slug": "portos-de-sc-passam-de-3-milhoes-de-teus-e-itajai-cresce-75-em-2026",
+      "formato": "Gráfico",
+      "titulo": "Portos catarinenses passam de 3 milhões de contêineres por ano, e Itajaí cresce 75% no primeiro semestre",
+      "resumo": "O estado responde por 20,5% de todos os contêineres movimentados no Brasil, segundo relatório da Univali. Foram 65,7 milhões de toneladas em 2025.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de terminal de contêineres. Os portos catarinenses movimentaram mais de 3 milhões de TEUs em 2025.",
+        "id": "portos-de-sc-passam-de-3-milhoes-de-teus-e-itajai-cresce-75-em-2026"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Contêineres movimentados nos portos de SC",
+        "unidade": "milhões de TEUs",
+        "itens": [
+          {
+            "rotulo": "2024",
+            "valor": 2.6,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2025 (mais de)",
+            "valor": 3,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: relatório Logística Portuária Catarinense 2026 (Univali), citado pelo ND Mais. TEU equivale a um contêiner de 20 pés."
+      },
+      "corpo": [
+        {
+          "p": "Os portos de Santa Catarina ultrapassaram pela primeira vez a marca de 3 milhões de TEUs, unidade equivalente a um contêiner de 20 pés, em 2025, contra 2,6 milhões em 2024. O volume representa 20,5% de todos os contêineres movimentados no Brasil. No total, foram 65,7 milhões de toneladas."
+        },
+        {
+          "h": "Itajaí em retomada"
+        },
+        {
+          "p": "No primeiro semestre de 2026, a movimentação de contêineres no Porto de Itajaí cresceu 75% sobre o mesmo período do ano anterior, acompanhando a retomada operacional do terminal. Os dados são do relatório Logística Portuária Catarinense 2026, do pesquisador Luiz Eduardo Simão, da Univali."
+        },
+        {
+          "h": "Próximos passos"
+        },
+        {
+          "p": "O estudo aponta que os portos catarinenses têm capacidade de expansão acima da média nacional e recomenda digitalização das operações, indicadores padronizados de desempenho e torres de controle logístico para melhorar o escoamento, além de avanços nas rodovias de acesso."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um quinto dos contêineres do país passa por portos catarinenses. Esse fluxo sustenta empregos e a demanda por galpões, centros de distribuição e moradia em cidades como Itajaí, Navegantes, Itapoá e São Francisco do Sul."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: porto estratégico dispara 75% na movimentação de contêineres e ajuda SC a bater recorde histórico",
+          "url": "https://ndmais.com.br/economia/porto-estrategico-dispara-75-na-movimentacao-de-conteineres-e-ajuda-sc-a-bater-recorde-historico/"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-e-a-3a-cidade-mais-procurada-do-brasil-para-o-verao-no-booking",
+      "formato": "Notícia",
+      "titulo": "Florianópolis é a 3ª cidade mais procurada do Brasil para o verão, segundo o Booking",
+      "resumo": "A Capital aparece atrás só de Rio de Janeiro e Ubatuba nas buscas por hospedagem entre 20 de dezembro e 31 de janeiro, à frente de Cabo Frio e João Pessoa.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Florianópolis aparece entre os cinco destinos mais buscados para o verão no Booking.",
+        "id": "florianopolis-e-a-3a-cidade-mais-procurada-do-brasil-para-o-verao-no-booking"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "3º",
+        "legenda": "lugar de Florianópolis entre os destinos nacionais mais buscados no Booking para o verão"
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis é a terceira cidade do Brasil mais procurada para o verão, segundo levantamento da Booking.com com base nas buscas por hospedagens e passagens para o período entre 20 de dezembro de 2026 e 31 de janeiro de 2027. A Capital fica atrás do Rio de Janeiro e de Ubatuba e à frente de Cabo Frio e João Pessoa."
+        },
+        {
+          "h": "Todos à beira-mar"
+        },
+        {
+          "p": "Os cinco destinos mais buscados são cidades com praia, o que mostra a preferência dos viajantes pelo litoral durante as férias escolares. A pesquisa indica intenção de viagem e não representa necessariamente reservas confirmadas."
+        },
+        {
+          "h": "Mais voos"
+        },
+        {
+          "p": "A procura coincide com o reforço da malha aérea para a temporada, que inclui até 58 voos semanais diretos da Argentina para Florianópolis a partir de janeiro."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Estar no topo das buscas antecipa ocupação alta e diárias firmes na temporada. Para quem tem imóvel de locação por temporada na Ilha, é um sinal de demanda aquecida nas próximas semanas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Florianópolis é a 3ª cidade do Brasil mais procurada pelos turistas para curtir o verão, revela Booking",
+          "url": "https://ndmais.com.br/turismo/florianopolis-e-a-3a-cidade-do-brasil-mais-procurada-pelos-turistas-para-curtir-o-verao-revela-booking/"
+        },
+        {
+          "nome": "ND Mais: temporada de verão em SC terá mais de 50 voos semanais da Argentina",
+          "url": "https://ndmais.com.br/turismo/temporada-de-verao-em-sc-tera-mais-de-50-voos-semanais-da-argentina-operados-pela-maior-companhia-aerea-do-pais/"
+        }
+      ]
+    },
+    {
+      "slug": "aerolineas-argentinas-tera-ate-58-voos-semanais-para-florianopolis-no-verao",
+      "formato": "Em números",
+      "titulo": "Aerolíneas Argentinas terá até 58 voos semanais diretos para Florianópolis no verão, vindos de cinco cidades",
+      "resumo": "A capital catarinense receberá voos de Buenos Aires, Córdoba, Rosário, Salta e Tucumán. A operação ampliada começou nesta sexta-feira.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Florianópolis terá voos diretos de cinco cidades argentinas na temporada.",
+        "id": "aerolineas-argentinas-tera-ate-58-voos-semanais-para-florianopolis-no-verao"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Voos semanais para Florianópolis",
+            "valor": "58",
+            "detalhe": "até, a partir de janeiro"
+          },
+          {
+            "rotulo": "De Buenos Aires",
+            "valor": "36",
+            "detalhe": "frequências semanais"
+          },
+          {
+            "rotulo": "Cidades argentinas ligadas",
+            "valor": "5",
+            "detalhe": "Buenos Aires, Córdoba, Rosário, Salta e Tucumán"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Aerolíneas Argentinas terá até 58 voos semanais diretos para Florianópolis na temporada de verão 2026/2027. A programação ampliada começou nesta sexta-feira (4) e liga a capital catarinense a cinco cidades argentinas."
+        },
+        {
+          "h": "As rotas"
+        },
+        {
+          "p": "Serão até 36 frequências semanais de Buenos Aires (Aeroparque), sete de Córdoba e sete de Rosário. A partir de 1º de janeiro de 2027, entram quatro voos semanais de Salta e quatro de Tucumán."
+        },
+        {
+          "h": "Aposta no Brasil"
+        },
+        {
+          "p": "Segundo o CEO da companhia, Fabián Lombardo, o Brasil é uma das principais apostas para o verão, com 23 voos diários para destinos como Florianópolis, São Paulo, Rio, Salvador e Porto Alegre. A parceria de compartilhamento com a Gol permite conexões para outras cidades brasileiras."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O turista argentino é um dos principais públicos do litoral catarinense no verão. Mais voos diretos, inclusive de cidades do interior da Argentina, ampliam a demanda por hospedagem e locação de temporada na Ilha e no Litoral Norte."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: temporada de verão em SC terá mais de 50 voos semanais da Argentina operados pela maior companhia aérea do país",
+          "url": "https://ndmais.com.br/turismo/temporada-de-verao-em-sc-tera-mais-de-50-voos-semanais-da-argentina-operados-pela-maior-companhia-aerea-do-pais/"
+        }
+      ]
+    },
+    {
+      "slug": "antt-aprova-transferencia-do-morro-dos-cavalos-e-do-eixao-para-a-viacosteira",
+      "formato": "Notícia",
+      "titulo": "ANTT aprova transferência de 67 km da BR-101, incluindo Morro dos Cavalos, para a ViaCosteira; túneis estão no plano de R$ 4 bilhões",
+      "resumo": "O trecho, que inclui o chamado Eixão, sai da Arteris Litoral Sul. O governo federal estima R$ 4 bilhões em túneis, viadutos e pontes no Morro dos Cavalos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. O plano para o Morro dos Cavalos prevê dois túneis, viadutos e pontes.",
+        "id": "antt-aprova-transferencia-do-morro-dos-cavalos-e-do-eixao-para-a-viacosteira"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Trecho transferido",
+            "valor": "67 km",
+            "detalhe": "inclui Morro dos Cavalos e Eixão"
+          },
+          {
+            "rotulo": "Investimento estimado",
+            "valor": "R$ 4 bilhões",
+            "detalhe": "túneis, viadutos e pontes no Morro dos Cavalos"
+          },
+          {
+            "rotulo": "Nova concessionária",
+            "valor": "ViaCosteira",
+            "detalhe": "do grupo Motiva"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Agência Nacional de Transportes Terrestres (ANTT) aprovou na quinta-feira (3) a transferência de um trecho de 67 km da BR-101, em Santa Catarina, da Arteris Litoral Sul para a ViaCosteira, do grupo Motiva. O trecho inclui o Morro dos Cavalos e o chamado Eixão."
+        },
+        {
+          "h": "Túneis no Morro dos Cavalos"
+        },
+        {
+          "p": "Segundo o Ministério dos Transportes, cerca de R$ 4 bilhões estão estimados para as intervenções no Morro dos Cavalos, com a construção de dois túneis, viadutos e pontes. As obras são consideradas indispensáveis para eliminar o risco de deslizamentos que isolam o Sul catarinense do restante do estado."
+        },
+        {
+          "h": "Como chegou até aqui"
+        },
+        {
+          "p": "A ANTT já havia sinalizado o prazo de 30 de novembro para a transição. O Eixão foi incluído na mudança em junho, por decisão do Ministério dos Transportes."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A ligação entre a Grande Florianópolis e o Sul do estado é um dos principais gargalos logísticos de SC. Um caminho definido para os túneis tende a valorizar Palhoça, a Pinheira e as cidades do Sul, que dependem desse trecho para acesso à Capital."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: ANTT autoriza transferência de trecho de 67 quilômetros do Morro dos Cavalos e Eixão na BR-101",
+          "url": "https://ndmais.com.br/infraestrutura/antt-autoriza-transferencia-morro-dos-cavalos-eixao-br-101-sc/"
+        }
+      ]
+    }
+  ]
+}
