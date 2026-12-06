@@ -1,0 +1,310 @@
+{
+  "data": "2026-12-06",
+  "publicacoes": [
+    {
+      "slug": "florianopolis-lidera-valorizacao-de-imoveis-em-sc-com-8-81-em-12-meses",
+      "formato": "Gráfico",
+      "titulo": "Florianópolis lidera valorização de imóveis em SC com 8,81% em 12 meses, bem acima da média do país",
+      "resumo": "FipeZAP de novembro mostra Blumenau em segundo no estado, com 7,36%, e Itajaí em terceiro. Santa Catarina tem quatro das cinco cidades com o m² mais valorizado do Brasil.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fachada de prédio residencial. Florianópolis teve a maior valorização de imóveis de SC em 12 meses, segundo o FipeZAP.",
+        "id": "florianopolis-lidera-valorizacao-de-imoveis-em-sc-com-8-81-em-12-meses",
+        "evitar": [
+          "pixabay:1777986",
+          "pixabay:3500953"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Valorização dos imóveis residenciais em 12 meses, até nov/2026",
+        "itens": [
+          {
+            "rotulo": "Florianópolis",
+            "valor": 8.81,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Blumenau",
+            "valor": 7.36,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Média do Brasil",
+            "valor": 5.17,
+            "tom": "br"
+          }
+        ],
+        "nota": "Fonte: Índice FipeZAP de novembro, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis teve a maior valorização de imóveis residenciais entre as cidades catarinenses acompanhadas pelo Índice FipeZAP: 8,81% em 12 meses até novembro, contra 5,17% da média nacional. Blumenau vem em segundo no estado, com 7,36%, e Itajaí em terceiro, com 5,09%."
+        },
+        {
+          "h": "Alta também no mês"
+        },
+        {
+          "p": "Em novembro, a Capital teve a maior alta mensal do estado, de 0,42%, seguida de Itajaí, com 0,12%. Itajaí tem hoje o m² residencial médio de R$ 13.527, o quinto mais valorizado do país."
+        },
+        {
+          "h": "SC domina o topo"
+        },
+        {
+          "p": "Santa Catarina concentra quatro das cinco cidades com o metro quadrado mais valorizado do Brasil: Balneário Camboriú, Itapema, Florianópolis e Itajaí, ao lado de Vitória (ES). No país, os apartamentos de dois dormitórios tiveram a maior alta em novembro, de 0,50%."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A Capital segue como o mercado mais aquecido do estado, com valorização bem acima da inflação e da média nacional. Segundo especialistas ouvidos pela reportagem, a procura reagiu depois das eleições e a perspectiva de juros menores em 2027 pode estimular novas compras."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Itajaí se destaca no mercado imobiliário de SC com alta de 5% nos imóveis (dados do Índice FipeZAP de novembro)",
+          "url": "https://ndmais.com.br/economia/itajai-se-destaca-no-mercado-imobiliario-de-sc-com-alta-de-5-nos-imoveis-enquanto-balneario-camboriu-e-itapema-estabilizam/"
+        }
+      ]
+    },
+    {
+      "slug": "apicultores-do-sul-de-sc-quase-dobram-producao-de-mel-em-dois-anos",
+      "formato": "Gráfico",
+      "titulo": "Apicultores do Sul de SC quase dobram a produção de mel em dois anos, e o lucro cresce 176%",
+      "resumo": "As 28 propriedades acompanhadas pelo Senar passaram de 163 mil para 312 mil quilos. A produtividade chegou a 25,8 kg por colônia, mais que o dobro da média nacional.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A produtividade dos apicultores do Sul catarinense é mais que o dobro da média nacional.",
+        "id": "apicultores-do-sul-de-sc-quase-dobram-producao-de-mel-em-dois-anos"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Produção de mel nas 28 propriedades do Sul de SC",
+        "unidade": "mil quilos",
+        "itens": [
+          {
+            "rotulo": "Out/2024 a set/2025",
+            "valor": 163.4,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Out/2025 a set/2026",
+            "valor": 312.9,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Sistema Faesc/Senar, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Apicultores do Sul de Santa Catarina aumentaram a produção de mel em 91,5% em dois anos, de 163.369 para 312.856 quilos, nas 28 propriedades acompanhadas pela Assistência Técnica e Gerencial do Sistema Faesc/Senar, em parceria com o Sindicato Rural de Nova Veneza. No mesmo período, o lucro da atividade cresceu 176%."
+        },
+        {
+          "h": "Produtividade acima do país"
+        },
+        {
+          "p": "A produtividade média chegou a 25,82 quilos de mel por colônia, mais que o dobro da média nacional de 10 quilos usada como referência. O número de apiários passou de 600 para 622, e o de colônias, de 10.665 para 12.113."
+        },
+        {
+          "h": "Mais renda"
+        },
+        {
+          "p": "A renda bruta com a venda de mel cresceu 73,88%, e a renda total da atividade, 56,26%, enquanto os custos subiram 13,56%. A margem líquida avançou 139,98%. Os resultados foram apresentados em Criciúma, no encerramento do programa."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Assistência técnica e gestão transformam atividades tradicionais em negócios rentáveis no interior. Renda rural em alta fortalece o comércio e a demanda por imóveis em cidades médias do Sul catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: de 163 mil a 312 mil quilos, apicultores quase dobram produção de mel em SC",
+          "url": "https://ndmais.com.br/economia/agronegocios/de-163-mil-a-312-mil-quilos-apicultores-quase-dobram-producao-de-mel-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "sc-produz-98-dos-moluscos-cultivados-no-brasil-e-fazenda-de-ostras-fatura-r-3-6-milhoes",
+      "formato": "Em números",
+      "titulo": "SC produz 98% dos moluscos cultivados no Brasil, e fazenda de ostras de Florianópolis fatura R$ 3,6 milhões",
+      "resumo": "A maricultura catarinense, que começou como subsistência há 36 anos, produz cerca de 8,6 mil toneladas. O laboratório da UFSC fornece de 50 a 60 milhões de sementes de ostra.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. Santa Catarina responde por 98% da produção nacional de moluscos cultivados.",
+        "id": "sc-produz-98-dos-moluscos-cultivados-no-brasil-e-fazenda-de-ostras-fatura-r-3-6-",
+        "evitar": [
+          "pixabay:7742902"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Participação de SC",
+            "valor": "98%",
+            "detalhe": "da produção nacional de moluscos"
+          },
+          {
+            "rotulo": "Produção do estado",
+            "valor": "8,6 mil t",
+            "detalhe": "cerca de"
+          },
+          {
+            "rotulo": "Faturamento da Paraíso das Ostras",
+            "valor": "R$ 3,6 milhões",
+            "detalhe": "em 2025"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O cultivo de moluscos em Santa Catarina produz cerca de 8,6 mil toneladas e responde por 98% da produção nacional, segundo o Boletim da Aquicultura em Águas da União. A atividade, que começou há 36 anos como subsistência, virou um mercado milionário."
+        },
+        {
+          "h": "Do escritório para o mar"
+        },
+        {
+          "p": "Um exemplo é a fazenda marinha Paraíso das Ostras, em Florianópolis, que faturou R$ 3,6 milhões em 2025. O dono, Vinícius Ramos, neto de faroleiro e filho de pescador, deixou o mercado corporativo e começou o cultivo em 2002, na baía em frente à casa onde cresceu."
+        },
+        {
+          "h": "Ciência por trás"
+        },
+        {
+          "p": "A maricultura foi impulsionada no fim dos anos 1980 por instituições como a Acarpesc, com fazendas demonstrativas de mexilhão e ostra. Em 1995, a UFSC inaugurou um laboratório na Barra da Lagoa, que hoje produz entre 50 e 60 milhões de sementes de ostra."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A maricultura é parte da identidade e da economia do litoral da Grande Florianópolis e um atrativo gastronômico que movimenta o turismo em bairros como Ribeirão da Ilha e Santo Antônio de Lisboa."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: filho de pescador, empresário de SC largou emprego corporativo para apostar na criação de moluscos e fatura cerca de R$ 3,6 milhões ao ano",
+          "url": "https://ndmais.com.br/economia/negocios/filho-de-pescador-empresario-de-sc-largou-emprego-corporativo-para-apostar-na-criacao-de-moluscos-e-hoje-fatura-cerca-de-r-36-milhoes-ao-ano/"
+        }
+      ]
+    },
+    {
+      "slug": "balneario-camboriu-espera-superar-2-milhoes-de-visitantes-no-verao",
+      "formato": "Notícia",
+      "titulo": "Balneário Camboriú espera superar os 2 milhões de visitantes do último verão, e vendas de pacotes sobem 19%",
+      "resumo": "A cidade é a única do Sul entre os dez destinos mais procurados do país para a temporada. Pesquisa da Fecomércio mostra público fiel, que volta cinco vezes ou mais.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de praia com prédios na orla. Cerca de 2 milhões de pessoas passaram por Balneário Camboriú na temporada passada.",
+        "id": "balneario-camboriu-espera-superar-2-milhoes-de-visitantes-no-verao",
+        "evitar": [
+          "pixabay:3223369"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Visitantes no último verão",
+            "valor": "2 milhões",
+            "detalhe": "aproximadamente, de dez/2025 a mar/2026"
+          },
+          {
+            "rotulo": "Pacotes de hotelaria na CVC",
+            "valor": "+19%",
+            "detalhe": "vendas para dezembro"
+          },
+          {
+            "rotulo": "Ranking nacional",
+            "valor": "Top 10",
+            "detalhe": "único destino do Sul entre os mais procurados"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "Balneário Camboriú recebeu cerca de 2 milhões de pessoas na temporada passada, entre dezembro de 2025 e março de 2026, e a Secretaria de Turismo espera um público ainda maior neste verão. A CVC registrou alta de 19% nas vendas de pacotes de hotelaria para a cidade em dezembro."
+        },
+        {
+          "h": "Entre os mais procurados"
+        },
+        {
+          "p": "A cidade aparece entre os dez destinos mais procurados do país para o verão e é o único representante da Região Sul no ranking. A temporada também terá grandes eventos, como o show de Réveillon na Praia Central."
+        },
+        {
+          "h": "Turista fiel"
+        },
+        {
+          "p": "Pesquisa da Fecomércio-SC na temporada passada, em cidades como Florianópolis, Balneário Camboriú, Laguna, Imbituba e São Francisco do Sul, mostrou alto índice de retorno: em todas elas, o grupo mais numeroso foi o de quem já visitou o destino cinco vezes ou mais."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Público recorrente é um dos ativos mais valiosos de um destino turístico. Para quem aluga imóveis por temporada em Balneário Camboriú, demanda fiel e eventos de grande porte ajudam a garantir ocupação e diárias firmes."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: SC espera milhões de turistas no verão e alia vocação do litoral a grandes eventos para movimentar economia",
+          "url": "https://www.nsctotal.com.br/economia/sc-espera-milhoes-de-turistas-no-verao-e-alia-vocacao-do-litoral-a-grandes-eventos-para-movimentar-economia"
+        }
+      ]
+    },
+    {
+      "slug": "programa-mais-verde-paga-ate-r-7-5-mil-a-quem-preserva-florestas-em-sc",
+      "formato": "Notícia",
+      "titulo": "Programa Mais Verde chega a 2,5 mil inscritos e paga até R$ 7,5 mil a quem preserva florestas em SC",
+      "resumo": "A iniciativa do governo do estado prevê R$ 70 milhões em pagamentos a proprietários rurais que mantêm vegetação nativa. Cerca de R$ 3 milhões já foram pagos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de mata com araucárias. O Mais Verde paga proprietários rurais pela conservação de vegetação nativa.",
+        "id": "programa-mais-verde-paga-ate-r-7-5-mil-a-quem-preserva-florestas-em-sc"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Pagamento por proprietário",
+            "valor": "R$ 7,5 mil",
+            "detalhe": "até"
+          },
+          {
+            "rotulo": "Inscritos",
+            "valor": "2,5 mil",
+            "detalhe": "na primeira quinzena de dezembro"
+          },
+          {
+            "rotulo": "Total previsto",
+            "valor": "R$ 70 milhões",
+            "detalhe": "em pagamentos"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O programa Mais Verde, do governo de Santa Catarina, alcançou 2,5 mil inscritos na primeira quinzena de dezembro e já destinou cerca de R$ 3 milhões a proprietários rurais que cumpriram os requisitos. A iniciativa paga até R$ 7,5 mil por propriedade para manter áreas de vegetação nativa preservadas."
+        },
+        {
+          "h": "R$ 70 milhões previstos"
+        },
+        {
+          "p": "No total, o programa prevê R$ 70 milhões em pagamentos para incentivar a conservação ambiental nas propriedades rurais catarinenses."
+        },
+        {
+          "h": "Pagamento por serviço ambiental"
+        },
+        {
+          "p": "A lógica é remunerar quem mantém a floresta em pé, reconhecendo o valor da vegetação nativa para a água, o solo e a biodiversidade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Para quem tem ou pretende comprar áreas rurais com mata nativa, programas desse tipo transformam a preservação em fonte de renda e valorizam propriedades com cobertura florestal."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: iniciativa que paga até R$ 7,5 mil para proprietários rurais preservarem florestas chega a 2,5 mil inscritos em SC",
+          "url": "https://www.nsctotal.com.br/economia/iniciativa-que-paga-ate-r-75-mil-para-proprietarios-rurais-preservarem-florestas-chega-a-25-mil-inscritos-em-sc"
+        }
+      ]
+    }
+  ]
+}
