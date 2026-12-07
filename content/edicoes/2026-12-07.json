@@ -1,0 +1,293 @@
+{
+  "data": "2026-12-07",
+  "publicacoes": [
+    {
+      "slug": "portonave-renova-944-metros-de-cais-e-se-prepara-para-navios-de-400-metros",
+      "formato": "Gráfico",
+      "titulo": "Portonave conclui renovação de 944 metros de cais em Navegantes e se prepara para navios de 400 metros",
+      "resumo": "A obra integra um ciclo de mais de R$ 2 bilhões em investimentos. O terminal movimentou 1,19 milhão de TEUs até novembro, 19% a mais que em 2025.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de navio porta-contêineres. A Portonave se prepara para receber navios de até 400 metros.",
+        "id": "portonave-renova-944-metros-de-cais-e-se-prepara-para-navios-de-400-metros",
+        "evitar": [
+          "pixabay:1845350"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Portonave: movimento e capacidade",
+        "unidade": "mil TEUs",
+        "itens": [
+          {
+            "rotulo": "Capacidade prevista após a expansão",
+            "valor": 2000,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Movimentado em 2026, até novembro",
+            "valor": 1192,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Portonave, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A Portonave concluiu em novembro a renovação de 944 metros de cais no terminal de Navegantes, no Litoral Norte catarinense. A obra, iniciada em janeiro de 2024, prepara a estrutura para receber navios de até 400 metros de comprimento, que ainda não chegaram à costa brasileira, e para ampliar a capacidade para 2 milhões de TEUs por ano."
+        },
+        {
+          "h": "Engenharia pesada"
+        },
+        {
+          "p": "A intervenção exigiu fundações de até 60 metros de profundidade, 768 tirantes de ancoragem e 16 mil toneladas de aço, com até 1,8 mil profissionais no pico. Dos 944 metros, 900 já operam. A chegada dos maiores navios ainda depende de adequações no canal de acesso e na bacia de evolução."
+        },
+        {
+          "h": "Movimento em alta"
+        },
+        {
+          "p": "A obra faz parte de um ciclo de mais de R$ 2 bilhões em investimentos da Portonave em infraestrutura e equipamentos 100% elétricos. Até novembro, o terminal movimentou 1.192.226 TEUs, alta de 19% sobre 2025, e passou a marca de 15 milhões de TEUs desde o início das operações, o primeiro porto catarinense a atingir esse volume."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Capacidade para os maiores navios do mundo coloca Navegantes e Itajaí em outra escala no comércio exterior. Mais carga significa mais empregos e demanda por galpões, logística e moradia na região da foz do Itajaí."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: após investir mais de R$ 2 bilhões, porto de SC renova quase 1 km de cais e se prepara para receber gigantes de 400 metros",
+          "url": "https://ndmais.com.br/infraestrutura/apos-investir-mais-de-r-2-bilhoes-porto-de-sc-renova-quase-1-km-de-cais-e-se-prepara-para-receber-gigantes-de-400-metros-que-ainda-nao-vieram-ao-brasil/"
+        }
+      ]
+    },
+    {
+      "slug": "next-fit-de-criciuma-e-comprada-pela-americana-abc-fitness",
+      "formato": "Gráfico",
+      "titulo": "Next Fit, de Criciúma, avaliada em até R$ 250 milhões, é comprada pela americana ABC Fitness",
+      "resumo": "Criada em 2019, a empresa de software para academias atende cerca de 20 mil negócios e quase 5 milhões de alunos no país.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de equipamentos de academia. O sistema da Next Fit é usado por cerca de 20 mil academias e estúdios.",
+        "id": "next-fit-de-criciuma-e-comprada-pela-americana-abc-fitness",
+        "evitar": [
+          "pixabay:3499607"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Usuários da plataforma Next Fit",
+        "unidade": "milhões de pessoas",
+        "itens": [
+          {
+            "rotulo": "Alunos ativos (quase)",
+            "valor": 5,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Acessos diários ao aplicativo (mais de)",
+            "valor": 1,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: ABC Fitness, citada pela NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A Next Fit, empresa de tecnologia criada em Criciúma, no Sul catarinense, foi comprada pela norte-americana ABC Fitness, uma das maiores companhias de software para o setor fitness do mundo. O valor não foi divulgado, mas em agosto a Next Fit era avaliada entre R$ 200 milhões e R$ 250 milhões. É a segunda maior transação do setor fitness no Brasil."
+        },
+        {
+          "h": "Do Sul para o país"
+        },
+        {
+          "p": "Fundada em 2019, a empresa desenvolve um sistema de gestão para academias, estúdios e boxes de crossfit. Hoje atende cerca de 20 mil estabelecimentos e quase 5 milhões de alunos ativos, com mais de 1 milhão de acessos diários ao aplicativo. Tinha mais de 250 colaboradores e planejava dobrar de tamanho até 2028."
+        },
+        {
+          "h": "Superação na pandemia"
+        },
+        {
+          "p": "Depois de um início difícil em 2020, a empresa manteve a meta de chegar a 500 clientes, alcançada na véspera do Natal daquele ano, e a partir daí iniciou a expansão nacional. Com a compra, a ABC Fitness amplia a presença na América Latina."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A venda de uma startup do Sul do estado a um grupo internacional mostra que o ecossistema de tecnologia catarinense vai além da Capital. Saídas desse porte atraem capital, profissionais qualificados e novos empreendedores para cidades como Criciúma."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: gigante americana compra empresa de SC avaliada em até R$ 250 milhões na segunda maior transação fitness do Brasil",
+          "url": "https://www.nsctotal.com.br/economia/gigante-americana-compra-empresa-de-sc-avaliada-em-ate-r-250-milhoes-na-segunda-maior-transacao-fitness-do-brasil"
+        }
+      ]
+    },
+    {
+      "slug": "preco-medio-de-imovel-anunciado-em-balneario-camboriu-passa-de-r-2-9-milhoes",
+      "formato": "Análise",
+      "titulo": "Preço médio de imóvel anunciado em Balneário Camboriú passa de R$ 2,9 milhões, com m² de R$ 19 mil",
+      "resumo": "Levantamento da Loft com 49 mil anúncios mostra área média de 151 m². Com o prêmio de R$ 1 bilhão da Mega da Virada, daria para comprar 343 imóveis na cidade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédios à beira-mar. O preço médio anunciado dos imóveis em Balneário Camboriú é de R$ 2,9 milhões, segundo a Loft.",
+        "id": "preco-medio-de-imovel-anunciado-em-balneario-camboriu-passa-de-r-2-9-milhoes",
+        "evitar": [
+          "pixabay:3223369"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Preço médio anunciado",
+            "valor": "R$ 2,91 milhões",
+            "detalhe": "por imóvel"
+          },
+          {
+            "rotulo": "m² médio anunciado",
+            "valor": "R$ 19.093",
+            "detalhe": "agosto a outubro de 2026"
+          },
+          {
+            "rotulo": "Área média",
+            "valor": "151 m²",
+            "detalhe": "dos imóveis anunciados"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O preço médio dos imóveis anunciados em Balneário Camboriú é de R$ 2.910.414, segundo levantamento da Loft com base em 49 mil anúncios de apartamentos e casas publicados entre agosto e outubro de 2026. A área média é de 151 m², e o metro quadrado médio anunciado chega a R$ 19.093."
+        },
+        {
+          "h": "A conta da Mega"
+        },
+        {
+          "p": "Com esses números, a Loft calculou que o prêmio estimado de R$ 1 bilhão da Mega da Virada daria para comprar 343 imóveis na cidade, sem contar impostos e despesas como ITBI e escritura. Os valores são preços pedidos pelos vendedores, não necessariamente os pagos nas negociações."
+        },
+        {
+          "h": "Mercado de alto padrão"
+        },
+        {
+          "p": "Os dados reforçam a posição de Balneário Camboriú como um dos mercados imobiliários mais valorizados do país, com forte presença de imóveis de alto padrão na orla."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Preços médios elevados indicam um mercado maduro e de alto valor por metro quadrado. Para quem compra, vale comparar o preço anunciado com negócios efetivamente fechados no bairro, já que a margem de negociação costuma aparecer em mercados nesse patamar."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: sortudo da Mega da Virada poderia comprar 343 imóveis em Balneário Camboriú com prêmio bilionário (dados da Loft)",
+          "url": "https://ndmais.com.br/economia/sortudo-da-mega-da-virada-poderia-comprar-343-imoveis-em-balneario-camboriu-com-premio-bilionario/"
+        }
+      ]
+    },
+    {
+      "slug": "refrigerante-pureza-completa-120-anos-de-producao-familiar-em-rancho-queimado",
+      "formato": "Notícia",
+      "titulo": "Fábrica do refrigerante Pureza completa 120 anos em Rancho Queimado, sob comando da quinta geração da família",
+      "resumo": "Fundada em 1905 como cervejaria, a indústria lançou a Pureza em 1926 e segue no mesmo município, a cerca de 60 km de Florianópolis.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de refrigerante. A Pureza é produzida em Rancho Queimado desde 1926.",
+        "id": "refrigerante-pureza-completa-120-anos-de-producao-familiar-em-rancho-queimado"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "120 anos",
+        "legenda": "de produção familiar em Rancho Queimado, desde a fundação da cervejaria em 1905"
+      },
+      "corpo": [
+        {
+          "p": "A indústria familiar que produz o refrigerante Pureza completa 120 anos em Rancho Queimado, na Serra catarinense, a cerca de 60 km de Florianópolis. Fundada em 1905 por Alfredo Roberto Sell como cervejaria, às margens do Rio Capivaras, hoje é administrada pela quinta geração da família, no mesmo município onde tudo começou."
+        },
+        {
+          "h": "Da cerveja-doce ao guaraná"
+        },
+        {
+          "p": "Além da cerveja, a fábrica produzia uma versão sem álcool, a chamada cerveja-doce. A bebida fez sucesso e, em 1926, ganhou o nome de Pureza, já com sabor de guaraná. No ano seguinte, passou a ser vendida em outras cidades, entre Bom Retiro e Florianópolis."
+        },
+        {
+          "h": "Modernização"
+        },
+        {
+          "p": "A produção, manual por décadas, ganhou equipamentos semiautomáticos nos anos 1970. Em 1996, vieram as garrafas PET de dois litros e, nos anos 2000, o sabor morango, em homenagem a Rancho Queimado, a Capital Catarinense do Morango."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Marcas centenárias fazem parte do patrimônio econômico e turístico das cidades da Serra próximas à Capital. Rancho Queimado, com clima de montanha a uma hora de Florianópolis, atrai cada vez mais visitantes e interessados em casas de campo."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: fábrica familiar atravessa cinco gerações e mantém há 120 anos a produção do tradicional refrigerante Pureza em SC",
+          "url": "https://ndmais.com.br/economia/negocios/fabrica-familiar-atravessa-cinco-geracoes-e-mantem-ha-120-anos-a-producao-do-tradicional-refrigerante-pureza-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "familia-real-do-catar-demonstra-interesse-em-investir-na-viamar",
+      "formato": "Notícia",
+      "titulo": "Membro da família real do Catar demonstra interesse em investir na rodovia VIAMAR, em Santa Catarina",
+      "resumo": "O sheikh Mansoor Bin Khalifa Al-Thani recebeu a comitiva catarinense em Doha, sinalizou mobilizar investidores para a obra e pretende visitar o estado em março.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rodovia. A VIAMAR é um projeto de rodovia no litoral catarinense.",
+        "id": "familia-real-do-catar-demonstra-interesse-em-investir-na-viamar",
+        "evitar": [
+          "pixabay:4567915"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Interessado",
+            "valor": "Doha Circle",
+            "detalhe": "presidido pelo sheikh Mansoor Bin Khalifa Al-Thani"
+          },
+          {
+            "rotulo": "Foco",
+            "valor": "VIAMAR",
+            "detalhe": "próximos lotes da rodovia"
+          },
+          {
+            "rotulo": "Visita prevista a SC",
+            "valor": "Março de 2027",
+            "detalhe": "segundo o sheikh"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O sheikh Mansoor Bin Khalifa Al-Thani, integrante da família real do Catar e presidente do Doha Circle, organização que aproxima governos e investidores internacionais, demonstrou interesse em investir na rodovia VIAMAR durante reunião com a comitiva catarinense liderada pelo governador Jorginho Mello, no domingo (6)."
+        },
+        {
+          "h": "Interesse nos próximos lotes"
+        },
+        {
+          "p": "Segundo o relato, o sheikh avaliou que o custo do empreendimento não é elevado diante do potencial de retorno e sinalizou a possibilidade de mobilizar parceiros para viabilizar os próximos lotes da rodovia. Ele pretende visitar Santa Catarina em março de 2027."
+        },
+        {
+          "h": "Licitação em andamento"
+        },
+        {
+          "p": "Em Santa Catarina, a licitação dos projetos da primeira etapa da VIAMAR está na fase de recursos. Dos três consórcios que apresentaram propostas, dois foram habilitados inicialmente."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A atração de capital estrangeiro para grandes obras viárias pode acelerar projetos de infraestrutura no litoral. Novas rodovias costumam abrir frentes de valorização em áreas hoje com acesso limitado."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: membro da família real do Catar demonstra interesse em investir na VIAMAR",
+          "url": "https://ndmais.com.br/infraestrutura/membro-da-familia-real-do-catar-demonstra-interesse-em-investir-na-viamar/"
+        }
+      ]
+    }
+  ]
+}
