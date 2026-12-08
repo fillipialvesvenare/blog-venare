@@ -1,0 +1,293 @@
+{
+  "data": "2026-12-08",
+  "publicacoes": [
+    {
+      "slug": "itajai-abre-a-temporada-com-100-das-praias-proprias-para-banho",
+      "formato": "Notícia",
+      "titulo": "Itajaí abre a temporada de verão com 100% das praias próprias para banho",
+      "resumo": "Os cinco pontos monitorados pelo IMA na Praia Brava, em Cabeçudas e no Atalaia foram aprovados. A prefeitura atribui o resultado aos investimentos em rede de esgoto.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de praia. Todos os pontos monitorados nas praias de Itajaí estão próprios para banho, segundo o IMA.",
+        "id": "itajai-abre-a-temporada-com-100-das-praias-proprias-para-banho",
+        "evitar": [
+          "pixabay:7315960"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "100%",
+        "legenda": "dos pontos monitorados nas praias de Itajaí próprios para banho no primeiro relatório da temporada"
+      },
+      "corpo": [
+        {
+          "p": "Todas as praias de Itajaí estão próprias para banho, segundo o primeiro relatório de balneabilidade da temporada 2026-2027, divulgado pelo Instituto do Meio Ambiente de Santa Catarina (IMA) na sexta-feira (4). Os cinco pontos monitorados, três na Praia Brava, um em Cabeçudas e um no Atalaia, tiveram condições adequadas."
+        },
+        {
+          "h": "Efeito do saneamento"
+        },
+        {
+          "p": "Segundo o Semasa, o resultado se deve aos investimentos em saneamento: novas redes coletoras de esgoto, modernização da estação de tratamento Cidade Nova e fiscalização das ligações dos imóveis. A primeira fase da rede, iniciada em 2014, priorizou os bairros próximos ao mar, e agora as tubulações avançam para áreas mais populosas."
+        },
+        {
+          "h": "Mares limpos"
+        },
+        {
+          "p": "A cidade também integra a campanha Itajaí de Mares Limpos, compromisso firmado na edição de 2018 da regata de volta ao mundo, dentro do Plano Municipal de Combate ao Lixo no Mar."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Praias limpas são um ativo direto para o turismo e para o mercado imobiliário. O próprio Semasa aponta a valorização dos imóveis como um dos efeitos da ampliação da rede de esgoto, o que favorece bairros como a Praia Brava."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: cidade rica de SC tem 100% das praias próprias para banho no início da temporada de verão",
+          "url": "https://ndmais.com.br/meio-ambiente/cidade-rica-de-sc-tem-100-das-praias-proprias-para-banho-no-inicio-da-temporada-de-verao/"
+        }
+      ]
+    },
+    {
+      "slug": "praia-do-cerro-em-barra-velha-conquista-a-bandeira-azul",
+      "formato": "Notícia",
+      "titulo": "Praia do Cerro, em Barra Velha, conquista a Bandeira Azul para a temporada de verão",
+      "resumo": "O selo internacional exige qualidade da água, preservação da restinga, guarda-vidas e gestão de resíduos monitorados durante toda a temporada.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de acesso à praia com vegetação de restinga. A Praia do Cerro fica no bairro Itajuba, em Barra Velha.",
+        "id": "praia-do-cerro-em-barra-velha-conquista-a-bandeira-azul",
+        "evitar": [
+          "pixabay:1657783"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Praia certificada",
+            "valor": "Praia do Cerro",
+            "detalhe": "bairro Itajuba, Barra Velha"
+          },
+          {
+            "rotulo": "Temporada",
+            "valor": "2026/2027",
+            "detalhe": "bandeira hasteada em 6 de dezembro"
+          },
+          {
+            "rotulo": "Certificadora",
+            "valor": "FEE",
+            "detalhe": "Foundation for Environmental Education"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Praia do Cerro, no bairro Itajuba, em Barra Velha, no Litoral Norte catarinense, conquistou a certificação internacional Bandeira Azul para a temporada 2026/2027. A bandeira foi hasteada oficialmente na manhã de domingo (6)."
+        },
+        {
+          "h": "O que o selo exige"
+        },
+        {
+          "p": "Concedida pela Foundation for Environmental Education (FEE) e representada no Brasil pelo Instituto Ambientes em Rede, a Bandeira Azul exige critérios técnicos monitorados durante a temporada: qualidade da água comprovada por análises periódicas, proteção da restinga e dos ecossistemas costeiros, guarda-vidas e equipamentos de emergência, limpeza da faixa de areia e gestão de resíduos."
+        },
+        {
+          "h": "Litoral certificado"
+        },
+        {
+          "p": "Com o selo, Barra Velha entra para a lista de destinos catarinenses reconhecidos internacionalmente pela qualidade ambiental e pela estrutura oferecida aos banhistas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Certificações ambientais internacionais ajudam a colocar cidades menores no mapa do turismo. Para Barra Velha, entre Joinville e o Litoral Norte, o selo reforça a atratividade para segunda residência e locação de temporada."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: cidade ergue bandeira de selo internacional e entra para lista de praias para aproveitar o verão perfeito em SC",
+          "url": "https://ndmais.com.br/meio-ambiente/praia-barra-velha-bandeira-azul-selo-internacional-verao/"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-muda-regras-do-iptu-e-desconto-a-vista-pode-chegar-a-20",
+      "formato": "Análise",
+      "titulo": "Florianópolis muda regras do IPTU, e desconto para pagamento à vista pode chegar a 20%",
+      "resumo": "A nova lei prevê abatimento de 5% a 20% na cota única paga até 5 de março, conforme critérios como estar em dia com tributos e aderir à cobrança digital.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de casa e chaves. O desconto máximo no IPTU de Florianópolis será para quem cumprir todos os critérios da prefeitura.",
+        "id": "florianopolis-muda-regras-do-iptu-e-desconto-a-vista-pode-chegar-a-20",
+        "evitar": [
+          "pixabay:4758681"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Desconto na cota única",
+            "valor": "5% a 20%",
+            "detalhe": "conforme critérios da prefeitura"
+          },
+          {
+            "rotulo": "Prazo para pagar à vista",
+            "valor": "5 de março",
+            "detalhe": "data do primeiro vencimento"
+          },
+          {
+            "rotulo": "Parcelamento",
+            "valor": "Até 10x",
+            "detalhe": "sem desconto, de março a dezembro"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis sancionou na sexta-feira (4) uma lei complementar que muda as regras do IPTU. O desconto para pagamento em cota única poderá variar de 5% a 20%, conforme critérios definidos em decreto pela prefeitura."
+        },
+        {
+          "h": "Como chegar aos 20%"
+        },
+        {
+          "p": "O desconto mínimo de 5% vale para quem pagar à vista até 5 de março. Os abatimentos maiores podem depender de requisitos como estar em dia com os tributos municipais e aderir à cobrança digital. Quem cumprir todas as condições terá o desconto máximo de 20%."
+        },
+        {
+          "h": "Parcelamento e contestação"
+        },
+        {
+          "p": "Quem preferir parcelar poderá pagar em até dez vezes, sem desconto, com vencimentos de 5 de março a 5 de dezembro. O prazo para contestar o lançamento passa a ser 1º de fevereiro de cada ano. A lei também dispensa valores retroativos de IPTU e taxa de lixo em alguns casos de recadastramento espontâneo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Para quem tem vários imóveis na Capital, um desconto de até 20% no IPTU pesa no retorno anual da carteira. Vale organizar o caixa para pagar à vista e manter os tributos em dia, condição para os maiores abatimentos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Florianópolis altera regras do IPTU e concede até 20% de desconto no pagamento à vista",
+          "url": "https://ndmais.com.br/economia/financas-pessoais/florianopolis-altera-regras-do-iptu-e-concede-ate-20-de-desconto-no-pagamento-a-vista-entenda-o-que-muda/"
+        }
+      ]
+    },
+    {
+      "slug": "studios-ja-sao-17-7-das-vendas-de-apartamentos-novos-em-joinville",
+      "formato": "Gráfico",
+      "titulo": "Studios já respondem por 17,7% das vendas de apartamentos novos em Joinville",
+      "resumo": "Os compactos foram 19,1% dos lançamentos na cidade em 2025, segundo a Brain Inteligência Estratégica. Novos projetos no Centro têm unidades de 22 m² a 53 m².",
+      "foto": {
+        "legenda": "Imagem ilustrativa de apartamento compacto. Os studios ganharam espaço entre os lançamentos de Joinville.",
+        "id": "studios-ja-sao-17-7-das-vendas-de-apartamentos-novos-em-joinville"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Participação dos studios no mercado de Joinville em 2025",
+        "unidade": "% do total",
+        "itens": [
+          {
+            "rotulo": "Lançamentos de apartamentos novos",
+            "valor": 19.1,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Vendas de apartamentos novos",
+            "valor": 17.7,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Brain Inteligência Estratégica para o Sinduscon Joinville, citado pela NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Os apartamentos supercompactos, os studios, representaram 19,1% dos apartamentos novos lançados em Joinville em 2025 e 17,7% dos vendidos, segundo levantamento da Brain Inteligência Estratégica para o Sinduscon Joinville. Os dados abrangem imóveis de diferentes padrões."
+        },
+        {
+          "h": "Nova roupagem"
+        },
+        {
+          "p": "Antes conhecidos como kitnets, os studios ganharam acabamento e estrutura de condomínio de alto padrão. Um dos novos projetos, no Centro da cidade, terá unidades de 22,73 m² a 53,41 m², com lançamento em dezembro."
+        },
+        {
+          "h": "Quem compra"
+        },
+        {
+          "p": "O formato atrai principalmente quem busca morar sozinho perto do trabalho e investidores interessados em locação, em uma cidade que lidera a geração de empregos formais em Santa Catarina."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Studios bem localizados têm ticket de entrada menor e alta procura para aluguel por profissionais e estudantes. Em Joinville, com mercado de trabalho aquecido, o segmento compacto é uma porta de entrada para quem quer renda com locação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: studios, as antigas kitnets, viram novo diamante do mercado de luxo com 17,7% das vendas de novos apartamentos em Joinville",
+          "url": "https://www.nsctotal.com.br/economia/studios-as-antigas-kitnets-viram-novo-diamante-do-mercado-de-luxo-com-177-das-vendas-de-novos-apartamentos-em-joinville"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-assina-contrato-de-r-52-5-milhoes-para-parque-porto-cachoeira",
+      "formato": "Gráfico",
+      "titulo": "Joinville assina contrato de R$ 52,5 milhões para nova etapa do Parque Porto Cachoeira, inspirado em parques de Nova York",
+      "resumo": "A segunda etapa do parque linear, perto do Centreventos, terá ciclovias, pistas de corrida, quadras e playground, com prazo de 24 meses.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de ciclovia em parque. O Parque Porto Cachoeira, em Joinville, terá ciclovias e pistas de corrida.",
+        "id": "joinville-assina-contrato-de-r-52-5-milhoes-para-parque-porto-cachoeira",
+        "evitar": [
+          "pixabay:1803504"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Parque Porto Cachoeira, segunda etapa",
+        "unidade": "meses",
+        "itens": [
+          {
+            "rotulo": "Prazo de execução da obra",
+            "valor": 24,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Prazo para a ordem de serviço",
+            "valor": 2,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Prefeitura de Joinville, citada pelo ND Mais. Contrato de R$ 52,5 milhões. O prazo para a ordem de serviço é de até 60 dias."
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de Joinville assinou em 26 de novembro um contrato de R$ 52,5 milhões com o Consórcio Infrasul-Contrel para a segunda etapa do Parque Porto Cachoeira. Inspirado em parques urbanos de referência como os de Nova York, o projeto tem prazo de 24 meses de execução."
+        },
+        {
+          "h": "Onde fica"
+        },
+        {
+          "p": "O novo trecho do parque linear será implantado perto do Centreventos Cau Hansen, entre as avenidas José Vieira e Hermann August Lepper, no trecho entre as ruas Itaiópolis e Dona Francisca. A ordem de serviço deve sair em até 60 dias após a assinatura."
+        },
+        {
+          "h": "O que terá"
+        },
+        {
+          "p": "O projeto prevê ciclovias, pistas de caminhada e corrida, quadras esportivas, playground e espaços para piquenique, além de requalificação urbana com pavimentação, drenagem, iluminação, paisagismo, passeios acessíveis e mobiliário urbano."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Parques urbanos de grande porte costumam valorizar os imóveis do entorno e atrair novos empreendimentos residenciais. A região central de Joinville, próxima ao Centreventos, tende a ganhar com a nova área de lazer."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: megaparque inspirado em Nova York avança em Joinville com contrato de R$ 52,5 milhões",
+          "url": "https://ndmais.com.br/infraestrutura/parque-joinville-contrato-52-milhoes/"
+        }
+      ]
+    }
+  ]
+}
