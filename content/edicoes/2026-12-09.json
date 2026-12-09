@@ -1,0 +1,315 @@
+{
+  "data": "2026-12-09",
+  "publicacoes": [
+    {
+      "slug": "financiamento-de-r-862-milhoes-para-florianopolis-avanca-no-senado",
+      "formato": "Gráfico",
+      "titulo": "Financiamento de R$ 862 milhões com o BID para Florianópolis avança no Senado; habitação fica com mais da metade",
+      "resumo": "A Comissão de Assuntos Econômicos aprovou a operação de US$ 120 milhões, que ainda depende do Plenário. Os desembolsos estão previstos entre 2027 e 2031.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de obra residencial. Mais da metade dos recursos irá para moradias e intervenções urbanas em Florianópolis.",
+        "id": "financiamento-de-r-862-milhoes-para-florianopolis-avanca-no-senado",
+        "evitar": [
+          "pixabay:1080592"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Destino dos recursos do programa Floripa para Todos",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Habitação e soluções urbanas",
+            "valor": 455,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Mobilidade sustentável",
+            "valor": 158,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Gestão territorial e segurança urbana",
+            "valor": 98.4,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Prefeitura de Florianópolis, citada pelo ND Mais. Total previsto de R$ 862 milhões, incluindo R$ 172 milhões de contrapartida municipal."
+      },
+      "corpo": [
+        {
+          "p": "A Comissão de Assuntos Econômicos do Senado aprovou na terça-feira (8) o parecer favorável à operação de crédito de US$ 120 milhões, cerca de R$ 690 milhões, de Florianópolis com o Banco Interamericano de Desenvolvimento (BID). Com a contrapartida municipal de R$ 172 milhões, o investimento chega a R$ 862 milhões. A matéria ainda depende de votação no Plenário, e os senadores aprovaram urgência."
+        },
+        {
+          "h": "Moradia no centro do plano"
+        },
+        {
+          "p": "Se confirmada, a maior parte dos recursos irá para o programa Floripa para Todos. Habitação e soluções urbanas ficam com R$ 455 milhões, 53% do total, para moradias de famílias em déficit habitacional ou áreas de risco. Mobilidade sustentável recebe R$ 158 milhões, para novas vias, transporte público e melhorias para pedestres e ciclistas."
+        },
+        {
+          "h": "Prazos"
+        },
+        {
+          "p": "Os desembolsos estão previstos entre 2027 e 2031, com prazo de até 24,5 anos e carência de até seis anos. Outros R$ 98,4 milhões irão para gestão territorial e segurança urbana, incluindo prevenção a riscos climáticos e um Centro Inteligente de Comando e Controle."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um programa dessa escala movimenta a construção civil na Capital por vários anos. Obras de mobilidade e requalificação urbana tendem a valorizar os bairros atendidos e a destravar áreas hoje com infraestrutura precária."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: aprovados em comissão do Senado, veja para onde vão os R$ 862 milhões de Florianópolis",
+          "url": "https://ndmais.com.br/infraestrutura/aprovados-em-comissao-do-senado-veja-para-onde-vao-os-r-862-milhoes-de-florianopolis/"
+        }
+      ]
+    },
+    {
+      "slug": "industria-de-biodiesel-de-r-280-milhoes-da-cooperalfa-chega-a-92-em-chapeco",
+      "formato": "Em números",
+      "titulo": "Indústria de biodiesel de R$ 280 milhões da Cooperalfa chega a 92% em Chapecó e poderá produzir 1,15 milhão de litros por dia",
+      "resumo": "A Alfabiodiesel entrou na fase de testes dos equipamentos. Cerca de 60% da matéria-prima virá da indústria de esmagamento de soja do mesmo complexo.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de planta industrial. A Alfabiodiesel, em Chapecó, está em fase de testes dos equipamentos.",
+        "id": "industria-de-biodiesel-de-r-280-milhoes-da-cooperalfa-chega-a-92-em-chapeco",
+        "evitar": [
+          "pixabay:8231652"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Investimento",
+            "valor": "R$ 280 milhões",
+            "detalhe": "na Alfabiodiesel, em Chapecó"
+          },
+          {
+            "rotulo": "Capacidade diária",
+            "valor": "1,15 milhão de litros",
+            "detalhe": "equivalente a 34,5 milhões por mês"
+          },
+          {
+            "rotulo": "Execução da obra",
+            "valor": "92%",
+            "detalhe": "em fase de testes dos equipamentos"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Alfabiodiesel, indústria de biodiesel da Cooperalfa em Chapecó, no Oeste catarinense, chegou a 92% de execução e entrou na fase de testes dos equipamentos. Com investimento de R$ 280 milhões, a unidade poderá produzir até 1,15 milhão de litros por dia, o equivalente a 34,5 milhões de litros por mês em capacidade máxima."
+        },
+        {
+          "h": "Testes em andamento"
+        },
+        {
+          "p": "O comissionamento da instrumentação começou em 15 de novembro e já chegou a 98%. Em 2 de dezembro, começaram os testes a frio, que usam água para simular o percurso do óleo no processo. Em paralelo, avançam a montagem da caldeira, das plataformas de recebimento e carregamento e das estruturas de tratamento de água e efluentes."
+        },
+        {
+          "h": "Soja da própria cooperativa"
+        },
+        {
+          "p": "Cerca de 60% da matéria-prima virá da indústria de esmagamento de soja que já funciona no mesmo complexo da Cooperalfa. O projeto foi pensado para ampliar o aproveitamento industrial da soja e agregar valor à produção dos cooperados."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Industrialização no campo gera empregos qualificados e renda no Oeste. Grandes investimentos de cooperativas reforçam Chapecó como polo regional, com efeito direto na demanda por moradia e serviços na cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: indústria de biodiesel de R$ 280 milhões chega à fase final e poderá produzir 1,15 milhão de litros por dia em SC",
+          "url": "https://ndmais.com.br/economia/negocios/industria-de-biodiesel-de-r-280-milhoes-chega-a-fase-final-e-podera-produzir-115-milhao-de-litros-por-dia-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "camarao-laguna-pede-registro-de-indicacao-geografica-no-inpi",
+      "formato": "Notícia",
+      "titulo": "Camarão Laguna, do Litoral Sul de SC, pede registro de Indicação Geográfica para proteger a origem",
+      "resumo": "O pedido foi protocolado no INPI pela associação de criadores e pelo Sebrae. O território abrange 1,48 mil km² de lagoas entre Laguna, Imbituba, Imaruí, Pescaria Brava e Jaguaruna.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. O Camarão Laguna é cultivado e pescado no complexo lagunar do Sul catarinense.",
+        "id": "camarao-laguna-pede-registro-de-indicacao-geografica-no-inpi"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Área do complexo lagunar",
+            "valor": "1,48 mil km²",
+            "detalhe": "em cinco municípios"
+          },
+          {
+            "rotulo": "Reconhecem o nome",
+            "valor": "80%",
+            "detalhe": "dos moradores ouvidos nos municípios produtores"
+          },
+          {
+            "rotulo": "Reconhecem a qualidade",
+            "valor": "92%",
+            "detalhe": "dos entrevistados"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Associação Catarinense de Criadores de Camarão (ACCC) e o Sebrae protocolaram no INPI, na sexta-feira (4), o pedido de Indicação Geográfica do Camarão Laguna, cultivado e pescado no Litoral Sul de Santa Catarina. O processo começou há cerca de oito anos e busca reconhecer o produto como exclusivo da região, que tem o camarão mais falsificado do país."
+        },
+        {
+          "h": "O território"
+        },
+        {
+          "p": "O complexo lagunar delimitado tem 1,48 mil km² entre Laguna, Imbituba, Imaruí, Pescaria Brava e Jaguaruna, considerando ambientes naturais, fazendas de cultivo e áreas de pesca artesanal. Uma pesquisa com 300 moradores mostrou que 80% identificam o produto pelo nome Camarão Laguna e 92% reconhecem sua qualidade."
+        },
+        {
+          "h": "Regras de origem"
+        },
+        {
+          "p": "O pedido inclui pesquisa histórica e cultural e um caderno de especificações técnicas, aprovado em 2024, com regras de rastreabilidade ao longo da cadeia e cumprimento de normas sanitárias."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Produtos com Indicação Geográfica ganham valor de mercado e atraem turismo gastronômico. Para Laguna e as cidades vizinhas, o selo pode fortalecer a economia local e a imagem do Sul catarinense como destino."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: camarão mais falsificado do país é produzido em SC e busca registro de Indicação Geográfica",
+          "url": "https://ndmais.com.br/economia/agronegocios/camarao-mais-falsificado-do-brasil-e-de-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "easy-alert-de-criciuma-dobra-de-tamanho-e-atende-2-5-mil-edificios",
+      "formato": "Notícia",
+      "titulo": "Easy Alert, de Criciúma, dobra de tamanho e já organiza a manutenção de 2,5 mil edifícios em 22 estados",
+      "resumo": "A startup criada por engenheiros catarinenses digitaliza inspeções, contratos e manutenções preventivas de condomínios, com uma equipe de oito pessoas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa. A Easy Alert oferece uma plataforma digital para a gestão da manutenção de edifícios.",
+        "id": "easy-alert-de-criciuma-dobra-de-tamanho-e-atende-2-5-mil-edificios"
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Crescimento em 2026",
+            "valor": "100%",
+            "detalhe": "segundo a empresa"
+          },
+          {
+            "rotulo": "Edifícios atendidos",
+            "valor": "2,5 mil",
+            "detalhe": "aproximadamente"
+          },
+          {
+            "rotulo": "Estados",
+            "valor": "22",
+            "detalhe": "com clientes da plataforma"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A Easy Alert, startup de Criciúma, cresceu 100% em 2026 e já atende cerca de 2,5 mil edifícios em 22 estados, com uma equipe de oito pessoas. Fundada por engenheiros catarinenses, a empresa desenvolveu uma plataforma digital para a gestão da manutenção de edificações."
+        },
+        {
+          "h": "Fim das planilhas"
+        },
+        {
+          "p": "Inspeções, contratos, equipamentos, prestadores e manutenções preventivas costumam ficar espalhados em planilhas e documentos que se perdem nas trocas de gestão. A plataforma centraliza essas informações para síndicos e administradoras que cuidam de vários condomínios."
+        },
+        {
+          "h": "Três dores"
+        },
+        {
+          "p": "Segundo o fundador, Iago Sartor, a manutenção é um problema por três motivos: falta de conhecimento, processos falhos e falta de tempo, os pilares em que a empresa concentra a solução."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Manutenção em dia preserva o valor do imóvel e evita gastos maiores no futuro. Para quem investe em apartamentos, condomínios com gestão profissional e documentada são um diferencial na hora de alugar ou revender."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: Easy Alert cresce 100% em 2026 e atende 2,5 mil edifícios no Brasil",
+          "url": "https://economiasc.com/2026/12/08/easy-alert-cresce-100-em-2026-e-atende-25-mil-edificios-no-brasil/"
+        }
+      ]
+    },
+    {
+      "slug": "exportacoes-de-sc-crescem-5-em-2026-puxadas-por-industria-e-carne-suina",
+      "formato": "Gráfico",
+      "titulo": "Exportações de SC crescem 5% em 2026, puxadas por bens industriais e carne suína",
+      "resumo": "Em novembro, as vendas de motores e geradores elétricos subiram 26%, e as de partes de motores, 61%. A carne suína avançou 9% com a demanda do Japão.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de guindastes portuários. As exportações catarinenses cresceram 5% em 2026.",
+        "id": "exportacoes-de-sc-crescem-5-em-2026-puxadas-por-industria-e-carne-suina",
+        "evitar": [
+          "pixabay:3241229"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Destaques das exportações de SC em novembro",
+        "unidade": "US$ milhões",
+        "itens": [
+          {
+            "rotulo": "Carne suína (+9%)",
+            "valor": 125.7,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Motores e geradores elétricos (+26%)",
+            "valor": 65.9,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Partes de motores (+61%)",
+            "valor": 42.1,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Economia SC, com dados de comércio exterior de novembro de 2026."
+      },
+      "corpo": [
+        {
+          "p": "As exportações de Santa Catarina cresceram 5% em 2026, e as importações, 10,6%, chegando a US$ 34,65 bilhões de janeiro a novembro. O avanço das vendas de bens industriais e de carne suína sustentou o resultado das exportações do estado."
+        },
+        {
+          "h": "Indústria em alta"
+        },
+        {
+          "p": "Em novembro, os embarques de motores e geradores elétricos somaram US$ 65,9 milhões, alta de 26%, e os de partes de motores, US$ 42,1 milhões, alta de 61%, com destaque para blocos de motores. O crescimento acompanha a demanda por infraestrutura energética e digital, inclusive nos Estados Unidos."
+        },
+        {
+          "h": "Japão puxa a carne suína"
+        },
+        {
+          "p": "A carne suína foi o principal produto exportado no mês, com US$ 125,7 milhões e alta de 9%, impulsionada pela demanda do Japão. Os cinco principais mercados concentraram cerca de 41% das exportações catarinenses no ano."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma pauta exportadora diversificada, com peso crescente da indústria de alto valor, dá estabilidade à economia catarinense. Isso sustenta empregos e renda em polos como Jaraguá do Sul, Joinville e o Oeste do estado."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: exportações de SC crescem 5% e importações avançam 10,6% em 2026",
+          "url": "https://economiasc.com/2026/12/07/exportacoes-de-sc-crescem-5-e-importacoes-avancam-106-em-2026/"
+        }
+      ]
+    }
+  ]
+}
