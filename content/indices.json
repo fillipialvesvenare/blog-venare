@@ -1,15 +1,15 @@
 {
-  "atualizado_em": "2026-12-09",
+  "atualizado_em": "2026-12-10",
   "indices": [
     {
       "id": "selic",
       "nome": "Selic",
       "valor": "13,75%",
       "unidade": "ao ano",
-      "referencia": "Copom, 4/11/2026",
-      "nota": "Mantida após cinco cortes seguidos",
+      "referencia": "Copom, 9/12/2026",
+      "nota": "Mantida pela segunda reunião seguida",
       "fonte": "Banco Central (Copom)",
-      "url": "https://www.poder360.com.br/poder-economia/copom-mantem-selic-em-1375-e-confirma-aposta-do-mercado/"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
     },
     {
       "id": "ipca",
@@ -110,33 +110,27 @@
       }
     ]
   },
-  "agenda": [
-    {
-      "data": "2026-12-09",
-      "evento": "Decisão da Selic, última reunião do ano",
-      "orgao": "Copom"
-    }
-  ],
+  "agenda": [],
   "ticker": [
     {
       "nome": "Dólar",
-      "valor": "R$ 5,72",
-      "var": "+0,53%",
-      "dir": "alta",
-      "ref": "fechamento 08/12"
+      "valor": "R$ 5,68",
+      "var": "-0,70%",
+      "dir": "baixa",
+      "ref": "fechamento 09/12"
     },
     {
       "nome": "Ibovespa",
-      "valor": "167.726 pts",
-      "var": "-0,68%",
-      "dir": "baixa",
-      "ref": "fechamento 08/12"
+      "valor": "168.112 pts",
+      "var": "+0,23%",
+      "dir": "alta",
+      "ref": "fechamento 09/12"
     },
     {
       "nome": "Selic",
       "valor": "13,75%",
       "dir": "estavel",
-      "ref": "ao ano, Copom 4/11"
+      "ref": "ao ano, Copom 9/12"
     },
     {
       "nome": "CDI",
@@ -187,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 08/12/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 09/12/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }

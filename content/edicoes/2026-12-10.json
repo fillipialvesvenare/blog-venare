@@ -1,0 +1,311 @@
+{
+  "data": "2026-12-10",
+  "publicacoes": [
+    {
+      "slug": "copom-mantem-selic-em-13-75-na-ultima-reuniao-do-ano",
+      "formato": "Gráfico",
+      "titulo": "Copom mantém a Selic em 13,75% na última reunião do ano, depois de cinco cortes em 2026",
+      "resumo": "A decisão foi unânime e esperada pelo mercado. A taxa ficou em 15% de junho de 2025 a março deste ano e caiu entre abril e setembro.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de moedas empilhadas. A Selic é a taxa básica de juros da economia brasileira.",
+        "id": "copom-mantem-selic-em-13-75-na-ultima-reuniao-do-ano",
+        "evitar": [
+          "pixabay:6547089"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Taxa Selic",
+        "unidade": "% ao ano",
+        "itens": [
+          {
+            "rotulo": "Jun/2025 a mar/2026",
+            "valor": 15,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Atual (mantida em 9/12/2026)",
+            "valor": 13.75,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Banco Central (Copom), via Agência Brasil."
+      },
+      "corpo": [
+        {
+          "p": "O Comitê de Política Monetária (Copom) do Banco Central manteve, por unanimidade, a taxa Selic em 13,75% ao ano na quarta-feira (9), na última reunião de 2026. Foi a segunda manutenção seguida, e a decisão era esperada pelo mercado financeiro."
+        },
+        {
+          "h": "O caminho dos juros"
+        },
+        {
+          "p": "De junho de 2025 a março deste ano, a Selic ficou em 15% ao ano, o maior nível em quase 20 anos. De abril a setembro, o Copom cortou os juros cinco vezes, em um cenário de queda da inflação. Em comunicado, o comitê afirmou que o momento exige cuidado e não deu pistas sobre os próximos passos."
+        },
+        {
+          "h": "Inflação e meta"
+        },
+        {
+          "p": "A meta de inflação é de 3%, com tolerância de 1,5 ponto percentual para cima ou para baixo, apurada pelo acumulado de 12 meses."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Com a Selic estável, as taxas do crédito imobiliário tendem a ficar no patamar atual nas próximas semanas. Para quem planeja financiar, vale acompanhar as próximas reuniões do Copom, já que qualquer retomada dos cortes melhora as condições de compra."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil: Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+        }
+      ]
+    },
+    {
+      "slug": "balneario-shopping-prepara-expansao-de-r-250-milhoes-e-chegara-a-430-lojas",
+      "formato": "Gráfico",
+      "titulo": "Balneário Shopping prepara expansão de R$ 250 milhões, chegará a 430 lojas e deve gerar mil empregos",
+      "resumo": "A área bruta locável passará de 43 mil m² para 55 mil m², com mais de 100 novas operações, incluindo restaurantes e lojas internacionais.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de interior de shopping. O Balneário Shopping, em Balneário Camboriú, terá mais de 100 novas operações.",
+        "id": "balneario-shopping-prepara-expansao-de-r-250-milhoes-e-chegara-a-430-lojas",
+        "evitar": [
+          "pixabay:7340181"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Balneário Shopping antes e depois da expansão",
+        "unidade": "lojas",
+        "itens": [
+          {
+            "rotulo": "Hoje",
+            "valor": 329,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Após a expansão",
+            "valor": 430,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Grupo Almeida Júnior, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Grupo Almeida Júnior apresentou à Prefeitura de Balneário Camboriú, na quarta-feira (9), o projeto de expansão do Balneário Shopping, com investimento de cerca de R$ 250 milhões. A área bruta locável passará de 43 mil m² para 55 mil m², e o número de lojas, de 329 para 430."
+        },
+        {
+          "h": "Mais de mil empregos"
+        },
+        {
+          "p": "Serão mais de 100 novas operações, incluindo restaurantes e lojas internacionais, além de novas áreas para os consumidores. A previsão é gerar mais de mil empregos diretos. Segundo o grupo, o shopping já é o maior empregador da cidade, com 3,5 mil trabalhadores diretos."
+        },
+        {
+          "h": "Novas frentes de crescimento"
+        },
+        {
+          "p": "O CEO do grupo, Jaimes de Almeida Júnior, afirmou que o novo Plano Diretor cria condições para investimentos nos bairros entre a Avenida Brasil e a BR-101, e citou o corredor da Avenida das Flores como uma região que deve se transformar com a construção civil."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um shopping maior e com marcas internacionais valoriza o entorno e atrai moradores para os bairros próximos. A indicação de crescimento na região entre a Avenida Brasil e a BR-101 é um sinal a acompanhar para quem busca imóveis com potencial de valorização em Balneário Camboriú."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: shopping de Balneário Camboriú prepara expansão de R$ 250 milhões, ganhará 12 mil m² e passará a ter 430 lojas",
+          "url": "https://ndmais.com.br/economia/negocios/shopping-de-balneario-camboriu-prepara-expansao-de-r-250-milhoes-ganhara-12-mil-m%c2%b2-e-passara-a-ter-430-lojas/"
+        }
+      ]
+    },
+    {
+      "slug": "dimas-e-melnick-criam-joint-venture-para-alto-padrao-em-florianopolis",
+      "formato": "Notícia",
+      "titulo": "Dimas e Melnick criam joint venture para projetos de alto padrão em Florianópolis, com terrenos em Jurerê e no Centro",
+      "resumo": "A parceria entre a construtora catarinense e a incorporadora gaúcha começa com quatro terrenos em carteira no Centro e no Norte da Ilha.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de sala de apartamento com vista para o mar. A joint venture vai desenvolver empreendimentos de alto padrão em Florianópolis.",
+        "id": "dimas-e-melnick-criam-joint-venture-para-alto-padrao-em-florianopolis",
+        "evitar": [
+          "pixabay:4039275"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Terrenos em carteira",
+            "valor": "4",
+            "detalhe": "no Centro e no Norte da Ilha, incluindo Jurerê"
+          },
+          {
+            "rotulo": "Melnick",
+            "valor": "55 anos",
+            "detalhe": "de atuação, com sede no Rio Grande do Sul"
+          },
+          {
+            "rotulo": "Dimas",
+            "valor": "40 anos",
+            "detalhe": "mais de, no mercado catarinense"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A construtora catarinense Dimas e a incorporadora gaúcha Melnick anunciaram uma joint venture para desenvolver empreendimentos de alto padrão em Santa Catarina. A operação começa com quatro terrenos em carteira, no Centro e no Norte da Ilha, em Florianópolis, incluindo Jurerê."
+        },
+        {
+          "h": "Parceria de longo prazo"
+        },
+        {
+          "p": "A união formaliza e amplia uma relação iniciada em 2025, quando as empresas anunciaram o primeiro projeto conjunto em Jurerê. Agora, a parceria ganha estrutura de longo prazo, com uma carteira de novos negócios."
+        },
+        {
+          "h": "Quem são"
+        },
+        {
+          "p": "Com 55 anos de atuação, a Melnick é uma das principais incorporadoras do Rio Grande do Sul e busca ampliar a presença em Santa Catarina. A Dimas agrega conhecimento local e mais de 40 anos de experiência no alto padrão. Segundo o CEO, Daniel Dimas, a parceria permite desenvolver projetos de maior escala."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de incorporadoras de fora do estado, em parceria com empresas locais, mostra a atratividade do mercado de alto padrão de Florianópolis. Mais capital e escala tendem a ampliar a oferta de lançamentos em regiões nobres como Jurerê e o Centro."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Dimas e Melnick criam joint venture para projetos de alto padrão em SC",
+          "url": "https://ndmais.com.br/economia/negocios/dimas-e-melnick-criam-joint-venture-para-projetos-de-alto-padrao-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "weg-compra-controle-de-distribuidora-no-canada-por-r-481-milhoes",
+      "formato": "Em números",
+      "titulo": "WEG, de Jaraguá do Sul, compra controle de distribuidora no Canadá por R$ 481 milhões após quase 50 anos de parceria",
+      "resumo": "A multinacional catarinense vai adquirir 51% da V.J. Pamensky, com sede em Toronto e faturamento de cerca de R$ 742 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de equipamento industrial. A WEG fabrica motores e equipamentos elétricos em Jaraguá do Sul.",
+        "id": "weg-compra-controle-de-distribuidora-no-canada-por-r-481-milhoes",
+        "evitar": [
+          "pixabay:2745619"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Valor da compra",
+            "valor": "R$ 481 milhões",
+            "detalhe": "CAD 120,2 milhões, por 51%"
+          },
+          {
+            "rotulo": "Faturamento da distribuidora",
+            "valor": "R$ 742 milhões",
+            "detalhe": "aproximadamente, no último exercício"
+          },
+          {
+            "rotulo": "Parceria",
+            "valor": "Desde 1977",
+            "detalhe": "quase 50 anos"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "A WEG, multinacional de Jaraguá do Sul, no Norte catarinense, anunciou acordo de CAD 120,2 milhões, cerca de R$ 481 milhões, para adquirir 51% e assumir o controle da V.J. Pamensky Canada, distribuidora de produtos industriais parceira da empresa desde 1977."
+        },
+        {
+          "h": "A distribuidora"
+        },
+        {
+          "p": "Fundada em 1977, a V.J. Pamensky tem sede em Toronto e operações em Montreal, Edmonton, Winnipeg e Vancouver, além de escritório em Calgary. No último exercício, faturou CAD 185,5 milhões, cerca de R$ 742 milhões. O contrato prevê a possibilidade de a WEG ampliar a participação no futuro."
+        },
+        {
+          "h": "Expansão internacional"
+        },
+        {
+          "p": "A compra é mais um passo da estratégia da WEG de ampliar a presença em mercados estratégicos e ficar mais perto dos clientes no exterior."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A expansão global de uma das maiores indústrias do país reforça a força econômica do Norte catarinense. Sede, centros de engenharia e empregos qualificados sustentam a demanda imobiliária em Jaraguá do Sul e cidades vizinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: gigante de SC, WEG anuncia compra de distribuidora no Canadá por R$ 481 milhões",
+          "url": "https://ndmais.com.br/economia/negocios/weg-compra-distribuidora-canada-481-milhoes/"
+        }
+      ]
+    },
+    {
+      "slug": "folianopolis-tera-quatro-dias-em-2027-e-turista-gasta-em-media-r-5-2-mil",
+      "formato": "Notícia",
+      "titulo": "Folianópolis terá quatro dias pela primeira vez em 2027; turista gasta em média R$ 5,2 mil em Florianópolis",
+      "resumo": "Pesquisa da CIT Floripa com 957 participantes estima impacto direto de R$ 50,5 milhões, com a maior parte em hospedagem, alimentação e bebidas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de confete. O Folianópolis completa 20 edições em 2027, com quatro dias de programação.",
+        "id": "folianopolis-tera-quatro-dias-em-2027-e-turista-gasta-em-media-r-5-2-mil",
+        "evitar": [
+          "pixabay:4671748"
+        ]
+      },
+      "visual": {
+        "tipo": "comparacao",
+        "itens": [
+          {
+            "rotulo": "Gasto médio por turista",
+            "valor": "R$ 5.264",
+            "detalhe": "segundo a CIT Floripa"
+          },
+          {
+            "rotulo": "Impacto econômico direto",
+            "valor": "R$ 50,5 milhões",
+            "detalhe": "projetado"
+          },
+          {
+            "rotulo": "Edição de 2027",
+            "valor": "4 dias",
+            "detalhe": "pela primeira vez, na 20ª edição"
+          }
+        ]
+      },
+      "corpo": [
+        {
+          "p": "O Folianópolis, carnaval fora de época de Florianópolis, terá pela primeira vez quatro dias de programação em 2027, na 20ª edição. O anúncio foi feito em reunião da Associação Empresarial de Florianópolis (ACIF), junto com uma pesquisa sobre o impacto do evento na cidade."
+        },
+        {
+          "h": "Turista de alto consumo"
+        },
+        {
+          "p": "O levantamento da Central de Inteligência em Turismo de Floripa (CIT Floripa), com 957 participantes, aponta gasto médio de R$ 5.264,74 por turista e impacto econômico direto projetado de R$ 50,54 milhões. Hospedagem, alimentação e bebidas concentram R$ 28,51 milhões."
+        },
+        {
+          "h": "Quem vem"
+        },
+        {
+          "p": "O público tem idade média de 35 anos: 80,9% têm ensino superior, 44,7% ganham mais de R$ 7 mil por mês e 93% disseram que o evento motivou a viagem. A maioria fica de quatro a sete dias na cidade, e 22,7% visitavam Florianópolis pela primeira vez."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Grandes eventos fora do verão trazem turistas de alta renda que ficam vários dias na Capital. Um dia a mais de programação amplia a demanda por hospedagem e locação de temporada no período."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: Folianópolis anuncia ampliação para quatro dias em 2027 (pesquisa CIT Floripa)",
+          "url": "https://economiasc.com/2026/12/08/com-impacto-economico-de-r-206-milhoes-folianopolis-anuncia-ampliacao-para-quatro-dias-em-2027/"
+        }
+      ]
+    }
+  ]
+}
