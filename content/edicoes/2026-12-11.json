@@ -1,0 +1,264 @@
+{
+  "data": "2026-12-11",
+  "publicacoes": [
+    {
+      "slug": "bairro-planejado-em-tijucas-valoriza-115-em-seis-anos",
+      "formato": "Gráfico",
+      "titulo": "Bairro planejado em Tijucas valoriza 115% em seis anos e entrega primeira fase com 90% dos lotes vendidos",
+      "resumo": "No Flores de Sal, o metro quadrado passou de R$ 650 para R$ 1.400. A primeira etapa, de 50 hectares, será inaugurada neste sábado (12), oito meses antes do prazo.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de projeto de loteamento residencial. O Flores de Sal fica em Tijucas, na Grande Florianópolis.",
+        "id": "bairro-planejado-em-tijucas-valoriza-115-em-seis-anos",
+        "evitar": [
+          "pixabay:6047786"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço do metro quadrado no Flores de Sal",
+        "unidade": "R$ por m²",
+        "itens": [
+          {
+            "rotulo": "Há seis anos",
+            "valor": 650,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Hoje",
+            "valor": 1400,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Grupo Petrasalis, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O bairro planejado Flores de Sal, em Tijucas, na Grande Florianópolis, inaugura a primeira fase neste sábado (12). Em seis anos, o preço do metro quadrado no empreendimento passou de R$ 650 para R$ 1.400, uma valorização de 115,4%, segundo o Grupo Petrasalis, responsável pelo projeto."
+        },
+        {
+          "h": "Nove em cada dez lotes vendidos"
+        },
+        {
+          "p": "A primeira etapa ocupa 50 hectares e será entregue com oito meses de antecedência. Dos 623 lotes desta fase, mais de 560 já foram vendidos, cerca de 90% do total. A estrutura inclui sistema viário, saneamento e iluminação pública em LED, além de parque com lago, pista de caminhada, ciclovia, quadras e praças."
+        },
+        {
+          "h": "Oito fases e o primeiro prédio"
+        },
+        {
+          "p": "O masterplan prevê oito fases em 600 hectares. O pedido de construção do primeiro edifício residencial, com mais de 200 apartamentos, já foi protocolado na Prefeitura de Tijucas, com lançamento previsto para fevereiro de 2027. A inauguração deste sábado tem programação gratuita das 9h às 20h."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Com a primeira fase quase toda vendida e sete etapas ainda por vir, o empreendimento mostra demanda forte por lotes na Grande Florianópolis fora da Ilha. O lançamento do primeiro prédio, em fevereiro, é o próximo marco a acompanhar para quem avalia entrar na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: bairro planejado em Tijucas valoriza 115% em seis anos e entrega primeira fase com 90% dos lotes vendidos",
+          "url": "https://ndmais.com.br/economia/negocios/bairro-planejado-em-tijucas-valoriza-115-em-seis-anos-e-entrega-primeira-fase-com-90-dos-lotes-vendidos/"
+        }
+      ]
+    },
+    {
+      "slug": "beira-mar-de-barreiros-de-r-280-milhoes-avanca-no-licenciamento",
+      "formato": "Notícia",
+      "titulo": "Beira-Mar de Barreiros, obra de R$ 280 milhões em São José, avança com pedido de licença ambiental",
+      "resumo": "A prefeitura entrega ao IMA nesta sexta-feira (11) os documentos para a licença de instalação. Quatro consórcios disputam a obra, e a licitação deve terminar até 18 de dezembro.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de calçadão e marina à beira-mar. A Beira-Mar de Barreiros será construída em São José, na Grande Florianópolis.",
+        "id": "beira-mar-de-barreiros-de-r-280-milhoes-avanca-no-licenciamento",
+        "evitar": [
+          "pixabay:10591365"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 280 milhões",
+        "legenda": "é o custo estimado da Beira-Mar de Barreiros, em São José"
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de São José, na Grande Florianópolis, entrega nesta sexta-feira (11) ao Instituto do Meio Ambiente de Santa Catarina (IMA) os documentos que faltam para a análise da licença ambiental de instalação da Beira-Mar de Barreiros, obra estimada em R$ 280 milhões."
+        },
+        {
+          "h": "Licença prévia já garantida"
+        },
+        {
+          "p": "O município já tem a licença ambiental prévia, primeira etapa do processo. Agora o IMA vai avaliar os projetos técnicos e os demais requisitos para emitir a licença de instalação, que autoriza o início das obras."
+        },
+        {
+          "h": "Quatro consórcios na disputa"
+        },
+        {
+          "p": "Em paralelo, a prefeitura trabalha para concluir a licitação internacional até 18 de dezembro. Quatro consórcios disputam a obra, liderados por empresas de Chapecó, Brasília, Curitiba e São Paulo. O julgamento é por técnica e preço, com 15 critérios técnicos, e os envelopes somam mais de 5 mil páginas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Obras de orla costumam mudar o perfil dos bairros que atravessam. Com o licenciamento e a licitação andando ao mesmo tempo, Barreiros entra no radar de quem procura imóveis na Grande Florianópolis com potencial de valorização ligado a infraestrutura."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: projeto da Beira-Mar de Barreiros que vai custar R$ 280 milhões avança com pedido de licença ambiental",
+          "url": "https://ndmais.com.br/infraestrutura/obras-da-beira-mar-de-barreiros-que-vao-custar-r-280-milhoes-avanca/"
+        }
+      ]
+    },
+    {
+      "slug": "autodromo-de-chapeco-tera-museu-do-automobilismo-de-r-10-milhoes",
+      "formato": "Gráfico",
+      "titulo": "Autódromo de Chapecó, com pista de padrão F1, terá museu do automobilismo de R$ 10 milhões",
+      "resumo": "O museu terá 1.144 m² e espaço para até 60 veículos. Os recursos estão previstos no orçamento estadual de 2027, e o complexo todo soma cerca de R$ 120 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pista de corrida. O Autódromo Internacional de Chapecó fica no Oeste de Santa Catarina.",
+        "id": "autodromo-de-chapeco-tera-museu-do-automobilismo-de-r-10-milhoes",
+        "evitar": [
+          "pixabay:4920277",
+          "pixabay:930715"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Investimentos no complexo do autódromo",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Complexo do autódromo",
+            "valor": 120,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Museu do Automobilismo",
+            "valor": 10,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores aproximados. Fonte: Automóvel Clube Chapecó, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Autódromo Internacional de Chapecó, no Oeste de Santa Catarina, vai ganhar um Museu do Automobilismo com espaço para expor até 60 veículos, entre carros de competição e caminhões. O projeto prevê 1.144 m² e investimento de R$ 10 milhões, com recursos previstos no orçamento estadual de 2027."
+        },
+        {
+          "h": "Um prédio em forma de pista"
+        },
+        {
+          "p": "Elaborado pelo escritório Bragaglia Arquitetos, o projeto se inspira no traçado de uma pista: a estrutura terá formato de curva ascendente, com pé-direito de quatro a sete metros. O museu ficará na entrada do autódromo, perto do lago, e terá também café e espaço para eventos."
+        },
+        {
+          "h": "Pista com tecnologia de Fórmula 1"
+        },
+        {
+          "p": "A pista usa um revestimento especial presente em circuitos de Fórmula 1, escolhido para suportar altas velocidades e aumentar a segurança dos pilotos. O autódromo integra um projeto de cerca de R$ 120 milhões, que busca colocar Chapecó no circuito de grandes eventos do automobilismo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um complexo capaz de receber competições de alto nível e um museu como atrativo turístico aumentam o fluxo de visitantes em Chapecó. Isso tende a favorecer hotelaria, gastronomia e serviços no Oeste catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: autódromo com pista padrão F1 terá museu do automobilismo de R$ 10 milhões em SC",
+          "url": "https://ndmais.com.br/infraestrutura/autodromo-com-pista-padrao-f1-tera-museu-do-automobilismo-de-r-10-milhoes-com-espaco-para-expor-ate-60-veiculos-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "dipaes-investe-r-50-milhoes-e-chega-a-4-milhoes-de-paes-por-dia",
+      "formato": "Em números",
+      "titulo": "Dipães investe R$ 50 milhões e passa a produzir até 4 milhões de pães por dia com nova linha em Itajaí",
+      "resumo": "Fundada em São Miguel do Oeste, a empresa inaugurou em 4 de dezembro uma nova linha de pão francês e diz viver em 2026 o maior crescimento de sua história.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pães franceses. A Dipães do Brasil tem fábricas em Paraíso e em Itajaí.",
+        "id": "dipaes-investe-r-50-milhoes-e-chega-a-4-milhoes-de-paes-por-dia",
+        "evitar": [
+          "pixabay:1845933"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "4 milhões",
+        "legenda": "de pães por dia é a nova capacidade da Dipães do Brasil"
+      },
+      "corpo": [
+        {
+          "p": "A Dipães do Brasil investiu mais de R$ 50 milhões em tecnologia e modernização ao longo de 2026 e ampliou sua capacidade para até 4 milhões de pães por dia. A nova linha de produção de pão francês foi inaugurada em 4 de dezembro, na fábrica de Itajaí, no Litoral Norte catarinense."
+        },
+        {
+          "h": "Do Extremo-Oeste ao litoral"
+        },
+        {
+          "p": "Fundada em 2002, em São Miguel do Oeste, a empresa é focada em pães ultracongelados. Em 2012 inaugurou uma planta em Paraíso, no Extremo-Oeste, e a unidade de Itajaí começou a produzir em fevereiro de 2025. A companhia mantém ainda um centro de distribuição em Curitiba."
+        },
+        {
+          "h": "Ano de recorde"
+        },
+        {
+          "p": "Segundo a empresa, a ampliação reforça sua posição como a maior produtora de pão francês do estado, e 2026 registra o maior crescimento de sua história, puxado por novos clientes e parcerias comerciais."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A expansão de indústrias no Litoral Norte gera empregos e aumenta a procura por moradia e galpões na região de Itajaí, um dos mercados imobiliários mais ativos de Santa Catarina."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: gigante da panificação investe R$ 50 milhões e amplia produção para 4 milhões de pães por dia em SC",
+          "url": "https://ndmais.com.br/economia/negocios/gigante-da-panificacao-investe-r-50-milhoes-e-amplia-producao-para-4-milhoes-de-paes-por-dia-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "vinho-catarinense-com-uva-piwi-conquista-medalha-de-ouro",
+      "formato": "Notícia",
+      "titulo": "Vinho catarinense feito com uva resistente a fungos conquista ouro na primeira safra comercial",
+      "resumo": "O vinho da Vinícola Panceri, de Tangará, usa a variedade PIWI Felicia, selecionada pela Epagri e pela UFSC após uma década de testes. A uva reduz em 60% o uso de defensivos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de vinhedo. As variedades PIWI foram testadas em cinco regiões de Santa Catarina.",
+        "id": "vinho-catarinense-com-uva-piwi-conquista-medalha-de-ouro"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "60%",
+        "legenda": "a menos de defensivos com as variedades PIWI, segundo a Epagri"
+      },
+      "corpo": [
+        {
+          "p": "Um vinho da Vinícola Panceri, de Tangará, no Meio-Oeste catarinense, conquistou a medalha de ouro no Concours Mondial Bruxelles – Brasil Selection 2026, no início de novembro, logo na primeira safra comercial. O rótulo é feito com a Felicia, uma variedade de uva PIWI."
+        },
+        {
+          "h": "Uma década de pesquisa"
+        },
+        {
+          "p": "PIWI vem de uma palavra alemã que significa resistente a fungos. Em 2014, a Epagri e a UFSC firmaram acordo com o Instituto Julius Kühn, da Alemanha, e a Fundação Edmund Mach, da Itália, para testar essas uvas no clima catarinense. Foram mais de 50 variedades em cinco áreas, e após nove safras duas foram escolhidas: Calardis Blanc e Felicia."
+        },
+        {
+          "h": "Menos custo, mais produtividade"
+        },
+        {
+          "p": "Segundo a Epagri, com as variedades PIWI o produtor usa 60% menos defensivos e ainda aumenta a produtividade. Os primeiros cultivos comerciais começaram em 2024 e já reúnem dezenas de produtores, com interesse crescente após o lançamento dos primeiros vinhos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Prêmios internacionais fortalecem o enoturismo da serra e do Meio-Oeste catarinense, que atrai visitantes para vinícolas, pousadas e restaurantes da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: vinho catarinense conquista ouro com nova variedade de uva",
+          "url": "https://economiasc.com/2026/12/07/da-pesquisa-ao-mercado-vinho-catarinense-conquista-ouro-com-nova-variedade-de-uva/"
+        }
+      ]
+    }
+  ]
+}
