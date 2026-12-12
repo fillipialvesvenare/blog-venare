@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-12",
   "indices": [
     {
       "id": "selic",
@@ -14,12 +14,12 @@
     {
       "id": "ipca",
       "nome": "IPCA 12 meses",
-      "valor": "4,63%",
+      "valor": "4,82%",
       "unidade": "inflação oficial",
-      "referencia": "IBGE, outubro/2026",
+      "referencia": "IBGE, novembro/2026",
       "nota": "Acima do teto da meta (4,50%)",
       "fonte": "IBGE",
-      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
     },
     {
       "id": "fipezap-br",
@@ -114,17 +114,17 @@
   "ticker": [
     {
       "nome": "Dólar",
-      "valor": "R$ 5,78",
-      "var": "+1,71%",
-      "dir": "alta",
-      "ref": "fechamento 10/12"
+      "valor": "R$ 5,75",
+      "var": "-0,54%",
+      "dir": "baixa",
+      "ref": "fechamento 11/12"
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.566 pts",
-      "var": "-1,51%",
+      "valor": "165.174 pts",
+      "var": "-0,24%",
       "dir": "baixa",
-      "ref": "fechamento 10/12"
+      "ref": "fechamento 11/12"
     },
     {
       "nome": "Selic",
@@ -140,9 +140,9 @@
     },
     {
       "nome": "IPCA 12m",
-      "valor": "4,63%",
+      "valor": "4,82%",
       "dir": "alta",
-      "ref": "IBGE, out/26"
+      "ref": "IBGE, nov/26"
     },
     {
       "nome": "IGP-M 12m",
@@ -181,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 10/12/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 11/12/2026 (Agência Brasil). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }

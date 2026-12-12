@@ -1,0 +1,263 @@
+{
+  "data": "2026-12-12",
+  "publicacoes": [
+    {
+      "slug": "fg-empreendimentos-completa-25-anos-e-projeta-r-5-2-bilhoes-ate-2030",
+      "formato": "Gráfico",
+      "titulo": "FG Empreendimentos completa 25 anos e projeta R$ 5,2 bilhões em investimentos até 2030",
+      "resumo": "A construtora de Balneário Camboriú tem 4,5 milhões de m² em terrenos, com potencial de R$ 130 bilhões em vendas, e prepara hotéis, um resort na Praia Brava e um Open Shopping.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédios residenciais altos. A FG Empreendimentos tem sede em Balneário Camboriú.",
+        "id": "fg-empreendimentos-completa-25-anos-e-projeta-r-5-2-bilhoes-ate-2030",
+        "evitar": [
+          "pixabay:6047786"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Valor Geral de Vendas potencial da FG",
+        "unidade": "R$ bilhões",
+        "itens": [
+          {
+            "rotulo": "Incorporado só em 2026",
+            "valor": 35,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Carteira total de terrenos",
+            "valor": 130,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores potenciais estimados pela empresa. O de 2026 é \"superior a R$ 35 bilhões\". Fonte: FG Empreendimentos, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A FG Empreendimentos, construtora de arranha-céus de luxo com sede em Balneário Camboriú, completou 25 anos e projeta investir R$ 5,2 bilhões até 2030 em incorporação imobiliária, hotelaria, turismo, serviços e varejo. O aniversário foi celebrado na quinta-feira (10)."
+        },
+        {
+          "h": "Carteira de R$ 130 bilhões"
+        },
+        {
+          "p": "A empresa reúne cerca de 4,5 milhões de m² em terrenos, com potencial estimado de R$ 130 bilhões em Valor Geral de Vendas (VGV). Só em 2026, incorporou mais de 1,2 milhão de m², com VGV potencial acima de R$ 35 bilhões. Hoje são 16 empreendimentos entre pré-obra e construção, que somam cerca de 1,2 milhão de m²."
+        },
+        {
+          "h": "Hotéis, resort e shopping"
+        },
+        {
+          "p": "O novo ciclo inclui projetos residenciais e empresariais, três empreendimentos hoteleiros e um complexo de uso misto com resort na Praia Brava, em Itajaí. Também está previsto um Open Shopping, com lançamento para o fim de 2027, além da ampliação da presença internacional da marca."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um plano de R$ 5,2 bilhões concentrado em Balneário Camboriú e na Praia Brava reforça o eixo do Litoral Norte como um dos mais disputados do país no alto padrão. Novos hotéis e um shopping a céu aberto tendem a ampliar a demanda por imóveis e por locação de temporada na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: construtora de arranha-céus de luxo em Balneário Camboriú completa 25 anos e projeta R$ 5,2 bilhões em investimentos até 2030",
+          "url": "https://ndmais.com.br/economia/negocios/construtora-de-arranha-ceus-de-luxo-em-balneario-camboriu-completa-25-anos-e-projeta-r-52-bilhoes-em-investimentos-ate-2030-estamos-preparados/"
+        }
+      ]
+    },
+    {
+      "slug": "sao-jose-aprova-523-alvaras-de-construcao-em-2026",
+      "formato": "Gráfico",
+      "titulo": "São José aprova 523 alvarás de construção em 2026, com quase 389 mil m² de novas obras",
+      "resumo": "A cidade vizinha de Florianópolis também emitiu 332 habite-se e aprovou cinco loteamentos. A população chegou a 301.218 habitantes, cerca de 15 novos moradores por dia.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio em construção. São José fica na Grande Florianópolis.",
+        "id": "sao-jose-aprova-523-alvaras-de-construcao-em-2026"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Construção em São José em 2026 (até 8/12)",
+        "unidade": "mil m²",
+        "itens": [
+          {
+            "rotulo": "Obras concluídas (habite-se)",
+            "valor": 352.4,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Novas obras autorizadas",
+            "valor": 388.7,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Prefeitura de São José, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de São José, na Grande Florianópolis, aprovou 523 alvarás de construção entre 1º de janeiro e 8 de dezembro de 2026, entre empreendimentos residenciais, comerciais e de uso misto. Somados, os projetos representam 388.742 m² de novas edificações."
+        },
+        {
+          "h": "Obras prontas e novos loteamentos"
+        },
+        {
+          "p": "No mesmo período, foram emitidos 332 habite-se, que liberam a ocupação dos imóveis, equivalentes a 352.412 m² de construções prontas. Cinco novos loteamentos também foram aprovados, com cerca de 547,9 mil m² destinados à expansão urbana."
+        },
+        {
+          "h": "15 novos moradores por dia"
+        },
+        {
+          "p": "Em 2026, São José chegou a 301.218 habitantes, 5.560 a mais que no ano anterior e 11.269 a mais em dois anos (3,89%), média de cerca de 15 novos moradores por dia. Segundo o secretário de Urbanismo, Michael Rosanelli, muitos projetos devem ser lançados no próximo ano. A prefeitura atribui a agilidade à análise digital de projetos e à atualização da legislação."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "População crescendo e grande volume de projetos aprovados indicam um ciclo forte de lançamentos em São José em 2027. Pela proximidade com Florianópolis, a cidade segue como alternativa para quem busca imóveis na região metropolitana."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: expansão imobiliária em São José é maior que média do Brasil",
+          "url": "https://ndmais.com.br/infraestrutura/expansao-imobiliaria-em-sao-jose/"
+        }
+      ]
+    },
+    {
+      "slug": "ponte-de-r-379-milhoes-vai-ligar-itapiranga-ao-rio-grande-do-sul",
+      "formato": "Notícia",
+      "titulo": "Ponte de R$ 379 milhões sobre o rio Uruguai vai ligar Itapiranga ao RS com travessia de dois minutos",
+      "resumo": "A estrutura de 1,2 km substituirá a balsa entre Itapiranga e Barra do Guarita e pode encurtar viagens em até 1h45. O projeto teve R$ 12,9 milhões desbloqueados.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pilares de ponte sobre rio. A nova ligação ficará no Extremo-Oeste de Santa Catarina.",
+        "id": "ponte-de-r-379-milhoes-vai-ligar-itapiranga-ao-rio-grande-do-sul",
+        "evitar": [
+          "pixabay:8016675"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 379 milhões",
+        "legenda": "é o investimento estimado na ponte e nos 13 km de novos acessos"
+      },
+      "corpo": [
+        {
+          "p": "Uma ponte de cerca de 1,2 km sobre o rio Uruguai vai ligar Itapiranga, no Extremo-Oeste catarinense, a Barra do Guarita, no Noroeste gaúcho, pela SC-163. A travessia de carro deve levar cerca de dois minutos e reduzir em até 1h45 o tempo de viagem em alguns trajetos. O investimento estimado é de R$ 379 milhões."
+        },
+        {
+          "h": "Fim da dependência da balsa"
+        },
+        {
+          "p": "Hoje a travessia direta entre as duas cidades depende de balsa. A alternativa por rodovia, pela BR-158 entre Palmitos (SC) e Iraí (RS), pode representar um desvio de até 88 km. O complexo viário terá cerca de 14,2 km, somando a ponte e 13 km de novos acessos: 8,5 km em Itapiranga e 4,5 km em Barra do Guarita."
+        },
+        {
+          "h": "Recursos desbloqueados"
+        },
+        {
+          "p": "O projeto teve R$ 12,9 milhões desbloqueados, parte de um montante inicial de R$ 36 milhões que estava totalmente bloqueado, segundo a assessoria da deputada federal Daniela Reinehr. A expectativa é que o governo federal libere o restante."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma ligação permanente com o Rio Grande do Sul amplia o alcance comercial do Extremo-Oeste catarinense e encurta rotas de cargas e de turistas, o que tende a favorecer a logística e os serviços em Itapiranga e nas cidades vizinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: como é a nova ponte de R$ 379 milhões que promete travessia de 2 minutos entre SC e RS",
+          "url": "https://ndmais.com.br/infraestrutura/como-e-a-nova-ponte-de-r-379-milhoes-que-promete-travessia-de-2-minutos-e-pode-reduzir-viagem-em-ate-1h45-entre-sc-e-rs/"
+        }
+      ]
+    },
+    {
+      "slug": "superkoch-estreia-em-joinville-com-loja-de-10-7-mil-m2",
+      "formato": "Em números",
+      "titulo": "SuperKoch estreia em Joinville com loja de 10,7 mil m² e 120 empregos, e Grupo Koch chega a 107 lojas",
+      "resumo": "A unidade abre na sexta-feira (18), na rua Marquês de Olinda. Com ela e um novo Komprão em Camboriú, o grupo soma 15 inaugurações em 2026, uma acima da meta.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de corredor de supermercado. A nova loja fica na rua Marquês de Olinda, em Joinville.",
+        "id": "superkoch-estreia-em-joinville-com-loja-de-10-7-mil-m2",
+        "evitar": [
+          "pixabay:2562316"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "107 lojas",
+        "legenda": "do Grupo Koch em Santa Catarina, com 15 inaugurações em 2026"
+      },
+      "corpo": [
+        {
+          "p": "Joinville recebe na sexta-feira (18) a primeira unidade do SuperKoch, bandeira de supermercados do Grupo Koch. A loja tem 10,7 mil m² de área construída, 300 vagas de estacionamento, 29 checkouts, 11 espaços comerciais e vai gerar 120 empregos diretos. A abertura é às 9h, na rua Marquês de Olinda, 604."
+        },
+        {
+          "h": "Corredor de bairros valorizados"
+        },
+        {
+          "p": "A loja fica em um corredor com acesso a bairros como Glória, América e Atiradores. Terá hortifruti, açougue, padaria, confeitaria, adega e compras por e-commerce."
+        },
+        {
+          "h": "Meta superada"
+        },
+        {
+          "p": "Dois dias antes, em 16 de dezembro, o grupo inaugura um Komprão Atacadista em Camboriú, com 11,2 mil m², 40 checkouts e 150 empregos diretos. Com as duas aberturas, o Grupo Koch chega a 107 lojas e 15 inaugurações em 2026, uma acima da meta inicial, e termina o ano com cerca de 15 mil colaboradores em 40 municípios catarinenses."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Grandes lojas de varejo costumam aumentar o movimento e a conveniência no entorno, um ponto a favor de imóveis residenciais e salas comerciais próximos à nova unidade em Joinville."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: SuperKoch estreia em SC com loja de 10,7 mil m² e 120 empregos",
+          "url": "https://ndmais.com.br/economia/negocios/superkoch-inaugura-primeira-loja-joinville-grupo-koch-empregos/"
+        }
+      ]
+    },
+    {
+      "slug": "maca-fuji-suprema-da-epagri-gera-r-31-2-milhoes-em-sc",
+      "formato": "Notícia",
+      "titulo": "Maçã criada pela Epagri gera R$ 31,2 milhões em SC e garante 40% mais frutos de maior valor",
+      "resumo": "A Fuji Suprema, cultivada em Caçador e Fraiburgo, tem cor mais intensa, 30% menos podridões em câmaras frias e pode ficar armazenada até dez meses.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de maçãs vermelhas no pé. A Fuji Suprema é cultivada no Meio-Oeste de Santa Catarina.",
+        "id": "maca-fuji-suprema-da-epagri-gera-r-31-2-milhoes-em-sc",
+        "evitar": [
+          "pixabay:7665799"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 31,2 milhões",
+        "legenda": "de impacto econômico da Fuji Suprema em Santa Catarina em 2025"
+      },
+      "corpo": [
+        {
+          "p": "A Fuji Suprema, variedade de maçã desenvolvida pela Epagri, gerou um impacto de R$ 31,2 milhões em Santa Catarina em 2025, considerando apenas o aumento de produtividade nas áreas cultivadas. A cultivar é adotada por produtores de Caçador e Fraiburgo, no Meio-Oeste, e está no mercado desde 1998."
+        },
+        {
+          "h": "Mais frutos de primeira linha"
+        },
+        {
+          "p": "Com coloração vermelho-carmim mais intensa e uniforme, a variedade produz cerca de 40% mais frutos classificados como Extra e Categoria 1, as faixas de maior valor de venda. Ela também se adapta a regiões abaixo de 1,1 mil metros de altitude."
+        },
+        {
+          "h": "Até dez meses em câmara fria"
+        },
+        {
+          "p": "Segundo a Epagri, a Fuji Suprema tem 30% menos podridões em câmaras frias do que a Fuji standard. A colheita acontece em março, e as maçãs podem ficar conservadas até janeiro do ano seguinte, o que permite manter a oferta por mais tempo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Tecnologia que aumenta o valor da produção fortalece a economia da fruticultura no Meio-Oeste catarinense, base de renda de cidades como Caçador e Fraiburgo."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: nova maçã criada em SC resiste dez meses em câmaras frias e garante 40% mais frutos de maior valor",
+          "url": "https://ndmais.com.br/economia/agronegocios/nova-maca-criada-em-sc-resiste-dez-meses-em-camaras-frias-e-garante-40-mais-frutos-de-maior-valor-no-mercado/"
+        }
+      ]
+    }
+  ]
+}
