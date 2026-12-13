@@ -1,0 +1,294 @@
+{
+  "data": "2026-12-13",
+  "publicacoes": [
+    {
+      "slug": "itajai-volta-a-ser-a-cidade-que-mais-gera-riqueza-em-sc",
+      "formato": "Notícia",
+      "titulo": "Itajaí volta a ser a cidade que mais gera riqueza em SC e terá a maior fatia do ICMS em 2027",
+      "resumo": "O município somou R$ 52,36 bilhões em riquezas geradas em 2025, à frente de Joinville, e deve receber cerca de R$ 646 milhões em repasses do imposto estadual.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de guindastes em terminal portuário. Itajaí abriga um dos principais complexos portuários de Santa Catarina.",
+        "id": "itajai-volta-a-ser-a-cidade-que-mais-gera-riqueza-em-sc",
+        "evitar": [
+          "pixabay:1694868",
+          "pixabay:1845350"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 646 milhões",
+        "legenda": "em repasses de ICMS previstos para Itajaí em 2027, a maior fatia entre as 295 cidades de SC"
+      },
+      "corpo": [
+        {
+          "p": "Itajaí voltou a ser a cidade que mais produziu riquezas em Santa Catarina. O município registrou R$ 52,36 bilhões em riquezas geradas em 2025, superando Joinville, que tem praticamente o dobro de habitantes. Os dados foram divulgados pelo prefeito Robison Coelho neste sábado (12)."
+        },
+        {
+          "h": "Maior fatia do ICMS"
+        },
+        {
+          "p": "Com o resultado, Itajaí terá a maior participação na divisão do ICMS entre as 295 cidades catarinenses em 2027. O índice será de 8,2421%, conforme portaria da Secretaria de Estado da Fazenda publicada na quinta-feira (10), o que deve render cerca de R$ 646 milhões aos cofres municipais."
+        },
+        {
+          "h": "Como o índice é calculado"
+        },
+        {
+          "p": "A fatia de cada cidade é definida pelo Índice de Participação dos Municípios, que considera principalmente o Valor Adicionado, ou seja, quanto as empresas instaladas no município geraram com a produção e a venda de bens e serviços. O prefeito destacou a produção por habitante da cidade e projetou um 2027 com mais recursos e investimentos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais arrecadação tende a se traduzir em obras e serviços públicos, o que sustenta a valorização dos imóveis. Itajaí reúne porto, indústria e a Praia Brava, e segue entre os mercados mais dinâmicos do Litoral Norte catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Itajaí retoma posto de cidade mais rica de Santa Catarina e supera Joinville",
+          "url": "https://ndmais.com.br/economia/itajai-retoma-posto-de-cidade-mais-rica-de-santa-catarina-e-supera-joinville/"
+        },
+        {
+          "nome": "NSC Total: uma das cidades mais ricas de SC ganhará a maior fatia do ICMS do estado e receberá R$ 646 milhões em 2027",
+          "url": "https://www.nsctotal.com.br/economia/uma-das-cidades-mais-ricas-de-sc-ganhara-a-maior-fatia-do-icms-do-estado-e-recebera-r-646-milhoes-em-2027"
+        }
+      ]
+    },
+    {
+      "slug": "apartamentos-em-porto-belo-valorizam-ate-320-antes-da-entrega",
+      "formato": "Gráfico",
+      "titulo": "Apartamentos em Porto Belo valorizam até 320% antes da entrega, e torre tem 98,6% das unidades vendidas",
+      "resumo": "Lançadas a partir de R$ 500 mil em 2022, unidades do Atlantis Tower Residence, no Perequê, chegam a R$ 2,1 milhões nas negociações mais recentes.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio residencial em construção. O Atlantis Tower Residence fica no Balneário Perequê, em Porto Belo.",
+        "id": "apartamentos-em-porto-belo-valorizam-ate-320-antes-da-entrega",
+        "evitar": [
+          "pixabay:5202424"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço dos apartamentos do Atlantis Tower Residence",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Lançamento (2022), a partir de",
+            "valor": 0.5,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Negociações mais recentes, até",
+            "valor": 2.1,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Portohaus, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Porto Belo, que lidera o ranking nacional de Valor Geral de Vendas (VGV) imobiliário segundo o ND Mais, tem empreendimentos com valorização acima de 300%. No Atlantis Tower Residence, da incorporadora Portohaus, no Balneário Perequê, os apartamentos foram lançados a partir de R$ 500 mil em 2022 e chegam a R$ 2,1 milhões nas negociações mais recentes, até 320% a mais."
+        },
+        {
+          "h": "Uma unidade disponível"
+        },
+        {
+          "p": "A cerca de um ano da entrega das chaves, prevista para dezembro de 2027, a torre já tem 98,6% das 70 unidades vendidas, e só um apartamento segue disponível. As obras estão 65% executadas. As negociações recentes variam de R$ 1,2 milhão a R$ 2,1 milhões, e o VGV do empreendimento é estimado em cerca de R$ 45 milhões."
+        },
+        {
+          "h": "30 andares e boliche"
+        },
+        {
+          "p": "O prédio tem 30 pavimentos, apartamentos de dois e três dormitórios com 60 a 84 m² e uma penthouse de 108,62 m². A área de lazer, de 760 m², inclui pista de boliche, piscinas, academia e spa. A Portohaus fechou 2025 com faturamento de R$ 150 milhões e crescimento acumulado de 400% em quatro anos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Quem comprou na planta em Porto Belo viu o patrimônio multiplicar antes mesmo da entrega. O caso mostra a força da Costa Esmeralda, mas o ganho na fase de lançamento depende de escolher bem incorporadora e localização."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: mercado imobiliário de luxo dispara em praia com maior valor geral de vendas do Brasil e imóveis valorizam 300%",
+          "url": "https://ndmais.com.br/economia/mercado-imobiliario-de-luxo-dispara-em-praia-com-maior-valor-geral-de-vendas-do-brasil-e-imoveis-valorizam-300/"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-leiloa-10-terrenos-publicos-com-lances-a-partir-de-r-235-mil",
+      "formato": "Gráfico",
+      "titulo": "Joinville leiloa 10 terrenos públicos nesta segunda, com lances a partir de R$ 235,7 mil e parcelamento em 48 vezes",
+      "resumo": "Os lotes ficam em sete bairros, como Glória, Saguaçu, Floresta e Zona Industrial Norte. Os lances iniciais vão até R$ 1,7 milhão, e o pagamento à vista tem preferência.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de terreno urbano vazio. Os lotes do leilão ficam em sete bairros de Joinville.",
+        "id": "joinville-leiloa-10-terrenos-publicos-com-lances-a-partir-de-r-235-mil",
+        "evitar": [
+          "pixabay:2303361"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Área de alguns dos terrenos do leilão",
+        "unidade": "m²",
+        "itens": [
+          {
+            "rotulo": "Glória (rua Otto Boehm)",
+            "valor": 4121,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Glória (rua Otto Boehm), 2º lote",
+            "valor": 3316.6,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Saguaçu (rua Ouro Verde)",
+            "valor": 450.19,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Prefeitura de Joinville, citada pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de Joinville realiza nesta segunda-feira (14), às 10h, um leilão online de 10 terrenos públicos em sete bairros da cidade. Os lances iniciais vão de R$ 235,7 mil a R$ 1,7 milhão, com possibilidade de parcelamento em até 48 vezes."
+        },
+        {
+          "h": "Onde ficam os lotes"
+        },
+        {
+          "p": "Os imóveis não têm uso previsto pelo município e incluem perfis residencial, comercial e industrial. Entre os destaques estão dois terrenos grandes no Glória, com 4.121 m² e 3.316,60 m², um lote de 450,19 m² no Saguaçu, uma área em corredor comercial no Floresta e terrenos voltados à logística na Zona Industrial Norte."
+        },
+        {
+          "h": "Como participar"
+        },
+        {
+          "p": "O leilão é feito pela plataforma do leiloeiro oficial, e é obrigatório se cadastrar antes e enviar a documentação de habilitação. Propostas à vista têm preferência sobre as parceladas. Visitas aos terrenos podem ser agendadas com o Setor de Patrimônio Imóvel da prefeitura."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Leilões públicos permitem comprar terrenos em bairros consolidados partindo de um valor mínimo definido em edital. Para construtoras e investidores, lotes grandes no Glória e áreas na Zona Industrial Norte podem servir a projetos residenciais ou logísticos na maior cidade de Santa Catarina."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Prefeitura de Joinville abre leilão de 10 terrenos em bairros valorizados com lances a partir de R$ 235 mil",
+          "url": "https://ndmais.com.br/economia/negocios/economia-leilao-terrenos-prefeitura-joinville-bairros-valores/"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-cria-isencao-de-iptu-e-iss-de-2-para-hoteis-perto-do-aeroporto",
+      "formato": "Análise",
+      "titulo": "Florianópolis cria isenção de IPTU e ISS de 2% para atrair hotéis e turismo perto do aeroporto",
+      "resumo": "A lei vale para novos empreendimentos na zona turística do Floripa Airport, no Sul da Ilha, até 2032, e exige contratação de moradores e regras de sustentabilidade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de quarto de hotel. O incentivo vale para novos empreendimentos no Sul da Ilha, em Florianópolis.",
+        "id": "florianopolis-cria-isencao-de-iptu-e-iss-de-2-para-hoteis-perto-do-aeroporto",
+        "evitar": [
+          "pixabay:1784212"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "2%",
+        "legenda": "de ISS para hospedagem e turismo na zona do aeroporto até o fim de 2032"
+      },
+      "corpo": [
+        {
+          "p": "A Prefeitura de Florianópolis sancionou e publicou na quarta-feira (9) a lei que cria incentivos fiscais para novos hotéis e negócios de turismo e entretenimento na região do Floripa Airport, no Sul da Ilha. O aeroporto foi eleito o melhor da América do Sul, segundo o ND Mais."
+        },
+        {
+          "h": "Os quatro benefícios"
+        },
+        {
+          "p": "O programa prevê isenção total de IPTU durante as obras e isenção parcial durante a operação. O ISS de hospedagem, turismo e viagens cai para 2% até 31 de dezembro de 2032, e o ISS de serviços de construção também fica em 2% até o habite-se. Os benefícios valem só para a área ocupada pelos novos empreendimentos na Zona Especial de Desenvolvimento Turístico do aeroporto."
+        },
+        {
+          "h": "Contrapartidas"
+        },
+        {
+          "p": "Para receber os incentivos, as empresas precisam cumprir metas de contratação de moradores da região, incluir mulheres em situação de vulnerabilidade e seguir regras de sustentabilidade, além de manter regularidade fiscal. Optantes do Simples Nacional ficam de fora da redução do ISS. A regulamentação deve sair em até 90 dias."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Imposto menor torna mais atrativo construir hotéis e equipamentos turísticos no Sul da Ilha. Novos empreendimentos na região do aeroporto tendem a valorizar o entorno e ampliar a demanda por imóveis em bairros como Carianos, Ribeirão da Ilha e Campeche."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: isenção de IPTU e ISS em Florianópolis perto do aeroporto",
+          "url": "https://ndmais.com.br/economia/isencao-de-iptu-e-iss-em-florianopolis-aero/"
+        }
+      ]
+    },
+    {
+      "slug": "beto-carrero-world-investe-r-12-milhoes-em-campanha-de-verao",
+      "formato": "Gráfico",
+      "titulo": "Beto Carrero World investe R$ 12 milhões em campanha de verão e abrirá 11 horas por dia na temporada",
+      "resumo": "O parque de Penha fará ações em 42 praças, 25 delas em SC, e funcionará das 10h às 21h na alta temporada. O plano de investimentos soma R$ 2 bilhões até 2032.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de montanha-russa em parque de diversões. O Beto Carrero World fica em Penha, no Litoral Norte de SC.",
+        "id": "beto-carrero-world-investe-r-12-milhoes-em-campanha-de-verao",
+        "evitar": [
+          "pixabay:1868135"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Investimentos do Beto Carrero World em 2026",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Vila da Galinha Pintadinha",
+            "valor": 50,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Modernização da Fire Whip (mais de)",
+            "valor": 24,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Campanha de verão",
+            "valor": 12,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Beto Carrero World, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Beto Carrero World, em Penha, no Litoral Norte de Santa Catarina, vai investir R$ 12 milhões em uma campanha de divulgação para a temporada de verão 2026/2027. Na alta temporada, o parque funcionará das 10h às 21h."
+        },
+        {
+          "h": "42 praças e as praias de SC"
+        },
+        {
+          "p": "A campanha estará em 25 praças de Santa Catarina e outras 17 em sete estados, com televisão, rádio, painéis de LED, shoppings, aeroportos, hotéis, pedágios e plataformas digitais. Entre o fim de dezembro e fevereiro, haverá ações nas praias de Florianópolis e Balneário Camboriú e no Aeroporto de Navegantes."
+        },
+        {
+          "h": "R$ 2 bilhões até 2032"
+        },
+        {
+          "p": "O parque completou 35 anos em 2026 e tem um plano de investimentos de R$ 2 bilhões até 2032, com novas atrações e áreas temáticas. Em setembro, inaugurou a Vila da Galinha Pintadinha, de R$ 50 milhões, e entregou a modernização da montanha-russa Fire Whip, com aporte de mais de R$ 24 milhões."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais horas de funcionamento e uma campanha nacional ampliam o fluxo de turistas no Litoral Norte durante o verão, o que favorece a ocupação de imóveis de temporada em Penha, Piçarras, Navegantes e Balneário Camboriú."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Beto Carrero World investe R$ 12 milhões em campanha para o verão e amplia horário para 11 horas",
+          "url": "https://ndmais.com.br/economia/negocios/parque-beto-carrero-world-investe-r-12-milhoes-em-campanha-para-o-verao-e-amplia-horario-de-funcionamento-para-11-horas/"
+        }
+      ]
+    }
+  ]
+}
