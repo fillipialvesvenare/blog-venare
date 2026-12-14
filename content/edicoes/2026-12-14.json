@@ -1,0 +1,275 @@
+{
+  "data": "2026-12-14",
+  "publicacoes": [
+    {
+      "slug": "apartamentos-de-luxo-em-balneario-camboriu-valorizam-ate-280-em-nove-anos",
+      "formato": "Gráfico",
+      "titulo": "Apartamentos de luxo na quadra do mar em Balneário Camboriú valorizam até 280% em nove anos",
+      "resumo": "Unidades lançadas em 2017 por R$ 2 milhões a R$ 2,5 milhões são anunciadas hoje por até R$ 8,5 milhões no mesmo empreendimento, segundo um especialista do setor.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédios residenciais altos. O empreendimento citado fica na quadra do mar, no Centro de Balneário Camboriú.",
+        "id": "apartamentos-de-luxo-em-balneario-camboriu-valorizam-ate-280-em-nove-anos",
+        "evitar": [
+          "pixabay:3973681",
+          "pixabay:4428975",
+          "pixabay:6047786"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço de apartamento de 182 m² no mesmo condomínio",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Lançamento (2017), a partir de",
+            "valor": 2,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Anúncios atuais, até",
+            "valor": 8.5,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores nominais de anúncio. Fonte: corretor Bruno Cassola, citado pelo ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Quem comprou um apartamento de luxo na quadra do mar em Balneário Camboriú há nove anos pode ter multiplicado o patrimônio. No New York Apartments, da Embraed, lançado em 2017, as unidades eram vendidas entre R$ 2 milhões e R$ 2,5 milhões. Hoje, imóveis de padrão semelhante no mesmo condomínio são anunciados por até R$ 8,5 milhões."
+        },
+        {
+          "h": "Valorização de 240% a 280%"
+        },
+        {
+          "p": "A comparação indica uma valorização nominal estimada entre 240% e 280%, conforme o valor de compra e as características da unidade. Os números foram apresentados pelo corretor Bruno Cassola, especialista em imóveis de luxo, que ressalta que nem todas as unidades tiveram a mesma valorização. O prédio tem 51 pavimentos, 86 apartamentos de 182 m² com quatro suítes e até três vagas."
+        },
+        {
+          "h": "Andar alto e vista para o mar"
+        },
+        {
+          "p": "Segundo Cassola, unidades acima do 40º andar, mobiliadas, decoradas e com vista para o mar podem se aproximar de R$ 10 milhões. Ele atribui a valorização à localização na quadra do mar, à exclusividade e ao padrão construtivo, e destaca que o preço pago na compra é determinante para o retorno."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O caso mostra o potencial do alto padrão em Balneário Camboriú, um mercado consolidado e com demanda constante. Comprar bem, com atenção a localização, andar e vista, faz diferença no ganho final."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: valorização de até 280% em apartamentos de luxo multiplica patrimônio milionário em Balneário Camboriú",
+          "url": "https://ndmais.com.br/economia/valorizacao-de-ate-280-em-apartamentos-de-luxo-multiplica-patrimonio-milionario-em-balneario-camboriu/"
+        }
+      ]
+    },
+    {
+      "slug": "industria-de-sc-precisara-capacitar-1-33-milhao-de-trabalhadores-ate-2030",
+      "formato": "Gráfico",
+      "titulo": "Indústria de SC precisará capacitar 1,33 milhão de trabalhadores até 2030, à frente de RJ e RS",
+      "resumo": "O Mapa do Trabalho Industrial, da CNI e do Senai, coloca a demanda catarinense como a quarta maior do país. A maior parte é de qualificação de quem já trabalha.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de profissional em treinamento industrial. A projeção é do Mapa do Trabalho Industrial da CNI e do Senai.",
+        "id": "industria-de-sc-precisara-capacitar-1-33-milhao-de-trabalhadores-ate-2030",
+        "evitar": [
+          "pixabay:4672332"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Trabalhadores a capacitar na indústria até 2030",
+        "unidade": "milhão",
+        "itens": [
+          {
+            "rotulo": "Santa Catarina",
+            "valor": 1.33,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Rio de Janeiro",
+            "valor": 1.32,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Rio Grande do Sul",
+            "valor": 1.29,
+            "tom": "ref"
+          }
+        ],
+        "nota": "SC tem a 4ª maior demanda do país. Fonte: Mapa do Trabalho Industrial (CNI e Senai), via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A indústria de Santa Catarina vai precisar capacitar 1,33 milhão de trabalhadores até 2030, segundo o Mapa do Trabalho Industrial, divulgado nesta semana pela Confederação Nacional da Indústria (CNI) e pelo Senai. O estudo projeta as necessidades do setor por região, segmento e ocupação, com base nas expectativas de crescimento da economia e do emprego formal."
+        },
+        {
+          "h": "Quarta maior demanda do país"
+        },
+        {
+          "p": "A demanda catarinense é a quarta maior entre os estados, à frente de unidades mais populosas como Rio de Janeiro (1,32 milhão) e Rio Grande do Sul (1,29 milhão)."
+        },
+        {
+          "h": "Mais qualificação do que formação inicial"
+        },
+        {
+          "p": "Em Santa Catarina, a formação inicial, voltada a quem está entrando no mercado, responde por 204 mil pessoas. O maior volume, de 1,13 milhão, é de treinamento e desenvolvimento de quem já está na ativa, diante das novas tecnologias e das mudanças na produção."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma demanda dessa escala reflete a força da indústria catarinense e a expectativa de crescimento do emprego. Polos industriais com mão de obra em expansão costumam sustentar a procura por moradia e por imóveis para locação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: indústria de SC precisará capacitar 1,33 milhão até 2030 e supera RJ e RS em demanda por mão de obra",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/industria-de-sc-precisara-capacitar-133-milhao-ate-2030-e-supera-rj-e-rs-em-demanda-por-mao-de-obra"
+        }
+      ]
+    },
+    {
+      "slug": "havan-chega-a-203-megalojas-e-a-todos-os-estados-do-pais",
+      "formato": "Em números",
+      "titulo": "Havan, de Brusque, chega a 203 megalojas e passa a estar em todos os estados do país",
+      "resumo": "A loja de Fortaleza, inaugurada no sábado (12), recebeu mais de R$ 100 milhões e gerou mais de 200 empregos. A empresa avalia agora expandir para o Paraguai.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de interior de loja vista do alto. A Havan tem sede em Brusque, no Vale do Itajaí.",
+        "id": "havan-chega-a-203-megalojas-e-a-todos-os-estados-do-pais",
+        "evitar": [
+          "pixabay:5619193",
+          "pixabay:726253"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "203 megalojas",
+        "legenda": "da Havan, agora presente em todos os estados brasileiros"
+      },
+      "corpo": [
+        {
+          "p": "A Havan, varejista catarinense com sede em Brusque, inaugurou sua 203ª megaloja em Fortaleza, no Ceará, no sábado (12). Com a abertura, a empresa passa a estar presente em todos os estados brasileiros."
+        },
+        {
+          "h": "R$ 100 milhões na nova unidade"
+        },
+        {
+          "p": "Foram mais de R$ 100 milhões investidos na loja, que tem 10 mil m², mais de 350 mil itens, praça de alimentação e estacionamento gratuito. A unidade gerou mais de 200 empregos na capital cearense e região. Foi a última inauguração prevista pela Havan para 2026."
+        },
+        {
+          "h": "Próximo passo: Paraguai"
+        },
+        {
+          "p": "Com o mercado nacional consolidado, a empresa avalia a possibilidade de expandir as operações para o Paraguai. Segundo o dono, Luciano Hang, a presença em todos os estados é a realização de um sonho."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O crescimento de uma das maiores varejistas do país, com sede em Santa Catarina, reforça a força econômica do Vale do Itajaí, onde se concentram a administração e boa parte da cadeia de fornecedores da empresa."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Havan inaugura megaloja no Ceará e alcança marco histórico com presença em todos os estados brasileiros",
+          "url": "https://ndmais.com.br/economia/negocios/havan-inaugura-megaloja-no-ceara-e-alcanca-marco-historico-com-presenca-em-todos-os-estados-brasileiros-realizacao-de-um-sonho/"
+        }
+      ]
+    },
+    {
+      "slug": "ponte-anita-garibaldi-e-liberada-nas-duas-faixas-antes-do-prazo",
+      "formato": "Notícia",
+      "titulo": "Ponte Anita Garibaldi, em Laguna, é liberada nas duas faixas antes do prazo e a tempo da temporada",
+      "resumo": "Depois de cerca de cinco meses de interdição parcial, o tráfego na BR-101 voltou ao normal no domingo (13), dois dias antes da data prevista.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cabos de ponte estaiada. A Ponte Anita Garibaldi fica na BR-101, em Laguna, no Sul de SC.",
+        "id": "ponte-anita-garibaldi-e-liberada-nas-duas-faixas-antes-do-prazo",
+        "evitar": [
+          "pixabay:1797893",
+          "pixabay:8405216"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "2 faixas",
+        "legenda": "por sentido liberadas na ponte a partir de 13 de dezembro"
+      },
+      "corpo": [
+        {
+          "p": "A Ponte Anita Garibaldi, na BR-101, em Laguna, no Sul de Santa Catarina, teve o tráfego liberado nas duas faixas de cada sentido a partir de domingo (13), após cerca de cinco meses de interdição parcial. A concessionária Motiva Costeira concluiu esta etapa das obras antes do prazo, previsto para 15 de dezembro."
+        },
+        {
+          "h": "Obras no vão estaiado"
+        },
+        {
+          "p": "Os trabalhos se concentraram no vão central, com instalação de cabos de aço e aplicação de materiais de proteção e acabamento, e envolveram cerca de 30 profissionais. O acostamento segue bloqueado no vão estaiado, como medida preventiva, e continua valendo a limitação de peso para cargas acima de 10 toneladas por eixo."
+        },
+        {
+          "h": "Novas melhorias em 2027"
+        },
+        {
+          "p": "A concessionária prepara um projeto complementar para preservar a ponte a longo prazo, que será apresentado à ANTT. Os trabalhos devem começar no primeiro semestre de 2027 e, segundo a empresa, não exigirão bloqueios permanentes de faixas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Com a liberação antes do verão, o acesso ao litoral Sul de Santa Catarina fica mais fluido no período de maior movimento, o que favorece o turismo e a ocupação de imóveis de temporada em Laguna e nas praias da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: após cinco meses de interdição parcial, Ponte Anita Garibaldi será liberada nas duas faixas antes do prazo previsto",
+          "url": "https://ndmais.com.br/transito/apos-cinco-meses-de-interdicao-parcial-ponte-anita-garibaldi-sera-liberada-nas-duas-faixas-antes-do-prazo-previsto/"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-tem-a-primeira-fabrica-de-moluscos-em-conserva-do-brasil",
+      "formato": "Notícia",
+      "titulo": "Florianópolis tem a primeira fábrica de moluscos em conserva do Brasil, com ostras e mexilhões em lata",
+      "resumo": "Desenvolvidas com a UFSC, as conservas da Amuse Bouche SC têm validade de dois anos e levam produtos da maricultura catarinense a outras regiões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de ostras. A fábrica fica no bairro Saco Grande, em Florianópolis.",
+        "id": "florianopolis-tem-a-primeira-fabrica-de-moluscos-em-conserva-do-brasil",
+        "evitar": [
+          "pixabay:3466908"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "2 anos",
+        "legenda": "de validade das conservas de ostras, lulas, mexilhões e polvos"
+      },
+      "corpo": [
+        {
+          "p": "Uma empresa no bairro Saco Grande, em Florianópolis, é a primeira fábrica de moluscos em conserva do Brasil, com ostras, lulas, mexilhões e polvos em lata. O projeto é do chef Helton Costa, idealizador da Amuse Bouche SC."
+        },
+        {
+          "h": "Parceria com a UFSC"
+        },
+        {
+          "p": "O desenvolvimento levou um ano e meio de pesquisa, com testes científicos feitos em parceria com a Universidade Federal de Santa Catarina para garantir que os frutos do mar mantivessem sabor, aroma, textura e aparência depois do enlatamento. Os produtos têm certificação do Serviço de Inspeção Municipal e validade de dois anos."
+        },
+        {
+          "h": "Vendas pela internet"
+        },
+        {
+          "p": "As conservas são vendidas pelo site da marca, e as latas de ostras custam a partir de R$ 96. O governador Jorginho Mello divulgou o produto nas redes sociais, destacando a possibilidade de levar o sabor catarinense para outros lugares."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Transformar a produção de ostras e mexilhões em produto de longa validade amplia o mercado da maricultura de Florianópolis, atividade que movimenta a economia e o turismo gastronômico do Sul e do Norte da Ilha."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: primeira fábrica de moluscos em conserva certificada no Brasil fica em SC",
+          "url": "https://ndmais.com.br/gastronomia/primeira-fabrica-de-moluscos-em-conserva-certificada-no-brasil-fica-em-sc-e-vende-iguarias-a-partir-de-r-76/"
+        }
+      ]
+    }
+  ]
+}
