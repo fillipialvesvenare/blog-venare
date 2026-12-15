@@ -1,0 +1,288 @@
+{
+  "data": "2026-12-15",
+  "publicacoes": [
+    {
+      "slug": "franquias-crescem-10-1-em-sc-acima-da-media-nacional",
+      "formato": "Gráfico",
+      "titulo": "Franquias faturam R$ 4,3 bilhões em SC no 3º trimestre e crescem 10,1%, acima da média nacional",
+      "resumo": "Segundo a Associação Brasileira de Franchising, o setor catarinense cresceu mais que o do país, que avançou 8,8%. Redes nascidas no estado, como Café Cultura, Milon e Rockfeller, estão em expansão.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de barista em cafeteria. Café Cultura, de Florianópolis, é uma das redes de franquias nascidas em SC.",
+        "id": "franquias-crescem-10-1-em-sc-acima-da-media-nacional",
+        "evitar": [
+          "pixabay:1846137"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Crescimento do faturamento das franquias no 3º trimestre",
+        "unidade": "% em 12 meses",
+        "itens": [
+          {
+            "rotulo": "Brasil",
+            "valor": 8.8,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Santa Catarina",
+            "valor": 10.1,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Comparação com o 3º trimestre de 2025. Fonte: ABF, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O mercado de franquias movimentou mais de R$ 4,3 bilhões em Santa Catarina no terceiro trimestre de 2026, alta de 10,1% sobre o mesmo período do ano anterior, segundo a Associação Brasileira de Franchising (ABF). O ritmo ficou acima da média nacional, de 8,8%."
+        },
+        {
+          "h": "Região Sul passa de R$ 15 bilhões"
+        },
+        {
+          "p": "A Região Sul como um todo movimentou mais de R$ 15 bilhões no trimestre, com alta de 8,8%, e o número de operações cresceu 5,3%. Segundo a ABF, o desempenho catarinense reflete a economia diversificada do estado e o potencial de expansão de vários segmentos."
+        },
+        {
+          "h": "Redes nascidas em SC"
+        },
+        {
+          "p": "Entre as marcas catarinenses do setor estão a Milon, de moda infantil, de Pomerode, que cresceu 24% no faturamento do primeiro semestre e abriu 17 lojas em 2026; a Rockfeller, rede de idiomas que faturou R$ 85 milhões em 2025 e estima crescer 20% neste ano; e o Café Cultura, de Florianópolis, com mais de 40 operações no Sul e no Sudeste."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Franquias em expansão aumentam a procura por pontos comerciais em ruas movimentadas e shoppings. Salas e lojas bem localizadas nas cidades catarinenses tendem a se beneficiar desse movimento."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: mercado de franquias cresce 10,1% em Santa Catarina, supera média nacional e fatura mais de R$ 4,3 bilhões no 3º trimestre",
+          "url": "https://www.nsctotal.com.br/economia/mercado-de-franquias-cresce-101-em-santa-catarina-supera-media-nacional-e-fatura-mais-de-r-43-bilhoes-no-3o-trimestre"
+        }
+      ]
+    },
+    {
+      "slug": "m2-mais-valorizado-de-sc-e-o-de-balneario-camboriu-e-floripa-tem-a-diaria-mais-barata",
+      "formato": "Ranking",
+      "titulo": "Balneário Camboriú tem o m² mais valorizado de SC, e Florianópolis oferece a diária de hotel mais barata do litoral",
+      "resumo": "Pesquisa do Procon da Capital encontrou diárias individuais a partir de R$ 130 em Florianópolis. No FipeZAP, a cidade tem o 2º m² mais valorizado entre as capitais do país.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de quarto de hospedagem. A pesquisa comparou diárias em cinco cidades do litoral catarinense.",
+        "id": "m2-mais-valorizado-de-sc-e-o-de-balneario-camboriu-e-floripa-tem-a-diaria-mais-b",
+        "evitar": [
+          "pixabay:7827681"
+        ]
+      },
+      "visual": {
+        "tipo": "ranking",
+        "titulo": "Preço médio do m² residencial em SC (outubro/2026)",
+        "itens": [
+          {
+            "rotulo": "Balneário Camboriú",
+            "valor": 15325,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Itapema",
+            "valor": 15232,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Florianópolis",
+            "valor": 13690,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Índice FipeZAP de outubro/2026, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis registrou o menor preço de diária de hospedagem entre cidades do litoral catarinense, segundo pesquisa do Procon da Capital. O levantamento comparou hotéis e pousadas em Florianópolis, Bombinhas, Itapema, Balneário Camboriú e Garopaba, com diárias para uma e duas pessoas."
+        },
+        {
+          "h": "Diárias a partir de R$ 130"
+        },
+        {
+          "p": "Na Capital, as diárias individuais variaram de R$ 130 a R$ 1.036,75, e as para duas pessoas, de R$ 200 a R$ 1.169,67. O menor valor individual de toda a pesquisa foi encontrado em Florianópolis. Segundo o Procon, os números mostram que pesquisar faz diferença no bolso do turista."
+        },
+        {
+          "h": "O m² mais valorizado"
+        },
+        {
+          "p": "No mercado imobiliário, o Índice FipeZAP de outubro coloca Balneário Camboriú no topo de Santa Catarina, com R$ 15.325 por m², seguido de perto por Itapema (R$ 15.232). Florianópolis, com R$ 13.690, é a terceira do estado e a segunda entre as capitais brasileiras, e valorizou 8,61% em 12 meses. Na Capital, o bairro mais valorizado é a Agronômica, com R$ 16.626 por m²."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Hospedagem acessível ajuda a atrair turistas à Capital, enquanto o m² em alta mostra a força do litoral catarinense. Para quem investe em imóveis para temporada, Florianópolis combina demanda turística ampla com valorização acima da média nacional."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Florianópolis tem menor preço de diária para hospedagem entre cidades do litoral de SC, aponta pesquisa",
+          "url": "https://www.nsctotal.com.br/economia/florianopolis-tem-menor-preco-de-diaria-para-hospedagem-entre-cidades-do-litoral-de-sc-aponta-pesquisa"
+        }
+      ]
+    },
+    {
+      "slug": "centrosul-tera-r-53-milhoes-em-investimentos-e-pode-ganhar-hotel",
+      "formato": "Notícia",
+      "titulo": "CentroSul, em Florianópolis, terá R$ 53,4 milhões em investimentos e pode ganhar hotel e galeria gastronômica",
+      "resumo": "A concessionária DMDL assume o centro de eventos em 1º de janeiro, com contrato de 35 anos. Fachada, paisagismo e acessibilidade são as primeiras obras.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de sala de eventos. O CentroSul fica no Centro de Florianópolis.",
+        "id": "centrosul-tera-r-53-milhoes-em-investimentos-e-pode-ganhar-hotel",
+        "evitar": [
+          "pixabay:8431913"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 53,4 milhões",
+        "legenda": "em investimentos obrigatórios ao longo dos 35 anos de concessão do CentroSul"
+      },
+      "corpo": [
+        {
+          "p": "O CentroSul, centro de eventos de Florianópolis, passa à administração privada em 1º de janeiro de 2027. A DMDL Ltda., de Barueri (SP), terá contrato de 35 anos e prevê cerca de R$ 53,4 milhões em investimentos obrigatórios para modernizar, ampliar e requalificar a estrutura."
+        },
+        {
+          "h": "Hotel e restaurante em negociação"
+        },
+        {
+          "p": "A concessionária iniciou tratativas para instalar um hotel e um restaurante dentro do complexo, ainda sem prazos definidos. O projeto também prevê uma galeria gastronômica, novos espaços de convivência, paisagismo e melhorias de acessibilidade, para que o local tenha movimento além dos dias de feiras e congressos."
+        },
+        {
+          "h": "Obras no entorno"
+        },
+        {
+          "p": "As primeiras intervenções começam em janeiro, com prioridade para a fachada, o paisagismo e a acessibilidade. A concessão inclui ainda uma nova passarela para pedestres e obras de drenagem no entorno."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um centro de eventos modernizado e com hotel atrai mais congressos e visitantes ao Centro de Florianópolis, o que favorece a ocupação de imóveis para locação de curta duração e o comércio da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: com mais de R$ 53 milhões em investimentos, CentroSul terá novos espaços gastronômicos e empresa negocia instalação de hotel",
+          "url": "https://ndmais.com.br/economia/negocios/com-mais-de-r-53-milhoes-em-investimentos-centrosul-tera-novos-espacos-gastronomicos-e-empresa-negocia-instalacao-de-hotel/"
+        }
+      ]
+    },
+    {
+      "slug": "energetico-baly-de-tubarao-lidera-escolhas-fora-de-casa-no-brasil",
+      "formato": "Gráfico",
+      "titulo": "Energético Baly, de Tubarão, lidera as escolhas dos brasileiros fora de casa e supera marcas globais",
+      "resumo": "No estudo Brand Footprint Brasil 2026, a marca catarinense somou 40 milhões de pontos de alcance de consumo e ficou em 9º lugar entre todas as bebidas não alcoólicas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de lata de bebida gelada. A Baly foi criada em Tubarão, no Sul de Santa Catarina.",
+        "id": "energetico-baly-de-tubarao-lidera-escolhas-fora-de-casa-no-brasil",
+        "evitar": [
+          "pixabay:9897726"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Energéticos mais escolhidos fora de casa no Brasil",
+        "unidade": "milhões de CRP",
+        "itens": [
+          {
+            "rotulo": "Baly (SC)",
+            "valor": 40,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "2º colocado",
+            "valor": 31,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "3º colocado",
+            "valor": 13,
+            "tom": "ref"
+          }
+        ],
+        "nota": "CRP mede alcance e frequência de escolha. Ano móvel até junho/2026. Fonte: Brand Footprint Brasil 2026 (Worldpanel by Numerator), via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A Baly, marca de energéticos criada em Tubarão, no Sul de Santa Catarina, ficou em primeiro lugar entre os energéticos mais escolhidos pelos brasileiros no consumo fora de casa. O resultado é do estudo Brand Footprint Brasil 2026 – Out of Home, da Worldpanel by Numerator, que também coloca a marca em 9º lugar entre todas as bebidas não alcoólicas."
+        },
+        {
+          "h": "À frente das gigantes internacionais"
+        },
+        {
+          "p": "A Baly somou 40 milhões de Consumer Reach Points (CRP), indicador que combina alcance e frequência de escolha, contra 31 milhões e 13 milhões das duas maiores marcas internacionais da categoria. A marca cresceu 16 milhões de CRP no período. O estudo acompanhou cerca de 7 mil pessoas no ano móvel encerrado em junho de 2026."
+        },
+        {
+          "h": "Mais de 30 sabores"
+        },
+        {
+          "p": "O portfólio reúne mais de 30 sabores, 12 deles sem açúcar. Segundo a empresa, com dados da ScannMarket de janeiro a novembro, a Baly tem 28% de participação na categoria, chega a 58% nas embalagens de 2 litros e responde por 34% do crescimento em volume do mercado de energéticos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma marca de alcance nacional com sede no Sul catarinense reforça a indústria da região de Tubarão, gerando empregos e demanda por imóveis residenciais e logísticos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: energético de SC conquista liderança nacional e supera marcas internacionais em pesquisa",
+          "url": "https://www.nsctotal.com.br/economia/coca-cola-dos-energeticos-de-sc-conquista-lideranca-nacional-e-supera-monster-e-red-bull-em-pesquisa"
+        }
+      ]
+    },
+    {
+      "slug": "frigorifico-de-chapeco-e-habilitado-pela-china",
+      "formato": "Notícia",
+      "titulo": "Frigorífico de Chapecó é habilitado pela China, e SC já exportou US$ 213,4 milhões em carnes ao país em 2026",
+      "resumo": "A Bugio Agropecuária está entre os sete frigoríficos brasileiros autorizados na nova rodada. A carne suína respondeu por mais da metade das vendas catarinenses à China.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de navio cargueiro. As carnes catarinenses seguem para a China pelos portos do estado.",
+        "id": "frigorifico-de-chapeco-e-habilitado-pela-china",
+        "evitar": [
+          "pixabay:8171354"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "US$ 213,4 milhões",
+        "legenda": "em carnes exportadas por SC para a China de janeiro a novembro de 2026"
+      },
+      "corpo": [
+        {
+          "p": "A Bugio Agropecuária, de Chapecó, no Oeste de Santa Catarina, está entre os sete frigoríficos brasileiros habilitados pela China na nova rodada de autorizações. As unidades estão em cinco estados, e com elas chega a 11 o número de frigoríficos liberados após as avaliações sanitárias chinesas."
+        },
+        {
+          "h": "Suíno e frango puxam as vendas"
+        },
+        {
+          "p": "De janeiro a novembro de 2026, Santa Catarina exportou US$ 213,4 milhões em carnes para a China. A carne suína respondeu por US$ 109,4 milhões e a de frango por US$ 103,9 milhões. No mesmo período, a China comprou quase US$ 8 bilhões em carnes bovina, suína e de frango do Brasil."
+        },
+        {
+          "h": "Efeito ainda sem estimativa"
+        },
+        {
+          "p": "A habilitação permite atender o mercado chinês, mas não garante contratos imediatos. Segundo Alexandre Luís Giehl, analista da Epagri/Cepa, o impacto vai depender da estratégia comercial chinesa e da demanda por proteínas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novos mercados para a agroindústria fortalecem a economia de Chapecó e do Oeste catarinense, polo que sustenta a demanda por moradia, galpões e serviços na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: um dos 7 frigoríficos habilitados pela China fica em SC; estado já vendeu US$ 213 milhões em carnes",
+          "url": "https://ndmais.com.br/economia/agronegocios/um-dos-7-frigorificos-habilitados-pela-china-fica-em-sc-estado-ja-vendeu-us-213-milhoes-em-carnes/"
+        }
+      ]
+    }
+  ]
+}
