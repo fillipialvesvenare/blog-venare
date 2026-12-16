@@ -1,0 +1,279 @@
+{
+  "data": "2026-12-16",
+  "publicacoes": [
+    {
+      "slug": "itajai-e-navegantes-vendem-r-8-9-bilhoes-em-imoveis-em-12-meses",
+      "formato": "Gráfico",
+      "titulo": "Itajaí e Navegantes vendem R$ 8,9 bilhões em imóveis em 12 meses, quase o mesmo que Curitiba",
+      "resumo": "O volume quase dobrou em três anos. São mais de R$ 24 milhões por dia em vendas nas duas cidades, que juntas têm cerca de 400 mil moradores.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fachada de prédio residencial. Itajaí e Navegantes ficam no Litoral Norte de SC.",
+        "id": "itajai-e-navegantes-vendem-r-8-9-bilhoes-em-imoveis-em-12-meses",
+        "evitar": [
+          "pixabay:932926"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Vendas de imóveis residenciais em Itajaí e Navegantes",
+        "unidade": "R$ bilhões",
+        "itens": [
+          {
+            "rotulo": "Três anos atrás",
+            "valor": 4.53,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Últimos 12 meses",
+            "valor": 8.9,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores corrigidos pelo INCC. Fonte: Brain Inteligência Estratégica, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Itajaí e Navegantes, no Litoral Norte de Santa Catarina, movimentaram R$ 8,9 bilhões em vendas de imóveis residenciais em 12 meses, média de mais de R$ 24 milhões por dia. Foram 5.438 unidades vendidas. O volume se aproxima do de Curitiba, que registrou R$ 8,99 bilhões em vendas de apartamentos novos no mesmo período com população quatro vezes maior."
+        },
+        {
+          "h": "Quase o dobro em três anos"
+        },
+        {
+          "p": "Em três anos, o volume financeiro cresceu 96,4%, de R$ 4,53 bilhões para R$ 8,9 bilhões, em valores corrigidos pelo INCC. Nos últimos 12 meses, o número de imóveis vendidos subiu 32,3% em Itajaí e 49,2% em Navegantes, segundo levantamento da Brain Inteligência Estratégica."
+        },
+        {
+          "h": "Preços e perfil das vendas"
+        },
+        {
+          "p": "Em Itajaí, o valor médio dos imóveis vendidos chegou a R$ 1,68 milhão, com m² de R$ 20.508, valorização de 8,9% em um ano. Em Navegantes, o valor médio passou de R$ 807 mil, com m² de R$ 11.587. O médio padrão concentrou 73,1% das unidades vendidas no terceiro trimestre, contra 52,8% um ano antes."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Porto, indústria, logística e universidades sustentam uma demanda que vai além do verão. Com Navegantes ainda abaixo de Itajaí no preço do m², a cidade vizinha aparece como alternativa com espaço para valorização no mesmo eixo econômico."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: boom imobiliário coloca cidades do litoral de SC no centro dos holofotes com mais de R$ 20 milhões em vendas por dia",
+          "url": "https://www.nsctotal.com.br/economia/boom-imobiliario-coloca-cidades-do-litoral-de-sc-no-centro-dos-holofotes-com-mais-de-r-20-milhoes-em-vendas-por-dia"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-e-a-cidade-mais-produtiva-do-brasil-e-joinville-a-segunda",
+      "formato": "Gráfico",
+      "titulo": "Florianópolis é a cidade mais produtiva do Brasil em índice da Adobe, e Joinville fica em segundo",
+      "resumo": "O estudo comparou 50 cidades em oito indicadores. A Capital lidera com 75,7 pontos e tem a maior concentração de escritórios por habitante do país.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de sala de reuniões em escritório moderno. Florianópolis tem a maior concentração de escritórios por habitante entre as 50 cidades do estudo.",
+        "id": "florianopolis-e-a-cidade-mais-produtiva-do-brasil-e-joinville-a-segunda",
+        "evitar": [
+          "pixabay:1283748"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Escritórios por 100 mil habitantes",
+        "unidade": "por 100 mil hab.",
+        "itens": [
+          {
+            "rotulo": "Florianópolis",
+            "valor": 14.3,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Média das 50 cidades",
+            "valor": 4.6,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Adobe Acrobat Productive Cities Index 2026, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis é a cidade mais produtiva do Brasil em 2026, segundo o Adobe Acrobat Productive Cities Index, que comparou 50 cidades brasileiras em oito indicadores de trabalho, conectividade, deslocamento e ambiente urbano. A Capital somou 75,7 de 100 pontos, 9 à frente da vice-líder, Joinville."
+        },
+        {
+          "h": "SC nas duas primeiras posições"
+        },
+        {
+          "p": "Santa Catarina ocupa os dois primeiros lugares, e São Paulo aparece em 26º e o Rio de Janeiro em 32º. O índice não mede o PIB nem a produtividade individual, mas as condições urbanas que favorecem o trabalho, como acesso a vagas e escritórios, qualidade do ar e tempo no trânsito, com indicadores medidos por habitante."
+        },
+        {
+          "h": "Escritórios, vagas e banda larga"
+        },
+        {
+          "p": "Florianópolis tem 14,3 escritórios por 100 mil habitantes, a maior concentração do país e mais de três vezes a média das 50 cidades. Em vagas ligadas a inteligência artificial e produtividade, tem 28,9 por 100 mil habitantes. A cidade também tem a segunda melhor qualidade do ar e a quarta banda larga mais rápida do estudo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Boa estrutura profissional e qualidade de vida atraem empresas e profissionais qualificados, o que sustenta a demanda por salas comerciais e por imóveis residenciais em Florianópolis e Joinville."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Florianópolis supera SP e Rio e é a mais produtiva do Brasil",
+          "url": "https://ndmais.com.br/economia/negocios/florianopolis-cidade-mais-produtiva-do-brasil/"
+        }
+      ]
+    },
+    {
+      "slug": "sc-publica-edital-de-r-830-milhoes-para-levar-sinal-de-celular-as-rodovias",
+      "formato": "Notícia",
+      "titulo": "SC publica edital de R$ 830 milhões para levar sinal de celular e internet às rodovias e ao interior",
+      "resumo": "O programa Sinal Bom prevê 688 antenas 4G ou superior e expansão da fibra óptica. A BR-282, que liga Florianópolis ao Extremo-Oeste, é a prioridade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de torre de telefonia celular. O programa Sinal Bom prevê 688 novas estações em Santa Catarina.",
+        "id": "sc-publica-edital-de-r-830-milhoes-para-levar-sinal-de-celular-as-rodovias",
+        "evitar": [
+          "pixabay:2373323"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "688 estações",
+        "legenda": "de telefonia móvel 4G ou superior previstas no programa Sinal Bom"
+      },
+      "corpo": [
+        {
+          "p": "O Governo de Santa Catarina publicou o edital do programa Sinal Bom, que prevê investimentos de R$ 830 milhões para ampliar a cobertura de telefonia e internet no estado. A prioridade é a BR-282, que liga Florianópolis ao Extremo-Oeste, com antenas nos pontos sem sinal até a divisa com a Argentina."
+        },
+        {
+          "h": "Duas frentes de investimento"
+        },
+        {
+          "p": "São até R$ 580 milhões para novas estações de telefonia móvel em comunidades rurais e rodovias estaduais, e até R$ 250 milhões para fibra óptica em pequenos municípios e áreas rurais. O programa prevê 688 estações com tecnologia 4G ou superior, divididas em 17 lotes."
+        },
+        {
+          "h": "Propostas até 29 de janeiro"
+        },
+        {
+          "p": "Criado pela Lei nº 19.936, de junho de 2026, o programa está em licitação, e as empresas podem enviar propostas entre 14 de dezembro e 29 de janeiro de 2027. Segundo o governo, a cobertura também deve reforçar a segurança nas estradas e o acesso a serviços digitais."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Conectividade no interior e nas estradas valoriza propriedades rurais, pousadas e casas de campo, e facilita o trabalho remoto fora dos grandes centros catarinenses."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: SC terá investimento de R$ 830 milhões para ampliar sinal de celular e internet nas rodovias e no interior",
+          "url": "https://ndmais.com.br/infraestrutura/sc-tera-investimento-de-r-830-milhoes-para-ampliar-sinal-de-celular-e-internet-nas-rodovias-e-no-interior-do-estado/"
+        }
+      ]
+    },
+    {
+      "slug": "itau-entra-no-minha-casa-minha-vida-para-a-faixa-3",
+      "formato": "Análise",
+      "titulo": "Itaú entra no Minha Casa Minha Vida para a Faixa 3, e Santander e Bradesco estudam seguir o mesmo caminho",
+      "resumo": "A oferta vale para famílias com renda de R$ 5 mil a R$ 9,6 mil e para o Pró-Cotista, com limite de R$ 12 mil. A contratação será liberada aos poucos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de chaves de imóvel. O Minha Casa Minha Vida usa recursos do FGTS para financiar a casa própria.",
+        "id": "itau-entra-no-minha-casa-minha-vida-para-a-faixa-3",
+        "evitar": [
+          "pixabay:1846137"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 9,6 mil",
+        "legenda": "é a renda mensal máxima da Faixa 3, atendida pelo Itaú no programa"
+      },
+      "corpo": [
+        {
+          "p": "O Itaú passou a oferecer financiamento pelo Minha Casa Minha Vida, programa habitacional federal que até agora contava com a Caixa e o Banco do Brasil. A oferta é para famílias da Faixa 3, com renda mensal de R$ 5 mil a R$ 9,6 mil, e para o Pró-Cotista, com limite de R$ 12 mil. A contratação será liberada de forma gradual, segundo o banco."
+        },
+        {
+          "h": "Santander e Bradesco na fila"
+        },
+        {
+          "p": "O Santander desenvolve o projeto há cerca de um ano e prevê lançar a modalidade até meados de 2027. O Bradesco pode decidir ainda em 2026, com operações a partir de 2028. A estratégia é semelhante, com foco nas Faixas 3 e 4 e no Pró-Cotista, linhas que usam recursos do FGTS e do fundo social do pré-sal."
+        },
+        {
+          "h": "Faixas 1 e 2 ficam de fora"
+        },
+        {
+          "p": "Os bancos privados não pretendem atuar, inicialmente, nas Faixas 1 e 2, voltadas a famílias de menor renda. Segundo o ND Mais, a estratégia busca equilibrar rentabilidade e segurança, já que o financiamento imobiliário tem spreads menores, mas conta com o imóvel como garantia."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais bancos concorrendo na Faixa 3 ampliam o acesso ao crédito com juros subsidiados para a classe média. Isso tende a aquecer as vendas de imóveis econômicos e de médio padrão, segmento que já concentra a maior parte das vendas em cidades como Itajaí e Navegantes."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: entrada do Itaú no Minha Casa Minha Vida abre caminho para outros bancos privados",
+          "url": "https://ndmais.com.br/economia/negocios/itau-no-minha-casa-minha-vida-abre-caminho-para-bradesco-santander/"
+        }
+      ]
+    },
+    {
+      "slug": "theatro-nicodemus-em-joinville-recebe-proposta-r-12-5-milhoes-abaixo-do-teto",
+      "formato": "Gráfico",
+      "titulo": "Theatro Nicodemus, em Joinville, recebe proposta R$ 12,5 milhões abaixo do teto e fica mais perto de sair do papel",
+      "resumo": "O teatro para 1.200 pessoas será construído onde funcionava o antigo Cine Palácio, no Centro. A primeira colocada ofereceu R$ 79,4 milhões, contra R$ 92 milhões previstos no edital.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de plateia de teatro. O Theatro Nicodemus terá capacidade para até 1.200 espectadores.",
+        "id": "theatro-nicodemus-em-joinville-recebe-proposta-r-12-5-milhoes-abaixo-do-teto",
+        "evitar": [
+          "pixabay:5542457"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Licitação do Theatro Nicodemus",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Valor máximo do edital",
+            "valor": 92,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Proposta da 1ª colocada",
+            "valor": 79.4,
+            "tom": "sc"
+          }
+        ],
+        "nota": "A classificação ainda depende da análise da proposta e da habilitação. Fonte: Prefeitura de Joinville, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A construção do Theatro Nicodemus, em Joinville, pode custar R$ 12,5 milhões a menos que o valor máximo previsto. Na disputa de terça-feira (15), a primeira colocada, X Engenharia e Gestão de Projetos, ofereceu R$ 79,4 milhões, abaixo dos R$ 92 milhões do edital. Onze empresas participaram, e o critério é o menor preço."
+        },
+        {
+          "h": "No lugar do antigo Cine Palácio"
+        },
+        {
+          "p": "O teatro será construído no Centro de Joinville, onde funcionava o antigo Cine Palácio, e terá capacidade para até 1.200 espectadores. O projeto inclui o restauro do edifício histórico, novas estruturas e o projeto executivo."
+        },
+        {
+          "h": "Próximas etapas"
+        },
+        {
+          "p": "A classificação ainda não garante a vitória: a empresa deve apresentar a proposta atualizada e os documentos de habilitação, que serão analisados pela prefeitura antes da assinatura do contrato."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Segundo a prefeitura, o teatro deve movimentar o Centro à noite e nos fins de semana. Equipamentos culturais desse porte costumam revitalizar a região e valorizar imóveis residenciais e comerciais no entorno."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: obra de teatro para 1,2 mil espectadores fica mais perto de sair do papel após proposta cair mais de R$ 12 milhões em licitação em Joinville",
+          "url": "https://ndmais.com.br/infraestrutura/obra-teatro-proposta-licitacao-joinville/"
+        }
+      ]
+    }
+  ]
+}
