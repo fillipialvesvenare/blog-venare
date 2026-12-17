@@ -1,0 +1,278 @@
+{
+  "data": "2026-12-17",
+  "publicacoes": [
+    {
+      "slug": "compactos-para-temporada-faturam-80-mais-no-litoral-de-sc",
+      "formato": "Gráfico",
+      "titulo": "Compactos feitos para aluguel por temporada faturam 80% mais em Florianópolis, Penha e Praia do Rosa",
+      "resumo": "Levantamento com reservas reais do 1º semestre de 2026 mostra faturamento mediano de R$ 32,8 mil por anúncio, contra R$ 18,2 mil dos demais compactos no Airbnb.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de apartamento compacto mobiliado. O estudo comparou imóveis de até um quarto com capacidade para quatro hóspedes.",
+        "id": "compactos-para-temporada-faturam-80-mais-no-litoral-de-sc",
+        "evitar": [
+          "pixabay:9536635"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Faturamento mediano em diárias por anúncio (1º semestre de 2026)",
+        "unidade": "R$ mil",
+        "itens": [
+          {
+            "rotulo": "Compactos projetados para temporada",
+            "valor": 32.8,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Demais compactos no Airbnb",
+            "valor": 18.2,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Raio-X Seazone do Aluguel por Temporada, via Economia SC. Receita bruta com diárias, sem taxa de limpeza."
+      },
+      "corpo": [
+        {
+          "p": "Imóveis compactos projetados desde o início para aluguel por temporada tiveram faturamento mediano de R$ 32,8 mil em diárias por anúncio no primeiro semestre de 2026, segundo o Raio-X Seazone do Aluguel por Temporada. Os demais compactos analisados no Airbnb em Florianópolis, Penha e Praia do Rosa faturaram R$ 18,2 mil, uma diferença de 80%."
+        },
+        {
+          "h": "Ocupação de 70%"
+        },
+        {
+          "p": "O estudo comparou cerca de 130 anúncios dos empreendimentos da Seazone com 630 anúncios de imóveis de até um quarto e capacidade para quatro hóspedes. A taxa de ocupação mediana dos compactos projetados para temporada foi de 70%, ante 49% dos demais, uma diferença de 21 pontos percentuais."
+        },
+        {
+          "h": "Jurerê lidera, Penha dobra"
+        },
+        {
+          "p": "Em Jurerê, no Norte da Ilha, o faturamento mediano chegou a R$ 69,4 mil por anúncio em seis meses, o maior entre os empreendimentos pesquisados. Em janeiro, a ocupação foi de 99% e a diária média atingiu R$ 860. Em Penha, os compactos projetados para temporada faturaram R$ 30,3 mil no semestre, mais que o dobro dos R$ 14,7 mil dos demais imóveis da cidade."
+        },
+        {
+          "p": "Na Serra, o movimento é inverso ao do litoral: em Anitápolis, a diária média passou de R$ 290 em março para R$ 380 em junho, alta de cerca de 31% com a chegada do inverno."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O dado reforça que, no aluguel por temporada, o projeto do imóvel e a gestão profissional pesam tanto quanto a localização. Os números se referem a reservas já realizadas e consideram a receita bruta, antes de comissões, custos e impostos, e não garantem resultados futuros."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: De Jurerê à Praia do Rosa, quanto faturam os imóveis compactos voltados ao aluguel por temporada",
+          "url": "https://economiasc.com/2026/12/15/de-jurere-a-praia-do-rosa-quanto-faturam-os-imoveis-compactos-voltados-ao-aluguel-por-temporada/"
+        }
+      ]
+    },
+    {
+      "slug": "dynamox-de-florianopolis-e-comprada-pela-sueca-skf-por-r-637-milhoes",
+      "formato": "Notícia",
+      "titulo": "Dynamox, de Florianópolis, é comprada pela sueca SKF por R$ 637 milhões, 11 anos depois de nascer em incubadora",
+      "resumo": "A empresa de manutenção preditiva com inteligência artificial atende clientes em mais de 50 países e fecha 2026 com receita de US$ 33 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de engenheiro em ambiente industrial. A Dynamox monitora máquinas com sensores e inteligência artificial para antecipar falhas.",
+        "id": "dynamox-de-florianopolis-e-comprada-pela-sueca-skf-por-r-637-milhoes",
+        "evitar": [
+          "pixabay:8201941"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 637 milhões",
+        "legenda": "valor do negócio (US$ 110 milhões) para a SKF adquirir a Dynamox em 2027"
+      },
+      "corpo": [
+        {
+          "p": "A Dynamox, empresa de Florianópolis especializada em manutenção preditiva à distância com uso de inteligência artificial, anunciou na quarta-feira (16) acordo para ser adquirida pela sueca SKF. O negócio é de US$ 110 milhões, o equivalente a R$ 637 milhões, e deve ser concluído oficialmente em 2027."
+        },
+        {
+          "h": "Da incubadora Celta para mais de 50 países"
+        },
+        {
+          "p": "A empresa foi fundada em 2015 pelos engenheiros Guillaume Barrault e Alexandre Ferreira dentro da incubadora Celta, em Florianópolis. A plataforma combina sensores de internet das coisas, análise de dados na nuvem e inteligência artificial para monitorar vibração, temperatura, corrente e tensão de equipamentos e antecipar falhas."
+        },
+        {
+          "p": "Hoje, a Dynamox atende setores como mineração, manufatura e bioenergia em mais de 50 países, tem 350 colaboradores e fecha 2026 com receita anual de US$ 33 milhões, cerca de R$ 190,4 milhões. Em 2023, comprou a portuguesa Enging."
+        },
+        {
+          "h": "O que diz a compradora"
+        },
+        {
+          "p": "Segundo o presidente e CEO do Grupo SKF, Rickard Gustafson, a Dynamox traz tecnologia sem fio de ponta e uma plataforma escalável com IA que complementa os recursos atuais da empresa sueca."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A venda confirma o polo de tecnologia de Florianópolis como formador de empresas de alcance global. Negócios desse porte reforçam a demanda por escritórios e por moradia de alto padrão para profissionais qualificados na Capital."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: De zero a R$ 637 milhões em 11 anos, Dynamox, de SC, é adquirida pela gigante SKF",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/de-zero-a-r-637-milhoes-em-11-anos-dynamox-de-sc-que-faz-manutencao-a-distancia-por-ia-e-adquirida-pela-gigante-skf"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-ganha-terceiro-predio-de-29-andares-com-vgv-de-r-160-milhoes",
+      "formato": "Notícia",
+      "titulo": "Joinville ganha o terceiro prédio de 29 andares, com VGV de R$ 160 milhões e apartamentos acima de R$ 3 milhões",
+      "resumo": "O Amaluna, da Halsten, tem unidades de até 494 m² e piscinas nas varandas. A incorporadora investiu mais de R$ 150 milhões em obras na cidade em 2026.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de edifício residencial alto. O Amaluna tem 29 pavimentos e cerca de 90 metros de altura.",
+        "id": "joinville-ganha-terceiro-predio-de-29-andares-com-vgv-de-r-160-milhoes",
+        "evitar": [
+          "pixabay:1058858"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 160 milhões",
+        "legenda": "Valor Geral de Vendas do Amaluna, com 29 andares e apartamentos de até 494 m²"
+      },
+      "corpo": [
+        {
+          "p": "Joinville ganhou seu terceiro prédio residencial de 29 andares. O Amaluna, da incorporadora Halsten, tem cerca de 90 metros de altura, apartamentos de até 494 m² anunciados por mais de R$ 3 milhões e Valor Geral de Vendas (VGV) de R$ 160 milhões."
+        },
+        {
+          "h": "Piscina na varanda e sala gamer"
+        },
+        {
+          "p": "Entre os diferenciais estão piscinas privativas nas varandas, obras de arte no hall de entrada, academia equipada com consultoria da Adidas, sala gamer, cinema, piscina aquecida, sauna e espaço refrigerado para receber produtos perecíveis."
+        },
+        {
+          "p": "Segundo a incorporadora, a aposta nos prédios de 30 andares segue a ideia de uma cidade mais concentrada perto dos serviços, com menos deslocamento."
+        },
+        {
+          "h": "Três lançamentos em 2027"
+        },
+        {
+          "p": "A Halsten investiu mais de R$ 150 milhões em obras em Joinville em 2026 e prevê ampliar o volume em 2027, com três lançamentos em SC: dois em Joinville, incluindo o Atria, voltado à área da saúde no Cidade das Águas, e um em Balneário Piçarras. A entrega do Nautic, em Piçarras, está prevista para julho de 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A verticalização de alto padrão em Joinville mostra demanda local por imóveis de luxo. Segundo a incorporadora, o mesmo comprador de Joinville costuma adquirir o segundo imóvel no Litoral Norte, o que sustenta lançamentos em cidades como Balneário Piçarras."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Prédio de 29 andares inspirado na lua tem apês de R$ 3 milhões em Joinville",
+          "url": "https://www.nsctotal.com.br/economia/predio-de-29-andares-inspirado-na-lua-tem-apes-de-r-3-milhoes-piscinas-nas-varandas-e-ate-sala-gamer-em-joinville"
+        }
+      ]
+    },
+    {
+      "slug": "porto-belo-outlet-cresce-para-31-mil-m2-e-recebe-primeira-renner-outlet-do-sul",
+      "formato": "Gráfico",
+      "titulo": "Porto Belo Outlet Premium cresce 24% em área e recebe a primeira Renner Outlet do Sul do Brasil",
+      "resumo": "A expansão de 6 mil m² leva a área bruta locável de 25 mil para 31 mil m², no ano em que o outlet do Litoral Norte completa nove anos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de camisas em arara de loja. A Renner abriu no outlet de Porto Belo sua primeira loja nesse formato na região Sul.",
+        "id": "porto-belo-outlet-cresce-para-31-mil-m2-e-recebe-primeira-renner-outlet-do-sul",
+        "evitar": [
+          "pixabay:1845933"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Área bruta locável do Porto Belo Outlet Premium",
+        "unidade": "mil m²",
+        "itens": [
+          {
+            "rotulo": "Antes da expansão",
+            "valor": 25,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Depois da expansão",
+            "valor": 31,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Porto Belo Outlet Premium, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A Renner inaugurou na quarta-feira (16) sua primeira loja no formato outlet da região Sul do Brasil, no Porto Belo Outlet Premium, no Litoral Norte catarinense. A abertura faz parte de uma nova fase de expansão do empreendimento."
+        },
+        {
+          "h": "Mais 6 mil m²"
+        },
+        {
+          "p": "Com a ampliação, a área bruta locável do outlet passou de 25 mil para 31 mil m², um acréscimo de 6 mil m², ou 24%. A expansão acontece no ano em que o empreendimento completa nove anos. Segundo o shopping, as vendas e o movimento comercial cresceram nos últimos anos."
+        },
+        {
+          "h": "Loja Circular"
+        },
+        {
+          "p": "A unidade da Renner segue o conceito de Loja Circular, que combina moda, tecnologia e iniciativas de sustentabilidade, como matérias-primas mais sustentáveis e uso racional de água e energia. O outlet oferece descontos de até 70% durante todo o ano."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de grandes redes ao comércio de Porto Belo acompanha o crescimento do Litoral Norte, que atrai moradores e turistas o ano todo. Mais serviços e varejo perto de casa costumam sustentar a valorização dos imóveis da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Com 31 mil m², gigante da moda inaugura primeira Renner Outlet do Sul do Brasil em praia de SC",
+          "url": "https://ndmais.com.br/economia/negocios/com-31-mil-m%c2%b2-gigante-da-moda-inaugura-primeira-renner-outlet-do-sul-do-brasil-em-praia-de-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "bistek-abre-29a-loja-no-itacorubi-e-projeta-r-3-bilhoes-em-2026",
+      "formato": "Notícia",
+      "titulo": "Bistek abre a 29ª loja, no Itacorubi, em Florianópolis, e projeta faturamento de R$ 3 bilhões em 2026",
+      "resumo": "A unidade de vizinhança recebeu R$ 20 milhões e gerou 115 empregos. A rede de Nova Veneza tem cerca de 6 mil colaboradores em SC e no RS.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de corredor de supermercado. O Bistek inaugurou uma unidade de mil m² no bairro Itacorubi.",
+        "id": "bistek-abre-29a-loja-no-itacorubi-e-projeta-r-3-bilhoes-em-2026",
+        "evitar": [
+          "pixabay:10402004"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 3 bilhões",
+        "legenda": "faturamento projetado pelo Bistek Supermercados para 2026"
+      },
+      "corpo": [
+        {
+          "p": "O Bistek Supermercados inaugurou na quarta-feira (16) sua 29ª loja, no bairro Itacorubi, em Florianópolis. A rede projeta encerrar 2026 com faturamento de aproximadamente R$ 3 bilhões."
+        },
+        {
+          "h": "Loja de vizinhança"
+        },
+        {
+          "p": "A unidade recebeu investimento de R$ 20 milhões, tem mil metros quadrados e gerou 115 empregos diretos. Segue o conceito de supermercado de vizinhança, com estrutura mais compacta e foco nas compras do dia a dia."
+        },
+        {
+          "p": "Segundo o diretor comercial Walter Ghislandi, a rede estava posicionada mais no entorno de Florianópolis e agora chega ao coração da cidade. O Itacorubi fica na ligação com o Norte da Ilha e tem acesso fácil ao Centro, à Trindade e à Agronômica."
+        },
+        {
+          "h": "Rede nascida em Nova Veneza"
+        },
+        {
+          "p": "Fundado em Nova Veneza, no Sul de SC, o Bistek tem cerca de 6 mil colaboradores e 29 unidades em Santa Catarina e no Rio Grande do Sul, além de centro de distribuição de 23 mil m² às margens da BR-101 e frigorífico próprio."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de supermercados de vizinhança a bairros centrais da Ilha mostra a densidade de consumo da região. Para quem investe em imóveis no Itacorubi e arredores, comércio a pé é um atributo que pesa na escolha de moradores e inquilinos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: Bistek chega à 29ª loja e projeta faturamento de R$ 3 bilhões em 2026",
+          "url": "https://economiasc.com/2026/12/16/bistek-chega-a-29a-loja-e-projeta-faturamento-de-r-3-bilhoes-em-2026/"
+        }
+      ]
+    }
+  ]
+}
