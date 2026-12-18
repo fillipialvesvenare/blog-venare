@@ -1,0 +1,282 @@
+{
+  "data": "2026-12-18",
+  "publicacoes": [
+    {
+      "slug": "neymar-se-une-a-hantei-em-r-5-2-bilhoes-de-lancamentos-em-florianopolis",
+      "formato": "Notícia",
+      "titulo": "Empresa de Neymar Jr. se une à construtora Hantei, de Florianópolis, que projeta R$ 5,2 bilhões em lançamentos",
+      "resumo": "A NR Sports vai participar de todos os novos empreendimentos da construtora catarinense, que completa 30 anos com 42 obras entregues.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio em construção com guindaste. A Hantei tem mais de 400 mil m² construídos em 30 anos.",
+        "id": "neymar-se-une-a-hantei-em-r-5-2-bilhoes-de-lancamentos-em-florianopolis",
+        "evitar": [
+          "pixabay:4652557"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 5,2 bilhões",
+        "legenda": "em lançamentos imobiliários previstos no novo ciclo de expansão da Hantei"
+      },
+      "corpo": [
+        {
+          "p": "A NR Sports, empresa ligada a Neymar Jr., firmou parceria com a Hantei Empreendimentos, construtora com sede em Florianópolis que projeta R$ 5,2 bilhões em lançamentos imobiliários. O anúncio foi feito na noite de quarta-feira (16), em evento para convidados na Capital."
+        },
+        {
+          "h": "Todos os novos projetos"
+        },
+        {
+          "p": "A parceria não se limita a um único empreendimento: a proposta é que a NR Sports participe de todos os novos projetos da construtora no ciclo de expansão que começa agora. Segundo o fundador da Hantei, Nelson Moraes Filho, a aproximação começou em um encontro com Neymar da Silva Santos, pai do jogador."
+        },
+        {
+          "h": "30 anos de Florianópolis"
+        },
+        {
+          "p": "A Hantei completa 30 anos em 2026, com 42 empreendimentos entregues e mais de 400 mil metros quadrados construídos. A iniciativa também faz parte da estratégia de comunicação e posicionamento da marca."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A entrada de um nome de projeção internacional no mercado de Florianópolis reforça a visibilidade da Capital entre compradores de alto padrão. Um volume de R$ 5,2 bilhões em lançamentos indica confiança na demanda local para os próximos anos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Neymar Jr. fecha parceria de R$ 5,2 bilhões com construtora de Florianópolis",
+          "url": "https://ndmais.com.br/economia/negocios/investimento-de-neymar-no-mercado-imobiliario-de-florianopolis/"
+        },
+        {
+          "nome": "NSC Total: Neymar e Hantei fazem parceria para construir em Florianópolis em projeto bilionário",
+          "url": "https://www.nsctotal.com.br/colunista/renato-igor/neymar-e-hantei-fazem-parceria-para-construir-em-florianopolis-em-projeto-bilionario"
+        }
+      ]
+    },
+    {
+      "slug": "vgv-de-sc-cresce-4-vezes-mais-que-o-brasil-e-picarras-e-penha-viram-novos-polos",
+      "formato": "Gráfico",
+      "titulo": "Vendas de imóveis em SC crescem quatro vezes mais que no Brasil, e Balneário Piçarras e Penha viram novos polos",
+      "resumo": "O Valor Geral de Vendas subiu 14,4% em Santa Catarina em 2025, contra 3,5% no país. Duas cidades do Litoral Norte ganham espaço no radar dos investidores.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de praia de mar azul e areia clara. Balneário Piçarras e Penha ficam no Litoral Norte de SC.",
+        "id": "vgv-de-sc-cresce-4-vezes-mais-que-o-brasil-e-picarras-e-penha-viram-novos-polos",
+        "evitar": [
+          "pixabay:5795560"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Crescimento do Valor Geral de Vendas de imóveis em 2025",
+        "unidade": "% em 2025",
+        "itens": [
+          {
+            "rotulo": "Santa Catarina",
+            "valor": 14.4,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Brasil",
+            "valor": 3.5,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: CBIC e Senior Index, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O mercado imobiliário de Santa Catarina cresceu mais de quatro vezes acima da média nacional em 2025. Segundo levantamento da Câmara Brasileira da Indústria da Construção (CBIC) com o Senior Index, o Valor Geral de Vendas (VGV) subiu 14,4% no estado, enquanto o Brasil avançou 3,5%."
+        },
+        {
+          "h": "Recordes no país"
+        },
+        {
+          "p": "Em todo o país, o setor movimentou R$ 264,2 bilhões em 2025, com recorde de 453.005 unidades lançadas, alta de 10,6%, e 426.260 imóveis vendidos, alta de 5,4%, mesmo com a Selic perto de 15% ao longo do ano."
+        },
+        {
+          "h": "Piçarras e Penha no radar"
+        },
+        {
+          "p": "No Litoral Norte catarinense, Balneário Piçarras e Penha despontam como novas apostas. Segundo a construtora Tauf, que atua nas duas cidades, elas combinam valorização consistente, demanda crescente e espaço para crescer, com terrenos disponíveis inclusive perto do mar."
+        },
+        {
+          "p": "A proximidade da BR-101 facilita a ligação com Joinville e Curitiba, e o turismo pesa: Penha abriga o Beto Carrero World, e Balneário Piçarras atrai interesse por imóveis de moradia e temporada."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Cidades em estágio inicial de verticalização costumam oferecer metro quadrado de entrada mais acessível que os polos já consolidados do litoral, com potencial de valorização à medida que a infraestrutura avança."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Duas cidades do litoral despontam como novos polos imobiliários de SC",
+          "url": "https://www.nsctotal.com.br/economia/duas-cidades-do-litoral-despontam-como-novos-polos-imobiliarios-de-sc-onde-o-setor-cresce-4-vezes-mais-que-no-pais"
+        }
+      ]
+    },
+    {
+      "slug": "vendas-de-imoveis-a-estrangeiros-crescem-40-em-porto-belo",
+      "formato": "Notícia",
+      "titulo": "Americanos e europeus elevam em 40% as vendas de imóveis a estrangeiros em construtora de Porto Belo",
+      "resumo": "Alta do dólar, turismo e parcelamento direto em até 120 vezes atraem compradores de fora. Os cinco projetos da Caleone na cidade somam R$ 517 milhões em VGV.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de varanda com vista para o mar. Porto Belo fica no Litoral Norte de SC.",
+        "id": "vendas-de-imoveis-a-estrangeiros-crescem-40-em-porto-belo"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "+40%",
+        "legenda": "nas vendas de imóveis para estrangeiros em 12 meses na Caleone, de Porto Belo"
+      },
+      "corpo": [
+        {
+          "p": "Porto Belo, no Litoral Norte de Santa Catarina, entrou no radar de compradores internacionais. Na Caleone Construtora e Incorporadora, com sede na cidade, as vendas para estrangeiros cresceram 40% nos últimos 12 meses, principalmente para compradores dos Estados Unidos e da Europa."
+        },
+        {
+          "h": "Tendência nacional"
+        },
+        {
+          "p": "O movimento acompanha o país: investidores estrangeiros aplicaram R$ 205 milhões em imóveis no Brasil no primeiro semestre de 2026, segundo o Observatório das Migrações Internacionais (OBMigra). As autorizações de residência concedidas a estrangeiros que investiram em imóveis subiram 32,8% em relação ao mesmo período de 2025."
+        },
+        {
+          "p": "Segundo a construtora, a alta do dólar deixou os imóveis brasileiros mais acessíveis para quem recebe em moeda estrangeira, e o parcelamento direto em até 120 vezes facilita a compra."
+        },
+        {
+          "h": "R$ 517 milhões em VGV"
+        },
+        {
+          "p": "A Caleone tem cinco empreendimentos em Porto Belo, entre obras, lançamento e pré-lançamento, que somam R$ 517 milhões em Valor Geral de Vendas. O Lar per Caleone já vendeu 75% das unidades. Em 2025, a incorporadora registrou R$ 96,4 milhões em vendas e prevê lançar mais R$ 150 milhões em 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A temporada deve reforçar a procura: a Aerolíneas Argentinas terá até 58 voos semanais para Florianópolis a partir de janeiro. Compradores estrangeiros ampliam a liquidez do mercado de praia do Litoral Norte."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Americanos e europeus descobrem cidade paradisíaca de SC e fazem venda de imóveis dispararem em 40%",
+          "url": "https://www.nsctotal.com.br/economia/americanos-e-europeus-descobrem-cidade-paradisiaca-de-sc-e-fazem-venda-de-imoveis-dispararem-em-40"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-vende-mais-apartamentos-do-que-lanca-e-estoque-cai-9",
+      "formato": "Gráfico",
+      "titulo": "Joinville vende mais apartamentos do que lança em 2026, estoque cai 9% e m² chega a R$ 11.457",
+      "resumo": "Foram 2.204 unidades vendidas e 1.913 lançadas de janeiro a setembro, com R$ 1,5 bilhão em VGV. No 3º trimestre, as vendas somaram R$ 830 milhões, alta de 22%.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fachada de prédio residencial. Joinville é a maior cidade de Santa Catarina.",
+        "id": "joinville-vende-mais-apartamentos-do-que-lanca-e-estoque-cai-9",
+        "evitar": [
+          "pixabay:1777986"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Apartamentos novos em Joinville (jan. a set. de 2026)",
+        "unidade": "unidades",
+        "itens": [
+          {
+            "rotulo": "Vendidos",
+            "valor": 2204,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Lançados",
+            "valor": 1913,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: Brain Inteligência Estratégica para o Sinduscon Joinville, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Os apartamentos novos estão sendo vendidos em Joinville em ritmo maior que o de lançamentos. Entre janeiro e setembro de 2026, a cidade comercializou 2.204 unidades, enquanto 1.913 foram lançadas, segundo levantamento da Brain Inteligência Estratégica encomendado pelo Sinduscon Joinville."
+        },
+        {
+          "h": "Estoque menor"
+        },
+        {
+          "p": "O descompasso reduziu em 9% o estoque de imóveis novos, que fechou setembro com 2.643 unidades. Nos nove meses, o setor movimentou cerca de R$ 1,5 bilhão em Valor Geral de Vendas, no mesmo patamar de 2025."
+        },
+        {
+          "p": "Só no terceiro trimestre foram vendidos 1.078 apartamentos, com R$ 830 milhões em VGV, alta de 22% sobre os R$ 679 milhões do mesmo período de 2025."
+        },
+        {
+          "h": "m² de R$ 11.457"
+        },
+        {
+          "p": "O preço médio do metro quadrado privativo chegou a R$ 11.457 ao fim do terceiro trimestre, alta de 2% em 12 meses e de mais de 20% em dois anos. O ticket médio foi de R$ 890.532, com valores que vão de R$ 305 mil no padrão econômico a R$ 9,14 milhões no luxo."
+        },
+        {
+          "p": "Para o presidente do Sinduscon Joinville, Renério Neto, o setor está ajustando os lançamentos à velocidade real de absorção, sem sinal de estagnação."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Vendas acima dos lançamentos e estoque em queda tendem a sustentar os preços. Para quem compra na planta, a oferta mais enxuta reforça o potencial de valorização dos projetos já em andamento."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Menos lançamentos, estoque caindo e luxo a R$ 9 milhões, o que puxa o mercado imobiliário em Joinville",
+          "url": "https://ndmais.com.br/economia/negocios/mercado-imobiliario-joinville-estoque-metro-quadrado-luxo/"
+        }
+      ]
+    },
+    {
+      "slug": "tilapia-da-epagri-ganha-39-de-peso-e-sc-produz-50-mil-toneladas",
+      "formato": "Notícia",
+      "titulo": "Tilápia melhorada pela Epagri ganha 39% de peso, e produção de SC chega a 50 mil toneladas",
+      "resumo": "A produção catarinense cresceu 65% em dez anos e o estado é o quarto maior produtor do país. O impacto econômico do programa foi estimado em R$ 15,8 milhões em 2025.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de tilápia. Santa Catarina é o quarto maior produtor de tilápia do Brasil.",
+        "id": "tilapia-da-epagri-ganha-39-de-peso-e-sc-produz-50-mil-toneladas",
+        "evitar": [
+          "pixabay:4979509"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "50 mil toneladas",
+        "legenda": "de tilápia produzidas em Santa Catarina em 2025, alta de 65% em dez anos"
+      },
+      "corpo": [
+        {
+          "p": "Uma pesquisa da Epagri fez a tilápia ganhar 39% mais peso após cinco gerações de melhoramento genético. O trabalho contribuiu para o avanço da piscicultura catarinense, que produziu 50 mil toneladas do peixe em 2025."
+        },
+        {
+          "h": "Peixes maiores"
+        },
+        {
+          "p": "O programa usa a linhagem GIFT, introduzida em Santa Catarina em 2009, e já está na sexta geração. Antes, os peixes eram abatidos com 600 a 700 gramas; hoje, a média fica entre 900 gramas e 1 quilo, o que rende filés maiores e lotes mais uniformes."
+        },
+        {
+          "h": "Quarto maior produtor do país"
+        },
+        {
+          "p": "A produção catarinense cresceu 65% na última década, e o estado é o quarto maior produtor de tilápia do Brasil, mesmo com relevo acidentado e invernos mais frios. A Epagri estima impacto econômico de R$ 15,8 milhões em 2025, somando SC e Paraná."
+        },
+        {
+          "p": "Desde 2014, a empresa forneceu mais de 318 mil matrizes a 56 produtores de alevinos em 11 estados. Em SC, cerca de 90% dos produtores de alevinos usam matrizes da Epagri."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Ganhos de produtividade fortalecem o agronegócio do interior catarinense e a renda das regiões produtoras, o que sustenta a demanda por terras, galpões e imóveis nas cidades do interior."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Tilápias ficam gigantes com avanço genético da Epagri e produção atinge 50 mil toneladas em SC",
+          "url": "https://ndmais.com.br/economia/agronegocios/tilapias-ficam-gigantes-com-avanco-genetico-da-epagri-e-producao-atinge-50-mil-toneladas-em-santa-catarina/"
+        }
+      ]
+    }
+  ]
+}
