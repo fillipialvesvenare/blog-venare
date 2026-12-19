@@ -1,0 +1,263 @@
+{
+  "data": "2026-12-19",
+  "publicacoes": [
+    {
+      "slug": "oktoberfest-blumenau-tem-receita-recorde-de-r-42-1-milhoes-em-2026",
+      "formato": "Gráfico",
+      "titulo": "Oktoberfest Blumenau tem receita recorde de R$ 42,1 milhões em 2026 e o maior lucro da sua história",
+      "resumo": "A receita cresceu 14,14% sobre 2025 e é a maior em quatro décadas. O superávit chegou a R$ 12,23 milhões, com quase metade das receitas vinda de patrocínios.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de canecas de chope. A Oktoberfest Blumenau é a maior festa alemã das Américas.",
+        "id": "oktoberfest-blumenau-tem-receita-recorde-de-r-42-1-milhoes-em-2026",
+        "evitar": [
+          "pixabay:1979268"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Receita da Oktoberfest Blumenau",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "2025",
+            "valor": 35.6,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2026",
+            "valor": 42.1,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: organização da Oktoberfest Blumenau, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A Oktoberfest Blumenau voltou a bater recordes financeiros em 2026. A maior festa alemã das Américas teve receita de R$ 42,1 milhões, a maior em quatro décadas e 14,14% acima dos R$ 35,6 milhões de 2025. Os números foram divulgados na sexta-feira (18)."
+        },
+        {
+          "h": "Lucro histórico"
+        },
+        {
+          "p": "O superávit, diferença entre receitas e despesas, chegou a R$ 12,23 milhões, o maior da história do evento, um pouco acima dos R$ 12,06 milhões do ano passado."
+        },
+        {
+          "h": "Receita maior em quase todas as áreas"
+        },
+        {
+          "p": "O resultado veio do crescimento da receita em praticamente todas as frentes, da comissão paga pelos operadores de cervejarias e restaurantes da praça de alimentação às cotas de patrocínio, que responderam por quase metade do total."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Eventos de grande porte com resultado crescente fortalecem o turismo de Blumenau e do Vale do Itajaí fora da temporada de praia, o que sustenta a ocupação de hotéis, o aluguel por temporada e o comércio da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Oktoberfest Blumenau bate recorde de novo e tem lucro de R$ 12,2 milhões em 2026",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/oktoberfest-blumenau-bate-recorde-de-novo-e-tem-lucro-historico-de-122-milhoes-em-2026"
+        }
+      ]
+    },
+    {
+      "slug": "celesc-investe-mais-de-r-160-milhoes-para-reforcar-energia-no-verao",
+      "formato": "Gráfico",
+      "titulo": "Itapoá pode ir de 30 mil a 300 mil pessoas no verão, e Celesc investe mais de R$ 160 milhões na temporada",
+      "resumo": "A operação de verão reforça a rede do Litoral Norte com geradores, transformador móvel e 45% mais equipes na virada do ano.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de torre de transmissão de energia. A Celesc mobiliza 223 equipes na temporada 2026/2027.",
+        "id": "celesc-investe-mais-de-r-160-milhoes-para-reforcar-energia-no-verao",
+        "evitar": [
+          "pixabay:7604595"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "População de Itapoá: ano todo e pico do verão",
+        "unidade": "mil pessoas",
+        "itens": [
+          {
+            "rotulo": "Fora da temporada",
+            "valor": 30,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Pico do verão",
+            "valor": 300,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores aproximados. Fonte: Celesc, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O salto de população na alta temporada pressiona toda a faixa litorânea de Santa Catarina. O caso mais extremo é Itapoá, no Litoral Norte, que pode passar de cerca de 30 mil para aproximadamente 300 mil pessoas no verão. Somados, São Francisco do Sul, Itapoá e Balneário Barra do Sul podem multiplicar a população por cerca de 6,5 vezes."
+        },
+        {
+          "h": "Operação de verão"
+        },
+        {
+          "p": "Para segurar o pico de consumo, a Celesc montou uma operação para o verão 2026/2027 com foco no Litoral Norte: geradores e transformador móvel em pontos estratégicos, modernização da rede, internet via satélite na frota e 45% mais equipes na virada do ano."
+        },
+        {
+          "h": "R$ 160 milhões no estado"
+        },
+        {
+          "p": "Em todo o estado, os investimentos da companhia na temporada superam R$ 160 milhões, com 223 equipes mobilizadas. Segundo a Celesc, parte das estruturas permanece após o verão e beneficia os moradores fixos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A multiplicação da população no verão mostra a força da demanda por imóveis de praia no Litoral Norte. Investimentos permanentes na rede elétrica tornam essas cidades mais preparadas para receber novos empreendimentos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: De 30 mil a 300 mil moradores no verão, praias de SC ganham reforço milionário na energia",
+          "url": "https://ndmais.com.br/infraestrutura/reforco-energia-verao-praias-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "serra-do-corvo-branco-e-inaugurada-com-pavimentacao-de-r-56-milhoes",
+      "formato": "Notícia",
+      "titulo": "Serra do Corvo Branco é inaugurada neste sábado com pavimentação de R$ 56 milhões, após 46 anos de espera",
+      "resumo": "A obra cobre 9,4 km da SC-370 entre Grão-Pará e Urubici, com 2,6 km de concreto no trecho mais íngreme, e liga o Sul do estado à Serra Catarinense.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de estrada sinuosa em região de serra. A Serra do Corvo Branco liga Grão-Pará a Urubici.",
+        "id": "serra-do-corvo-branco-e-inaugurada-com-pavimentacao-de-r-56-milhoes",
+        "evitar": [
+          "pixabay:6473967"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 56 milhões",
+        "legenda": "investidos pelo Governo do Estado na pavimentação de 9,4 km da SC-370"
+      },
+      "corpo": [
+        {
+          "p": "A pavimentação da Serra do Corvo Branco, na SC-370, será inaugurada neste sábado (19), em Grão-Pará, no Sul de Santa Catarina. A obra recebeu investimento superior a R$ 56 milhões do Governo do Estado e encerra uma espera de mais de quatro décadas."
+        },
+        {
+          "h": "Concreto no trecho mais íngreme"
+        },
+        {
+          "p": "A pavimentação contempla 9,4 quilômetros da SC-370. Desse total, 2,6 quilômetros receberam pavimento de concreto no trecho mais íngreme da serra, e outros 6,8 quilômetros foram asfaltados nos acessos por Urubici e Grão-Pará. A obra integra o Programa Estrada Boa."
+        },
+        {
+          "h": "Festa no pé da serra"
+        },
+        {
+          "p": "A solenidade está marcada para as 18h, no pé da serra, com programação gratuita e show do cantor Sérgio Reis. Entre 13h e 18h, a circulação será permitida apenas no sentido Urubici–Grão-Pará, e o trecho fica interditado durante o evento."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A estrada pavimentada encurta a ligação entre o Sul do estado e Urubici, um dos destinos de inverno mais procurados de SC. Melhor acesso tende a valorizar pousadas, chalés e terrenos na Serra Catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Estrada mais temida do Brasil será inaugurada neste sábado em SC após 46 anos de espera e obra de R$ 56 milhões",
+          "url": "https://ndmais.com.br/infraestrutura/estrada-mais-temida-do-brasil-sera-inaugurada-neste-sabado-em-sc-apos-46-anos-de-espera-e-obra-de-r-56-milhoes-veja-fotos/"
+        }
+      ]
+    },
+    {
+      "slug": "roda-gigante-de-r-60-milhoes-em-itapema-abre-na-terca-feira",
+      "formato": "Notícia",
+      "titulo": "Roda-gigante de 60 metros e R$ 60 milhões abre na terça-feira em Meia Praia, Itapema",
+      "resumo": "São 30 cabines climatizadas, passeio de 18 minutos com vista para Itapema e Porto Belo e espetáculo diário de luzes às 20h.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de roda-gigante. A atração de Itapema tem 30 cabines climatizadas.",
+        "id": "roda-gigante-de-r-60-milhoes-em-itapema-abre-na-terca-feira",
+        "evitar": [
+          "pixabay:2069584"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 60 milhões",
+        "legenda": "investidos na roda-gigante de 60 metros no bairro Meia Praia, em Itapema"
+      },
+      "corpo": [
+        {
+          "p": "Uma nova atração turística abre ao público no Litoral Norte de Santa Catarina. A roda-gigante de 60 metros de altura e investimento de R$ 60 milhões, instalada no bairro Meia Praia, em Itapema, começa a funcionar na terça-feira (22), às 9h."
+        },
+        {
+          "h": "Vista para Itapema e Porto Belo"
+        },
+        {
+          "p": "O passeio dura cerca de 18 minutos e oferece vista panorâmica do mar, da orla e dos municípios de Itapema e Porto Belo. São 30 cabines climatizadas, com capacidade para até seis pessoas cada, conexão Bluetooth e telas informativas."
+        },
+        {
+          "h": "Show de luzes às 20h"
+        },
+        {
+          "p": "A estrutura tem 21.360 pontos de LED, com espetáculo de luzes todos os dias às 20h. O complexo de apoio, com cerca de 1.200 m² em dois pavimentos, reúne brinquedos infantis, simuladores de realidade virtual, loja, bar e cafeteria. O funcionamento inicial é das 9h às 21h."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Atrações de grande porte ampliam o fluxo turístico de Meia Praia, um dos bairros mais valorizados de Itapema, e reforçam a procura por imóveis para temporada na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Roda-gigante de 60 metros e R$ 60 milhões ganha data de estreia em SC",
+          "url": "https://ndmais.com.br/turismo/roda-gigante-de-60-metros-e-r-60-milhoes-ganha-data-de-estreia-em-sc-veja-precos-e-atracoes/"
+        }
+      ]
+    },
+    {
+      "slug": "praia-da-enseada-em-sao-francisco-do-sul-ganha-faixa-de-areia-maior",
+      "formato": "Notícia",
+      "titulo": "Praia da Enseada, em São Francisco do Sul, ganha faixa de areia mais larga com sedimento retirado do canal do porto",
+      "resumo": "A ampliação já passou de 300 metros e deve usar cerca de 25 mil m³ de areia. A obra para nas festas e tem previsão de dois meses.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de faixa de areia larga à beira-mar. A Praia da Enseada fica em São Francisco do Sul, no Litoral Norte de SC.",
+        "id": "praia-da-enseada-em-sao-francisco-do-sul-ganha-faixa-de-areia-maior"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "25 mil m³",
+        "legenda": "de areia previstos para alargar a Praia da Enseada"
+      },
+      "corpo": [
+        {
+          "p": "A faixa de areia da Praia da Enseada, em São Francisco do Sul, está sendo ampliada em uma obra que já ultrapassou 300 metros de extensão, no trecho entre o posto dos Bombeiros e o restaurante Marujos."
+        },
+        {
+          "h": "Areia do fundo do mar"
+        },
+        {
+          "p": "O material vem do desassoreamento do canal de acesso ao Terminal de São Francisco do Sul (Tefran), operação conduzida pela Transpetro. Em vez de descartar os sedimentos, um acordo com a prefeitura direciona a areia para alargar a praia. A previsão é usar cerca de 25 mil metros cúbicos."
+        },
+        {
+          "h": "Dois meses de obra"
+        },
+        {
+          "p": "Os trabalhos começaram em 30 de novembro, com estimativa de cerca de dois meses e pausa durante as festas de fim de ano. A retirada de sedimentos está prevista na licença ambiental do terminal e tem parecer favorável do Instituto do Meio Ambiente de Santa Catarina (IMA)."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Praias mais largas oferecem mais espaço a moradores e turistas na alta temporada e costumam valorizar os imóveis de frente para o mar, como aconteceu em outras cidades do litoral catarinense que passaram por alargamento."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Areia retirada do fundo do mar vira nova faixa de praia em destino turístico de SC",
+          "url": "https://ndmais.com.br/infraestrutura/engorda-praia-enseada-sao-francisco-do-sul/"
+        }
+      ]
+    }
+  ]
+}
