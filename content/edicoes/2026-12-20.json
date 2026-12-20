@@ -1,0 +1,261 @@
+{
+  "data": "2026-12-20",
+  "publicacoes": [
+    {
+      "slug": "fabrica-de-iates-de-sao-jose-quer-faturar-r-90-milhoes-em-2027",
+      "formato": "Gráfico",
+      "titulo": "Fábrica de lanchas de luxo de São José mira faturamento de R$ 90 milhões em 2027, alta de mais de 46%",
+      "resumo": "O Grupo Armatti & Fishing deve fechar 2026 com R$ 66 milhões, produzindo menos barcos e de maior valor. A meta é ganhar o mercado internacional até 2028.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de lancha navegando no mar. A fábrica de São José tem mais de 100 profissionais.",
+        "id": "fabrica-de-iates-de-sao-jose-quer-faturar-r-90-milhoes-em-2027"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Faturamento do Grupo Armatti & Fishing",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "2026 (projeção)",
+            "valor": 66,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2027 (meta)",
+            "valor": 90,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Grupo Armatti & Fishing, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A fabricante de embarcações de lazer e de luxo Grupo Armatti & Fishing, com sede em São José, na Grande Florianópolis, projeta fechar 2026 com faturamento de R$ 66 milhões e quer chegar a R$ 90 milhões em 2027, um crescimento de mais de 46%."
+        },
+        {
+          "h": "Menos barcos, mais valor"
+        },
+        {
+          "p": "A estratégia é faturar mais produzindo menos. Foram cerca de 50 embarcações em 2025 e 40 em 2026, puxadas pela coleção de lanchas de luxo Assinnatta, lançada em maio com cerca de R$ 10 milhões em investimentos. A linha tem modelos de 44, 47 e 51 pés, e o Assinnatta 510 Super Sport, com 15,55 metros e capacidade para 20 pessoas, é avaliado em mais de R$ 7 milhões."
+        },
+        {
+          "h": "Rumo ao exterior"
+        },
+        {
+          "p": "A fábrica tem mais de 100 profissionais. Segundo o CEO Fernando Assinato, o próximo passo é ampliar a presença no mercado americano, com expansão internacional mais forte prevista até 2028."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A indústria náutica de luxo acompanha o crescimento do público de alta renda no litoral catarinense. Marinas, vagas náuticas e imóveis de frente para o mar tendem a se beneficiar dessa demanda."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Fábrica de iates de luxo de SC quer faturar R$ 90 milhões em 2027",
+          "url": "https://www.nsctotal.com.br/economia/fabrica-de-iates-de-luxo-de-sc-quer-faturar-r-90-milhoes-em-2027-e-prepara-expansao-para-o-mercado-internacional"
+        }
+      ]
+    },
+    {
+      "slug": "minha-casa-minha-vida-teto-sobe-para-r-265-mil-em-florianopolis-joinville-e-blumenau",
+      "formato": "Gráfico",
+      "titulo": "Minha Casa Minha Vida terá teto de R$ 265 mil em Florianópolis, Joinville e Blumenau a partir de 2027",
+      "resumo": "O Conselho Curador do FGTS aprovou reajuste médio de 7% nos limites das Faixas 1 e 2 e juros menores para parte da Faixa 3 e da Classe Média.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de chave e miniatura de casa. Os novos limites valem para imóveis das Faixas 1 e 2 do programa.",
+        "id": "minha-casa-minha-vida-teto-sobe-para-r-265-mil-em-florianopolis-joinville-e-blum",
+        "evitar": [
+          "pixabay:1703725"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Novo teto do imóvel nas Faixas 1 e 2 em 2027",
+        "unidade": "R$ mil",
+        "itens": [
+          {
+            "rotulo": "Florianópolis, Joinville e Blumenau",
+            "valor": 265,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Chapecó",
+            "valor": 250,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Conselho Curador do FGTS, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Minha Casa Minha Vida terá novos limites para o valor dos imóveis financiados nas Faixas 1 e 2 a partir de 2027. A atualização foi aprovada pelo Conselho Curador do FGTS na quinta-feira (17), com reajuste médio de 7%. O limite máximo do país passa de R$ 275 mil para R$ 290 mil."
+        },
+        {
+          "h": "Os tetos em SC"
+        },
+        {
+          "p": "Florianópolis, Joinville e Blumenau estão na categoria de cidades entre 300 mil e 750 mil habitantes com classificação de capital regional, e o novo teto será de R$ 265 mil. Em Chapecó, o limite será de R$ 250 mil. As Faixas 1 e 2 atendem famílias com renda mensal de até R$ 5 mil."
+        },
+        {
+          "h": "Juros menores"
+        },
+        {
+          "p": "Na Faixa 3, para famílias com renda entre R$ 5.000,01 e R$ 7,6 mil, a taxa anual cai de 8,16% para 7,5%. Na modalidade Classe Média, os juros caem de 10% para 9% ao ano para quem recebe até R$ 11,6 mil. A data exata de aplicação nos bancos ainda não foi detalhada."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Tetos maiores ampliam o número de imóveis que se enquadram no programa nas grandes cidades catarinenses, o que favorece incorporadoras de padrão econômico e quem investe em unidades para revenda ou aluguel nessa faixa."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Minha Casa, Minha Vida 2027, novos tetos e juros",
+          "url": "https://ndmais.com.br/economia/minha-casa-minha-vida-2027-novos-tetos-juros/"
+        }
+      ]
+    },
+    {
+      "slug": "duplicacao-da-br-280-de-r-351-milhoes-tem-consorcio-vencedor",
+      "formato": "Notícia",
+      "titulo": "Duplicação da BR-280 entre Araquari e São Francisco do Sul tem consórcio vencedor e obra de R$ 351,7 milhões",
+      "resumo": "O DNIT homologou o resultado da licitação de 17 km do Lote 1A. A retomada está prevista para o primeiro semestre de 2027, com três anos de execução.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rodovia duplicada. A BR-280 liga o Porto de São Francisco do Sul ao interior de SC.",
+        "id": "duplicacao-da-br-280-de-r-351-milhoes-tem-consorcio-vencedor",
+        "evitar": [
+          "pixabay:2278471",
+          "pixabay:3392100"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 351,7 milhões",
+        "legenda": "proposta vencedora para duplicar 17 km da BR-280 entre Araquari e São Francisco do Sul"
+      },
+      "corpo": [
+        {
+          "p": "A duplicação da BR-280 entre Araquari e São Francisco do Sul, no Norte de Santa Catarina, avançou mais uma etapa. O DNIT homologou na quarta-feira (16) o resultado da licitação para os serviços remanescentes do Lote 1A da rodovia."
+        },
+        {
+          "h": "Consórcio vencedor"
+        },
+        {
+          "p": "O vencedor foi o Consórcio Duplicação BR-280/SC, formado pelas empresas Planaterra, Adrimar e Viga, com proposta de R$ 351,7 milhões. A licitação recebeu dez propostas. A contratação contempla cerca de 17 quilômetros entre Araquari e São Francisco do Sul."
+        },
+        {
+          "h": "Retomada em 2027"
+        },
+        {
+          "p": "Agora serão feitos os procedimentos para assinatura do contrato e emissão da ordem de serviço. A previsão do DNIT é retomar as obras no primeiro semestre de 2027, com prazo de execução de três anos. O órgão também contratou, por R$ 12,4 milhões, os projetos dos demais trechos do Lote 1."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A BR-280 é a principal ligação do Porto de São Francisco do Sul com o Norte do estado. A duplicação deve melhorar a logística e valorizar áreas industriais, galpões e terrenos ao longo do corredor entre Araquari e o litoral."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Megaobra de duplicação de R$ 351 milhões na BR-280 tem consórcio vencedor",
+          "url": "https://ndmais.com.br/infraestrutura/megaobra-duplicacao-br-280-consorcio-vencedor-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "piratuba-ganha-hotel-bavaria-garden-e-resort-de-r-150-milhoes",
+      "formato": "Notícia",
+      "titulo": "Piratuba ganha hotel com tema bávaro que vai dobrar a capacidade, e o mesmo grupo ergue resort de R$ 150 milhões",
+      "resumo": "O antigo Thermas Piratuba Park Hotel vira Bavaria Garden Hotel, com retrofit, spa e restaurante. O Grupo Magia também desenvolve um resort com 237 apartamentos na cidade.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de piscina ao ar livre em hotel. Piratuba, no Meio-Oeste de SC, é conhecida pelas águas termais.",
+        "id": "piratuba-ganha-hotel-bavaria-garden-e-resort-de-r-150-milhoes",
+        "evitar": [
+          "pixabay:659911"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 150 milhões",
+        "legenda": "investimento aproximado no resort de 237 apartamentos do Grupo Magia em Piratuba"
+      },
+      "corpo": [
+        {
+          "p": "Em Piratuba, no Meio-Oeste catarinense, o antigo Thermas Piratuba Park Hotel passa a se chamar Bavaria Garden Hotel, com identidade inspirada nas tradições e na gastronomia da Baviera. A nova marca foi apresentada em 10 de dezembro, sob a gestão do Grupo Magia e da Casannova Participações."
+        },
+        {
+          "h": "Retrofit e capacidade dobrada"
+        },
+        {
+          "p": "O hotel passará por retrofit, com modernização dos ambientes, atualização das acomodações e ampliação das áreas comuns. A meta é dobrar a capacidade atual de hospedagem para acompanhar o crescimento da procura por Piratuba. Estão previstos um spa e um restaurante de menu internacional."
+        },
+        {
+          "h": "Resort de 237 apartamentos"
+        },
+        {
+          "p": "O Grupo Magia também desenvolve na cidade o Wyndham Piratuba Magia Grand Resort, com 237 apartamentos e investimento aproximado de R$ 150 milhões, além de um projeto com restaurante temático e atrações de entretenimento."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de redes hoteleiras e resorts de grande porte reforça Piratuba como destino de turismo termal o ano todo, o que tende a valorizar terrenos, imóveis para temporada e o comércio local."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Hotel de Piratuba terá nova identidade que aposta na cultura alemã e nas tradições da Baviera",
+          "url": "https://ndmais.com.br/turismo/hotel-de-piratuba-tera-nova-identidade-que-aposta-na-cultura-alema-e-nas-tradicoes-da-baviera/"
+        }
+      ]
+    },
+    {
+      "slug": "nugali-de-pomerode-fecha-2026-com-recorde-de-16-medalhas-internacionais",
+      "formato": "Notícia",
+      "titulo": "Nugali, de Pomerode, fecha 2026 com recorde de 16 medalhas internacionais e soma 64 prêmios desde 2016",
+      "resumo": "Apontada como a fabricante brasileira de chocolates mais premiada no exterior, a empresa produz cerca de 200 toneladas por ano e recebe 150 mil visitantes na fábrica.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de barras de chocolate. A Nugali produz chocolate fino em Pomerode, no Vale do Itajaí.",
+        "id": "nugali-de-pomerode-fecha-2026-com-recorde-de-16-medalhas-internacionais"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "16 medalhas",
+        "legenda": "internacionais conquistadas pela Nugali em 2026, o melhor resultado da marca em um ano"
+      },
+      "corpo": [
+        {
+          "p": "A Nugali, de Pomerode, apontada como a fabricante brasileira de chocolates mais premiada no exterior, encerra 2026 com 16 medalhas em concursos internacionais, seu melhor resultado em um único ano. Desde 2016, a marca soma 64 medalhas, segundo levantamento da empresa."
+        },
+        {
+          "h": "Bronzes na Inglaterra"
+        },
+        {
+          "p": "A última leva veio da Inglaterra: o Academy of Chocolate Awards premiou com bronze cinco produtos da catarinense, entre eles o chocolate ao leite 45% cacau e o chocolate branco. Em 2026, seis chocolates da marca também foram premiados no International Chocolate Awards."
+        },
+        {
+          "h": "Da amêndoa à barra"
+        },
+        {
+          "p": "Criada em 2004 por Maitê Lang e Ivan Blumenschein, a Nugali foi uma das pioneiras do modelo bean to bar no país, acompanhando todo o processo do cacau ao chocolate. A produção gira em torno de 200 toneladas por ano, e o Tour Nugali, na Rota do Enxaimel, recebe cerca de 150 mil visitantes por ano."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Marcas premiadas que viram atração turística fortalecem o turismo do Vale do Itajaí e de Pomerode, o que sustenta o comércio, a hotelaria e a procura por imóveis na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Nugali de Pomerode soma 16 medalhas internacionais em 2026",
+          "url": "https://ndmais.com.br/economia/agronegocios/nugali-chocolate-de-pomerode-bate-recorde-de-medalhas-em-2026/"
+        }
+      ]
+    }
+  ]
+}
