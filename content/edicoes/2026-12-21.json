@@ -1,0 +1,257 @@
+{
+  "data": "2026-12-21",
+  "publicacoes": [
+    {
+      "slug": "balneario-camboriu-reduz-impropriedade-das-praias-de-77-para-17",
+      "formato": "Gráfico",
+      "titulo": "Balneário Camboriú derruba a impropriedade média das praias de 77,6% para 17,5% em três temporadas",
+      "resumo": "Levantamento com dez anos de laudos do IMA aponta a cidade como um dos casos de recuperação mais marcantes de SC. A temporada 2026/2027 começa com o melhor índice estadual desde 2022.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de guarda-sóis e espreguiçadeiras na areia. Balneário Camboriú tem 14 pontos de coleta comparáveis na série.",
+        "id": "balneario-camboriu-reduz-impropriedade-das-praias-de-77-para-17",
+        "evitar": [
+          "pixabay:3227164"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Impropriedade média das praias de Balneário Camboriú",
+        "unidade": "% dos laudos",
+        "itens": [
+          {
+            "rotulo": "Verão 2022/2023",
+            "valor": 77.6,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Verão 2025/2026",
+            "valor": 17.5,
+            "tom": "sc"
+          }
+        ],
+        "nota": "14 pontos comparáveis. Quanto menor, melhor. Fonte: IMA, levantamento NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Um levantamento do NSC Total com mais de 71 mil laudos de balneabilidade do Instituto do Meio Ambiente de Santa Catarina (IMA), de 2016 a 2026, aponta Balneário Camboriú como um dos casos mais marcantes de recuperação da qualidade da água no litoral catarinense."
+        },
+        {
+          "h": "Queda de 60 pontos em três verões"
+        },
+        {
+          "p": "Nos 14 pontos comparáveis do município, a impropriedade média passou de 77,6% no verão de 2022/2023 para 17,5% em 2025/2026, uma redução de 60,1 pontos percentuais em três temporadas."
+        },
+        {
+          "h": "O estado também melhora"
+        },
+        {
+          "p": "Em Santa Catarina, a temporada 2026/2027 chegou a 71,4% de pontos próprios até a análise publicada na sexta-feira (18), com cerca de 7.950 análises. É a maior proporção de laudos próprios para banho desde 2022, e o percentual anual de impropriedade vem caindo desde 2023. Em pesquisa da Fecomércio com turistas, a qualidade das praias apareceu entre os motivos para recomendar Balneário Camboriú."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Em uma cidade onde boa parte do valor dos imóveis está na relação com o mar, a água própria para banho sustenta a demanda turística, a ocupação de temporada e a valorização dos apartamentos de frente para a praia."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: O que 10 anos de análises revelam sobre a água das praias de SC",
+          "url": "https://www.nsctotal.com.br/turismo/de-florianopolis-a-balneario-camboriu-o-que-10-anos-de-analises-revelam-sobre-a-agua-das-praias-de-sc"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-abre-o-verao-com-77-dos-pontos-proprios-para-banho",
+      "formato": "Em números",
+      "titulo": "Florianópolis abre o verão com 77% dos pontos próprios para banho, acima da média da última década",
+      "resumo": "O relatório do IMA de sexta-feira (18) apontou 67 pontos próprios entre 87 coletados na Capital, três impróprios a menos que na coleta anterior.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de praia em Florianópolis. A Capital tem 87 pontos de monitoramento do IMA.",
+        "id": "florianopolis-abre-o-verao-com-77-dos-pontos-proprios-para-banho"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Pontos impróprios para banho em Florianópolis",
+        "unidade": "% dos pontos",
+        "itens": [
+          {
+            "rotulo": "Temporada 2016/2017",
+            "valor": 33.1,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Coleta de 14 a 16/12/2026",
+            "valor": 23.0,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Quanto menor, melhor. A série de 2016/2017 considera 74 pontos comparáveis. Fonte: IMA, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis começa a temporada de verão com 67 pontos próprios para banho, o equivalente a 77,01% dos 87 pontos analisados pelo Instituto do Meio Ambiente de Santa Catarina (IMA). A coleta foi feita entre os dias 14 e 16 de dezembro e divulgada na sexta-feira (18)."
+        },
+        {
+          "h": "Menos pontos impróprios"
+        },
+        {
+          "p": "Foram 20 pontos impróprios, contra 23 na coleta anterior. Na temporada de 2016/2017, cerca de 33,1% dos pontos comparáveis da Capital estavam impróprios. Jurerê Internacional, Joaquina, Praia Mole, Daniela e Barra da Lagoa aparecem entre as praias próprias."
+        },
+        {
+          "h": "Turistas aprovam"
+        },
+        {
+          "p": "Em pesquisa da Fecomércio com cerca de 1,2 mil turistas, entre janeiro e março de 2026, a limpeza e a temperatura da água em Florianópolis, especialmente nos Ingleses, foram destaques positivos. No estado, oito pontos com laudos em todos os dez anos analisados ficaram 100% próprios durante todo o período."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A qualidade da água é um dos atributos que mais pesam na escolha do destino de verão. Bairros de praia com boa balneabilidade tendem a manter ocupação alta na temporada, o que favorece imóveis voltados à locação por temporada."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: O que 10 anos de análises revelam sobre a água das praias de SC",
+          "url": "https://www.nsctotal.com.br/turismo/de-florianopolis-a-balneario-camboriu-o-que-10-anos-de-analises-revelam-sobre-a-agua-das-praias-de-sc"
+        }
+      ]
+    },
+    {
+      "slug": "maior-parque-aquatico-de-sc-planeja-r-40-milhoes-em-investimentos",
+      "formato": "Notícia",
+      "titulo": "Maior parque aquático de SC, em Gaspar, prepara R$ 40 milhões em investimentos para os 40 anos",
+      "resumo": "O negócio que nasceu em 1987 com uma represa e churrasqueiras numa propriedade rural recebe hoje 150 mil visitantes por temporada e já tem hotel e resort.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de toboáguas em parque aquático. O parque de Gaspar tem toboáguas de até 250 metros.",
+        "id": "maior-parque-aquatico-de-sc-planeja-r-40-milhoes-em-investimentos",
+        "evitar": [
+          "pixabay:1867692"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 40 milhões",
+        "legenda": "investimentos previstos em cinco anos no maior parque aquático de Santa Catarina, em Gaspar"
+      },
+      "corpo": [
+        {
+          "p": "Às vésperas de completar 40 anos, em 2027, o maior parque aquático de Santa Catarina, em Gaspar, no Vale do Itajaí, prepara uma nova etapa de crescimento. O planejamento do Grupo Cascanéia prevê R$ 40 milhões em investimentos ao longo de cinco anos."
+        },
+        {
+          "h": "De canavial a destino turístico"
+        },
+        {
+          "p": "A história começou em dezembro de 1987, quando os irmãos Reinert, que cultivavam cana-de-açúcar no bairro Belchior Alto, construíram uma pequena represa no ribeirão da propriedade e passaram a alugar churrasqueiras. Hoje o parque ocupa mais de 100 mil metros quadrados em meio à Mata Atlântica, tem toboáguas de até 250 metros e o Yoop, o maior balanço do Brasil, e recebe cerca de 150 mil visitantes por temporada."
+        },
+        {
+          "h": "Hotel, resort e eventos"
+        },
+        {
+          "p": "Em 1996 a família abriu a hospedagem que deu origem ao Hotel Villa di Acqua, e em 2020 inaugurou o Resort Ecoar, com 38 suítes e 22 chalés. Os novos recursos vão para revitalização, novas atrações, hotelaria e ampliação da capacidade, com a meta de integrar lazer, hospedagem e eventos para reduzir a sazonalidade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Atrações que funcionam o ano todo ampliam o fluxo de visitantes no Vale do Itajaí, o que favorece hospedagem, comércio e imóveis voltados ao turismo em Gaspar e nas cidades vizinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Agricultores transformam propriedade no maior parque aquático de SC",
+          "url": "https://ndmais.com.br/economia/negocios/agricultores-que-cultivavam-cana-de-acucar-aproveitam-ribeirao-para-criar-negocio-inusitado-e-transformam-propriedade-no-maior-parque-aquatico-de-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "hard-rock-cafe-de-itapema-ganha-rooftop-e-vira-um-dos-maiores-do-mundo",
+      "formato": "Notícia",
+      "titulo": "Restaurante sobre o mar em Itapema ganha rooftop, chega a 1.800 m² e vira uma das maiores unidades da Hard Rock no mundo",
+      "resumo": "A unidade no Píer Oporto passa a receber até 600 clientes sentados e ficou em 10º lugar no ranking mundial da rede no primeiro ano.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de píer avançando sobre o mar. O Píer Oporto, em Itapema, tem cerca de 300 metros sobre a água.",
+        "id": "hard-rock-cafe-de-itapema-ganha-rooftop-e-vira-um-dos-maiores-do-mundo"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1.800 m²",
+        "legenda": "área do Hard Rock Cafe Itapema após a ampliação, com capacidade para 600 clientes sentados"
+      },
+      "corpo": [
+        {
+          "p": "O Hard Rock Cafe Itapema, instalado sobre o mar no Píer Oporto, inaugurou no domingo (20) o terceiro pavimento e o rooftop. A estrutura passa a ter cerca de 1.800 m² em quatro andares, com capacidade para até 600 clientes sentados, e se torna uma das maiores operações da marca no mundo."
+        },
+        {
+          "h": "10º lugar no ranking mundial"
+        },
+        {
+          "p": "No primeiro ano de funcionamento, a unidade catarinense ficou na 10ª posição de um ranking mundial da Hard Rock International, que considera atendimento, faturamento, cardápio e público. Segundo a empresa, as nove unidades à frente estão instaladas em cassinos. Após o verão, o terceiro pavimento será dedicado a eventos corporativos e sociais."
+        },
+        {
+          "h": "Píer completa um ano"
+        },
+        {
+          "p": "O Píer Oporto completa o primeiro ano em 22 de dezembro. O empreendimento avança cerca de 300 metros sobre o mar e tem mais de 18 mil metros quadrados de área construída. A operação é dos sócios da MayBelly Incorporadora, da Pantanal Negócios Imobiliários e da R7 Participações, com o empresário Marcelo Tobias."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Âncoras de lazer com marca internacional reforçam o apelo de Itapema como destino de alto padrão, o que sustenta a demanda por apartamentos na orla e pela locação de temporada na Meia Praia."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Hard Rock Cafe na ponta de píer em Itapema ganha rooftop",
+          "url": "https://ndmais.com.br/economia/negocios/com-vista-de-360-para-o-oceano-hard-rock-cafe-na-ponta-de-pier-em-praia-supervalorizada-de-sc-ganha-rooftop-e-se-torna-um-dos-maiores-do-mundo/"
+        }
+      ]
+    },
+    {
+      "slug": "weg-vence-premio-finep-de-inovacao-com-baterias-de-ion-litio",
+      "formato": "Notícia",
+      "titulo": "WEG, de Jaraguá do Sul, vence o Prêmio Finep de Inovação com projeto para fabricar células de bateria no Brasil",
+      "resumo": "O laboratório e minifábrica de células de íon-lítio de alta potência recebeu R$ 4,5 milhões da Finep e mira uma tecnologia que hoje o país importa.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de baterias para armazenamento de energia. O projeto da WEG desenvolve células prismáticas de íon-lítio.",
+        "id": "weg-vence-premio-finep-de-inovacao-com-baterias-de-ion-litio"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 4,5 milhões",
+        "legenda": "apoio da Finep, não reembolsável, ao projeto de células de íon-lítio da WEG"
+      },
+      "corpo": [
+        {
+          "p": "A WEG, de Jaraguá do Sul, venceu o Prêmio Finep de Inovação 2026 na categoria Bioeconomia, Descarbonização, Transição e Seguranças Energéticas. O resultado foi revelado na quinta-feira (17), em Brasília. O prêmio é considerado o principal reconhecimento à inovação no país."
+        },
+        {
+          "h": "Baterias feitas no Brasil"
+        },
+        {
+          "p": "O projeto premiado é um laboratório e minifábrica para produzir e validar protótipos de células prismáticas de íon-lítio de alta potência, de 100 Ah ou mais, tecnologia que hoje o Brasil importa. A empresa recebeu R$ 4,5 milhões da Finep em subvenção econômica, sem necessidade de reembolso, na chamada Inovações Radicais Setor Elétrico."
+        },
+        {
+          "h": "Demanda por armazenamento"
+        },
+        {
+          "p": "Segundo a WEG, a baixa oferta de baterias de lítio no mercado brasileiro é um dos principais entraves aos projetos de armazenamento de energia. A Finep citou o recente leilão de baterias para armazenamento de energia eólica e solar como exemplo da demanda por esse tipo de infraestrutura."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novas linhas de tecnologia na indústria do Norte catarinense atraem fornecedores e mão de obra qualificada, o que sustenta a demanda por imóveis residenciais e galpões em Jaraguá do Sul e região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: WEG vence o Prêmio Finep de Inovação com projeto de baterias",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/gigante-weg-vence-o-premio-finep-de-inovacao-com-projeto-estrategico-de-baterias"
+        }
+      ]
+    }
+  ]
+}
