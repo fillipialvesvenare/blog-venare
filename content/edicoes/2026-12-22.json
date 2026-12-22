@@ -1,0 +1,290 @@
+{
+  "data": "2026-12-22",
+  "publicacoes": [
+    {
+      "slug": "cooper-compra-grupo-top-e-mira-r-4-bilhoes-em-vendas-ate-2028",
+      "formato": "Gráfico",
+      "titulo": "Cooper anuncia compra de 30 supermercados do Grupo Top e projeta R$ 4 bilhões em vendas até 2028",
+      "resumo": "A cooperativa de Blumenau, com 24 lojas, chega ao Litoral Norte e deve passar de R$ 2,4 bilhões em 2026 para R$ 4 bilhões em dois anos. O negócio ainda depende do Cade e da assembleia de cooperados.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de corredor de supermercado. A Cooper vai absorver os 2,3 mil funcionários do Grupo Top.",
+        "id": "cooper-compra-grupo-top-e-mira-r-4-bilhoes-em-vendas-ate-2028",
+        "evitar": [
+          "pixabay:1232944"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Faturamento da Cooper",
+        "unidade": "R$ bilhões",
+        "itens": [
+          {
+            "rotulo": "2026 (projeção)",
+            "valor": 2.4,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2028, com o Top (projeção)",
+            "valor": 4.0,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Para 2027, a diretoria projeta entre R$ 3,7 bilhões e R$ 3,8 bilhões. Fonte: Cooper, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "A Cooper, cooperativa de consumo com sede em Blumenau, anunciou acordo para comprar o Grupo Top e somar 30 supermercados às 24 lojas que já tem no Vale do Itajaí e no Norte de Santa Catarina. O valor não foi divulgado, e a operação ainda precisa do aval do Cade e da assembleia geral de cooperados."
+        },
+        {
+          "h": "Rumo aos R$ 4 bilhões"
+        },
+        {
+          "p": "A Cooper deve fechar 2026 com receita de R$ 2,4 bilhões, segundo o presidente Osnildo Maçaneiro. Com o Top, a diretoria projeta faturamento entre R$ 3,7 bilhões e R$ 3,8 bilhões em 2027 e R$ 4 bilhões em 2028. O Top faturou R$ 1,17 bilhão em 2025, alta de 15,6%, segundo a Abras."
+        },
+        {
+          "h": "Chegada ao Litoral Norte"
+        },
+        {
+          "p": "A compra leva a Cooper a cidades onde ainda não tinha lojas, como Porto Belo, Barra Velha, Balneário Piçarras, Camboriú, Navegantes, Penha e São Francisco do Sul. Boa parte das unidades do Top é de \"vizinhança\", com 1,2 mil a 1,5 mil metros quadrados. Os 2,3 mil funcionários do Top serão absorvidos, e a cooperativa abre em 17 de fevereiro a primeira loja em Pomerode."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Redes de supermercado em expansão no Litoral Norte acompanham o crescimento da população fixa nessas cidades. Lojas de vizinhança perto de bairros novos tendem a valorizar terrenos e salas comerciais no entorno."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Cooper prevê dobrar de tamanho e bater R$ 4 bilhões em vendas até 2028",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/cooper-preve-dobrar-de-tamanho-e-bater-r-4-bilhoes-em-vendas-ate-2028-com-compra-de-30-supermercados-do-top"
+        },
+        {
+          "nome": "Economia SC: Rede Cooper anuncia acordo para adquirir Grupo Top",
+          "url": "https://economiasc.com/2026/12/21/rede-cooper-anuncia-acordo-para-adquirir-grupo-top/"
+        }
+      ]
+    },
+    {
+      "slug": "maiores-redes-de-supermercados-de-sc-crescem-no-ranking-abras",
+      "formato": "Ranking",
+      "titulo": "As maiores redes de supermercados de SC: todas cresceram em 2025, e a Koch subiu do 10º para o 8º lugar no país",
+      "resumo": "No ranking da Abras, o Grupo Pereira lidera em SC com R$ 17,5 bilhões. A Koch cresceu 25% e o Passarela, 14,8%.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de carrinhos de supermercado. As seis maiores redes catarinenses somaram mais de R$ 44 bilhões em 2025.",
+        "id": "maiores-redes-de-supermercados-de-sc-crescem-no-ranking-abras",
+        "evitar": [
+          "pixabay:7458934"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Faturamento em 2025 das maiores redes de SC",
+        "unidade": "R$ bilhões",
+        "itens": [
+          {
+            "rotulo": "Grupo Pereira",
+            "valor": 17.53,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Grupo Koch",
+            "valor": 12.92,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Giassi",
+            "valor": 4.49,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Angeloni",
+            "valor": 3.89,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Grupo Passarela",
+            "valor": 3.03,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Mundial Mix",
+            "valor": 3.02,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Associação Brasileira de Supermercados (Abras), via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O ranking da Associação Brasileira de Supermercados (Abras) mostra as redes catarinenses entre as maiores do país, e todas as seis primeiras do estado aumentaram o faturamento em 2025."
+        },
+        {
+          "h": "Os líderes"
+        },
+        {
+          "p": "O Grupo Pereira, dono do Fort Atacadista e do Comper, faturou R$ 17,53 bilhões, alta de 14,3%, e manteve a 7ª posição nacional. O Grupo Koch, do SuperKoch e do Komprão, cresceu 25%, para R$ 12,92 bilhões, e subiu do 10º para o 8º lugar no país."
+        },
+        {
+          "h": "O pelotão seguinte"
+        },
+        {
+          "p": "O Giassi faturou R$ 4,49 bilhões (alta de 9,8%) e subiu para a 26ª posição. Depois vêm Angeloni, com R$ 3,89 bilhões (alta de 2,1%), Passarela, com R$ 3,03 bilhões (alta de 14,8%), e Mundial Mix, com R$ 3,02 bilhões (alta de 10,9%). Com a compra do Grupo Top, a Cooper projeta passar dessas três últimas e chegar a R$ 4 bilhões em 2028."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O crescimento do varejo alimentar acompanha o aumento da população e da renda em Santa Catarina. Novas lojas e atacarejos costumam funcionar como âncoras que valorizam terrenos e imóveis comerciais nos bairros onde se instalam."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Cooper prevê dobrar de tamanho e bater R$ 4 bilhões em vendas até 2028 (ranking Abras)",
+          "url": "https://www.nsctotal.com.br/colunista/pedro-machado/cooper-preve-dobrar-de-tamanho-e-bater-r-4-bilhoes-em-vendas-ate-2028-com-compra-de-30-supermercados-do-top"
+        }
+      ]
+    },
+    {
+      "slug": "jurere-recebe-empreendimento-de-luxo-de-r-2-5-bilhoes-da-melnick-e-dimas",
+      "formato": "Notícia",
+      "titulo": "Último grande terreno vazio de frente para o mar em Jurerê terá empreendimento de luxo de R$ 2,5 bilhões",
+      "resumo": "O projeto da Melnick com a Dimas Construções, assinado por Arthur Casas, terá residências de 240 a 500 m² e serviços inspirados na hotelaria, para moradia o ano todo.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de casa de alto padrão com varandas de vidro. O projeto de Jurerê terá residências de 240 a 500 m².",
+        "id": "jurere-recebe-empreendimento-de-luxo-de-r-2-5-bilhoes-da-melnick-e-dimas",
+        "evitar": [
+          "pixabay:7084237"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 2,5 bilhões",
+        "legenda": "Valor Geral de Vendas estimado do empreendimento em terreno de 23,4 mil m² em Jurerê"
+      },
+      "corpo": [
+        {
+          "p": "Um dos últimos grandes terrenos vazios de frente para o mar em Jurerê, no Norte de Florianópolis, vai receber um empreendimento de luxo com Valor Geral de Vendas estimado em R$ 2,5 bilhões. A área tem 23,4 mil metros quadrados e ficou sem construção enquanto o bairro se desenvolvia."
+        },
+        {
+          "h": "Residências de até 500 m²"
+        },
+        {
+          "p": "O projeto marca a entrada da gaúcha Melnick em Florianópolis, em parceria com a catarinense Dimas Construções, e é assinado pelo arquiteto Arthur Casas. Estão previstas residências de cerca de 240 a 500 metros quadrados, com unidades com jardim e coberturas, além de concierge, atendimento na faixa de areia, restaurante, parador de praia, spa, coworking e quadras de tênis, padel e beach tennis."
+        },
+        {
+          "h": "Parte de um plano de R$ 5 bilhões"
+        },
+        {
+          "p": "O empreendimento abre a joint venture das duas incorporadoras, que pretende lançar R$ 5 bilhões em Valor Geral líquido em projetos de alto padrão na Grande Florianópolis nos próximos cinco anos. Entre 70% e 80% dos terrenos já estão contratados. O terreno de Jurerê foi negociado por permuta, e o acordo ainda depende do Cade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Segundo a Melnick, a oferta limitada de terrenos na Ilha ajuda a sustentar os preços, e Jurerê passa de balneário de verão a bairro de moradia permanente. Isso favorece a valorização e a liquidez dos imóveis de alto padrão da região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Último terreno vazio de frente para o mar em Jurerê dará lugar a empreendimento de R$ 2,5 bilhões",
+          "url": "https://ndmais.com.br/economia/negocios/ultimo-terreno-vazio-de-frente-para-o-mar-em-jurere-dara-lugar-a-empreendimento-de-r-25-bilhoes/"
+        }
+      ]
+    },
+    {
+      "slug": "payface-de-florianopolis-vira-fortrust-e-multiplica-receita-por-23",
+      "formato": "Notícia",
+      "titulo": "Payface, de Florianópolis, multiplica receita recorrente por 23 em dois anos e vira Fortrust para atuar com agentes de IA",
+      "resumo": "A empresa de biometria facial já captou mais de R$ 80 milhões, passou a gerar caixa e atende mais de 180 clientes, entre eles BTG Pactual e Banco Pan.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pessoa usando o celular. A Fortrust processou mais de 106 milhões de autenticações em 2026.",
+        "id": "payface-de-florianopolis-vira-fortrust-e-multiplica-receita-por-23",
+        "evitar": [
+          "pixabay:7576994"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "23 vezes",
+        "legenda": "quanto a receita recorrente mensal da empresa de Florianópolis cresceu nos últimos dois anos"
+      },
+      "corpo": [
+        {
+          "p": "A Payface, empresa de tecnologia fundada em Florianópolis em 2018, mudou de nome para Fortrust. A troca vem depois de a companhia multiplicar por 23 a receita recorrente mensal nos últimos dois anos e passar a gerar caixa."
+        },
+        {
+          "h": "Investidores e clientes"
+        },
+        {
+          "p": "A empresa já captou mais de R$ 80 milhões desde a fundação e tem entre seus investidores o BTG Pactual e a HiPartners. Atende mais de 180 empresas, entre elas BTG Pactual, Banco Pan e Mottu, e processou mais de 106 milhões de autenticações neste ano. O setor financeiro responde por 60% da receita."
+        },
+        {
+          "h": "Da biometria aos agentes de IA"
+        },
+        {
+          "p": "A Fortrust amplia a atuação para além da biometria facial e da prevenção a fraudes. Uma das soluções permite que o titular autorize por reconhecimento facial operações feitas por assistentes de inteligência artificial em seu nome, como abrir uma conta, com registro de quem autorizou, qual ação foi feita e quando."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Empresas de tecnologia que crescem e atraem capital reforçam Florianópolis como polo de inovação. Isso sustenta a demanda por escritórios e por imóveis residenciais nos bairros próximos aos parques tecnológicos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: Com mais de R$ 80 milhões captados, Payface vira Fortrust",
+          "url": "https://economiasc.com/2026/12/21/com-mais-de-r-80-milhoes-captados-payface-vira-fortrust-e-amplia-atuacao-em-ia/"
+        }
+      ]
+    },
+    {
+      "slug": "jaragua-do-sul-tera-parque-de-7-3-mil-m2-em-terreno-doado-por-herdeiros-da-weg",
+      "formato": "Notícia",
+      "titulo": "Jaraguá do Sul terá parque gratuito de 7,3 mil m² no Centro, em terreno doado pela família de um dos fundadores da WEG",
+      "resumo": "O projeto prevê preservar 286 árvores, restaurar a Casa Martinho Costa e criar áreas de contemplação voltadas ao Rio Itapocu.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de parque com bancos e caminho entre árvores. O novo parque ficará no Centro de Jaraguá do Sul.",
+        "id": "jaragua-do-sul-tera-parque-de-7-3-mil-m2-em-terreno-doado-por-herdeiros-da-weg",
+        "evitar": [
+          "pixabay:142894"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "7.331 m²",
+        "legenda": "área do novo parque público no Centro de Jaraguá do Sul, com 286 árvores preservadas"
+      },
+      "corpo": [
+        {
+          "p": "Jaraguá do Sul, no Norte de Santa Catarina, vai ganhar um parque público de 7.331 metros quadrados no Centro. O espaço será viabilizado pela família de Eggon João da Silva, um dos fundadores da WEG, que vai doar quatro imóveis ao município e custear os levantamentos e projetos."
+        },
+        {
+          "h": "Árvores e patrimônio"
+        },
+        {
+          "p": "A proposta prevê preservar 286 árvores, restaurar a Casa Martinho Costa, tombada pelo patrimônio histórico municipal, e criar caminhos na vegetação, playground naturalizado e áreas de contemplação voltadas ao Rio Itapocu. Estão em avaliação um deck sobre o rio, um pórtico de entrada e espaços para animais de estimação. O projeto é do escritório JA8 Arquitetura Viva, de Florianópolis."
+        },
+        {
+          "h": "Próximos passos"
+        },
+        {
+          "p": "A iniciativa homenageia Eggon e Laura Augusta da Silva no ano dos 150 anos da cidade. A parceria foi formalizada em protocolo de intenções. Ainda faltam concluir os projetos, obter a autorização legislativa, transferir os imóveis e contratar as obras, que ficarão a cargo da prefeitura, assim como a manutenção."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Áreas verdes novas em regiões centrais costumam valorizar os imóveis do entorno. Apartamentos com vista ou acesso a pé ao parque tendem a ganhar atratividade para moradia e locação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Parque gratuito de 7,3 mil m² em terreno doado por herdeiros da WEG",
+          "url": "https://ndmais.com.br/infraestrutura/parque-gratuito-herdeiros-weg-jaragua-do-sul/"
+        }
+      ]
+    }
+  ]
+}
