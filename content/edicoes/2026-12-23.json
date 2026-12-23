@@ -1,0 +1,279 @@
+{
+  "data": "2026-12-23",
+  "publicacoes": [
+    {
+      "slug": "almeida-junior-mira-r-5-bilhoes-e-torres-residenciais-junto-aos-shoppings",
+      "formato": "Gráfico",
+      "titulo": "Dona de 71% dos shoppings de SC, Almeida Junior mira R$ 5 bilhões em vendas e vai erguer torres residenciais junto às lojas",
+      "resumo": "A rede teve 37 milhões de visitas e 230 inaugurações em 2026, com ocupação de 96,8%. Em São José, o Continente Shopping ganha um condomínio integrado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de escadas rolantes em shopping center. Os seis shoppings da rede somam mais de 226 mil m² de área bruta locável.",
+        "id": "almeida-junior-mira-r-5-bilhoes-e-torres-residenciais-junto-aos-shoppings",
+        "evitar": [
+          "pixabay:7340181"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Crescimento da Almeida Junior nos nove primeiros meses de 2026",
+        "unidade": "% de alta",
+        "itens": [
+          {
+            "rotulo": "Vendas dos lojistas",
+            "valor": 6.2,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Resultado operacional (NOI)",
+            "valor": 11.3,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Margem EBITDA",
+            "valor": 12.4,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Comparação com o mesmo período de 2025. Fonte: Almeida Junior, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Os seis shoppings da Almeida Junior em Santa Catarina, que somam 71% do mercado de shopping centers do estado, devem fechar 2026 com R$ 5 bilhões em vendas dos lojistas. Nos últimos 12 meses, a rede recebeu 37 milhões de visitas, média de 100 mil por dia, e inaugurou 230 operações, o maior número da sua história."
+        },
+        {
+          "h": "Resultados em alta"
+        },
+        {
+          "p": "Nos nove primeiros meses do ano, as vendas cresceram 6,2%, o resultado operacional (NOI) avançou 11,3% e a margem EBITDA, 12,4%, na comparação com 2025. A taxa de ocupação chegou a 96,8%. No Balneário Shopping, em Balneário Camboriú, foram 32 inaugurações, incluindo a maior operação da Zara no Brasil, com mais de 4 mil m² somando Zara, Zara Man e a primeira Zara Home do Sul."
+        },
+        {
+          "h": "Moradia colada ao shopping"
+        },
+        {
+          "p": "O grupo vai construir torres residenciais ao lado dos shoppings. Em São José, o CS Residences, integrado ao Continente Shopping, tem entrega prevista para outubro de 2029. Em Blumenau, o Neumarkt recebe mais de R$ 14 milhões para uma nova ala com 17 operações e um centro de saúde, e o Balneário Shopping será ampliado a partir de 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Condomínios integrados a shoppings combinam moradia, serviços e comércio no mesmo endereço, um atributo que tende a sustentar a liquidez e a procura para locação. A ocupação de 96,8% também mostra a força do varejo físico nas principais cidades catarinenses."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Gigante dos shoppings de SC domina 71% do mercado e projeta R$ 5 bilhões em vendas",
+          "url": "https://ndmais.com.br/economia/negocios/gigante-dos-shoppings-de-sc-domina-71-do-mercado-e-projeta-r-5-bilhoes-em-vendas-dos-lojistas-em-2026/"
+        },
+        {
+          "nome": "NSC Total: Dono de seis shoppings em SC vai construir torres residenciais",
+          "url": "https://www.nsctotal.com.br/economia/dono-de-seis-shoppings-em-sc-vai-construir-torres-residenciais-para-aproximar-moradores-do-comercio-e-mira-r-5-bi-em-vendas"
+        }
+      ]
+    },
+    {
+      "slug": "bairros-com-m2-mais-valorizado-de-florianopolis",
+      "formato": "Ranking",
+      "titulo": "Agronômica lidera o m² mais valorizado de Florianópolis, e bairros universitários entram no radar dos investidores",
+      "resumo": "Pelo FipeZAP de outubro, o m² na Agronômica chega a R$ 16.626. Itacorubi e Trindade, perto da UFSC, ganham espaço entre quem compra para locação.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio residencial com varandas. Florianópolis é a segunda capital com o m² mais valorizado do país.",
+        "id": "bairros-com-m2-mais-valorizado-de-florianopolis",
+        "evitar": [
+          "pixabay:1777986"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço médio do m² por bairro em Florianópolis (outubro/2026)",
+        "unidade": "R$ por m²",
+        "itens": [
+          {
+            "rotulo": "Agronômica",
+            "valor": 16626,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Centro",
+            "valor": 14746,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Itacorubi",
+            "valor": 13212,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Trindade",
+            "valor": 13163,
+            "tom": "sc"
+          }
+        ],
+        "nota": "O Córrego Grande aparece em terceiro no índice. Fonte: Índice FipeZAP, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis é a segunda capital do país com o metro quadrado mais valorizado, atrás apenas de Vitória (ES), segundo o Índice FipeZAP de outubro de 2026. O preço médio chegou a R$ 13.690 por m², com alta de 8,61% em 12 meses, acima dos 5,44% da média das 56 cidades pesquisadas."
+        },
+        {
+          "h": "O ranking dos bairros"
+        },
+        {
+          "p": "A Agronômica tem o m² mais valorizado da Capital, a R$ 16.626. Em seguida aparecem o Centro (R$ 14.746) e o Córrego Grande, e depois Itacorubi (R$ 13.212) e Trindade (R$ 13.163)."
+        },
+        {
+          "h": "Além do litoral"
+        },
+        {
+          "p": "Segundo a Apolar, bairros universitários e residenciais estão entrando no radar dos compradores, com destaque para studios e unidades de um dormitório, pelo menor custo de aquisição e pela facilidade de gestão da locação. Para a imobiliária, a temporada de verão funciona como vitrine e pode elevar em cerca de 30% as oportunidades de negócio que se concretizam nos meses seguintes."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Bairros perto da UFSC e de centros empresariais têm demanda de moradia o ano inteiro, o que reduz a dependência da temporada. Para quem busca renda com aluguel, unidades compactas nessas regiões combinam entrada menor e ocupação mais estável."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Florianópolis entra no radar de investidores imobiliários",
+          "url": "https://www.nsctotal.com.br/economia/segunda-capital-com-metro-quadrado-mais-caro-do-pais-florianopolis-entra-no-radar-de-investidores-imobiliarios"
+        }
+      ]
+    },
+    {
+      "slug": "terminal-de-conteineres-do-porto-de-itajai-tera-r-2-66-bilhoes-em-investimentos",
+      "formato": "Notícia",
+      "titulo": "Terminal de contêineres do Porto de Itajaí vai a leilão em 2027 com R$ 2,66 bilhões em investimentos previstos",
+      "resumo": "A JBS, que opera o terminal desde 2024, quer continuar, e a DP World, de Dubai, avalia disputar o arrendamento de 25 anos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de guindastes portuários. O leilão da área ITJ01 está previsto para o primeiro semestre de 2027.",
+        "id": "terminal-de-conteineres-do-porto-de-itajai-tera-r-2-66-bilhoes-em-investimentos"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 2,66 bilhões",
+        "legenda": "investimentos previstos no arrendamento de 25 anos do terminal de contêineres do Porto de Itajaí"
+      },
+      "corpo": [
+        {
+          "p": "O terminal de contêineres do Porto de Itajaí deve ganhar um operador definitivo em 2027. O projeto de arrendamento da área ITJ01, conduzido pela Antaq e pelo Ministério de Portos e Aeroportos, prevê R$ 2,665 bilhões em investimentos ao longo de um contrato de 25 anos."
+        },
+        {
+          "h": "Disputa entre gigantes"
+        },
+        {
+          "p": "A JBS, dos irmãos Batista, opera o terminal desde outubro de 2024 por contrato temporário e já investiu cerca de R$ 250 milhões em melhorias e modernização. A empresa manifestou interesse em seguir no local, e a multinacional DP World, de Dubai, também avalia participar do leilão."
+        },
+        {
+          "h": "Mais capacidade"
+        },
+        {
+          "p": "Os investimentos incluem estruturas de atracação, pátios e equipamentos de movimentação de contêineres, para ampliar a capacidade do porto. Depois da consulta pública, a proposta segue para o Tribunal de Contas da União, e o leilão está previsto para o primeiro semestre de 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um terminal com investimento bilionário garantido por 25 anos reforça a vocação logística de Itajaí e da foz do Rio Itajaí-Açu. Isso tende a manter aquecida a procura por galpões, retroáreas e imóveis residenciais em Itajaí e Navegantes."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Irmãos Batista da JBS podem disputar terminal de R$ 2,66 bilhões em SC",
+          "url": "https://www.nsctotal.com.br/economia/irmaos-batista-da-jbs-podem-disputar-terminal-de-r-266-bilhoes-em-sc-com-gigante-de-dubai"
+        }
+      ]
+    },
+    {
+      "slug": "licor-maracutala-de-itajai-fecha-2026-com-r-14-5-milhoes",
+      "formato": "Notícia",
+      "titulo": "Licor que nasceu num boteco de Itajaí fecha 2026 com R$ 14,5 milhões e lidera a categoria no Sul",
+      "resumo": "A Maracutala vendeu cerca de 470 mil garrafas, 21% a mais em volume, e tem cerca de 34% do mercado de licores analisado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de garrafas de licor coloridas. A Maracutala tem fábrica própria em Itajaí desde 2020.",
+        "id": "licor-maracutala-de-itajai-fecha-2026-com-r-14-5-milhoes",
+        "evitar": [
+          "pixabay:1650657"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 14,5 milhões",
+        "legenda": "faturamento da Maracutala em 2026, com cerca de 470 mil garrafas vendidas"
+      },
+      "corpo": [
+        {
+          "p": "A Maracutala Bebidas, marca de licores criada em Itajaí, encerra 2026 com faturamento de R$ 14,5 milhões e cerca de 470 mil garrafas vendidas. O volume cresceu 21% em relação ao ano anterior."
+        },
+        {
+          "h": "Liderança na categoria"
+        },
+        {
+          "p": "Com cerca de 34% de participação no mercado analisado, a marca lidera em volume a categoria de licores, com fatia praticamente igual à soma dos quatro concorrentes seguintes. Na Black Friday, segundo a Scanntech, as vendas no Sul foram cerca de 28 vezes maiores que a média das sete semanas anteriores."
+        },
+        {
+          "h": "Do balcão à fábrica"
+        },
+        {
+          "p": "A história começou em 2014 no Boteco do Tala, no bairro Dom Bosco, com um licor de cachaça com maracujá feito a partir de receita de família. A marca nasceu em 2018, e a fábrica própria em Itajaí veio em 2020. Hoje os produtos também são vendidos em Goiás, Minas Gerais e Rio de Janeiro, e a meta para 2027 é ampliar a distribuição nacional."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Indústrias de bebidas e alimentos que crescem no Litoral Norte ampliam a demanda por galpões e áreas industriais em Itajaí e região, além de gerar empregos que sustentam o mercado residencial local."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Bebida que nasceu em bar raiz de SC fecha 2026 com faturamento de R$ 14,5 milhões",
+          "url": "https://ndmais.com.br/economia/bebida-que-nasceu-em-bar-raiz-de-sc-fecha-2026-com-faturamento-de-r-145-milhoes/"
+        }
+      ]
+    },
+    {
+      "slug": "intelbras-cria-trava-com-ia-que-evita-85-dos-furtos-de-canetas-em-farmacias",
+      "formato": "Notícia",
+      "titulo": "Intelbras, de São José, cria trava com inteligência artificial que evitou perdas em 85% das ocorrências em farmácias",
+      "resumo": "A solução combina câmeras, IA e travas com senha nos refrigeradores de canetas emagrecedoras e já é usada por grandes redes do país.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de câmera de segurança. A Intelbras tem matriz em São José, na Grande Florianópolis.",
+        "id": "intelbras-cria-trava-com-ia-que-evita-85-dos-furtos-de-canetas-em-farmacias"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "85%",
+        "legenda": "das ocorrências monitoradas entre junho e dezembro de 2026 terminaram sem perda de medicamentos"
+      },
+      "corpo": [
+        {
+          "p": "A Intelbras, empresa de tecnologia com sede em São José, na Grande Florianópolis, desenvolveu um sistema usado por grandes redes de farmácias para combater furtos de canetas emagrecedoras. A solução combina inteligência artificial, câmeras de segurança e travas com senha nos refrigeradores dos medicamentos."
+        },
+        {
+          "h": "Resultados"
+        },
+        {
+          "p": "Segundo a empresa, o sistema evitou a perda de medicamentos em 85% das ocorrências monitoradas entre junho e dezembro de 2026, e o tempo médio de resposta policial aos chamados foi de três minutos. A Intelbras também participou do desenvolvimento de uma cinta metálica com sensores e senha, que pode ser adaptada às geladeiras já usadas pelas farmácias."
+        },
+        {
+          "h": "Novas frentes"
+        },
+        {
+          "p": "A companhia usa ainda câmeras térmicas em centros de distribuição para identificar desvios de medicamentos refrigerados e estuda ampliar o monitoramento para a conferência de mercadorias na expedição."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A Grande Florianópolis concentra empresas de tecnologia que vendem para todo o país. Esse polo sustenta empregos qualificados e a demanda por imóveis residenciais e corporativos em São José e na Capital."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Gigante da tecnologia de SC cria trava inteligente contra furtos",
+          "url": "https://www.nsctotal.com.br/economia/gigante-da-tecnologia-de-sc-cria-trava-inteligente-contra-furtos-de-ozempic-e-mounjaro-e-evita-perdas-em-85-dos-casos"
+        }
+      ]
+    }
+  ]
+}
