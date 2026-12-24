@@ -1,0 +1,265 @@
+{
+  "data": "2026-12-24",
+  "publicacoes": [
+    {
+      "slug": "aeroporto-de-chapeco-preve-34-mil-passageiros-no-fim-de-ano",
+      "formato": "Gráfico",
+      "titulo": "Aeroporto de Chapecó prevê 34,3 mil passageiros no fim de ano, alta de 26%, com 67 voos a mais",
+      "resumo": "Entre 19 de dezembro e 3 de janeiro estão previstas 264 operações. O crescimento acompanha as novas frequências da LATAM para Guarulhos e da Azul para Viracopos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de avião comercial em voo. O aeroporto de Chapecó tem voos diretos para Florianópolis, Campinas e São Paulo.",
+        "id": "aeroporto-de-chapeco-preve-34-mil-passageiros-no-fim-de-ano",
+        "evitar": [
+          "pixabay:2588751"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Passageiros no Aeroporto de Chapecó no período de Natal e Ano Novo",
+        "unidade": "mil passageiros",
+        "itens": [
+          {
+            "rotulo": "2025/2026",
+            "valor": 27,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2026/2027 (previsão)",
+            "valor": 34.3,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Período de 19/12 a 3/1. Fonte: Aeroporto de Chapecó, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Aeroporto de Chapecó, no Oeste de Santa Catarina, deve receber cerca de 34,3 mil passageiros entre 19 de dezembro de 2026 e 3 de janeiro de 2027. O volume é 26% maior que o do mesmo período do ano passado, quando o terminal registrou cerca de 27 mil embarques e desembarques."
+        },
+        {
+          "h": "Mais voos"
+        },
+        {
+          "p": "Estão previstas 264 operações regulares da aviação comercial, alta de 34% sobre as 197 de 2025, o equivalente a 67 voos a mais. O Aeroporto Serafim Enoss Bertaso tem voos diretos para Florianópolis, Campinas (Viracopos) e São Paulo (Guarulhos), com Azul, GOL e LATAM."
+        },
+        {
+          "h": "Novas frequências"
+        },
+        {
+          "p": "Desde agosto, a LATAM passou de três para quatro frequências na rota para Guarulhos. Em setembro, a Azul ampliou de um para dois voos diários para Viracopos, com aeronaves Airbus A320neo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais conexões aéreas aproximam o Oeste catarinense dos grandes centros e facilitam negócios do agronegócio e da indústria. Isso favorece a demanda por hotéis, salas comerciais e imóveis residenciais em Chapecó."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Aeroporto de Chapecó prevê 34,3 mil passageiros, alta de 26%",
+          "url": "https://ndmais.com.br/transportes/aeroporto-de-chapeco-preve-343-mil-passageiros-alta-de-26-e-67-voos-a-mais-no-fim-de-ano/"
+        }
+      ]
+    },
+    {
+      "slug": "salto-saudades-em-quilombo-recebe-r-10-milhoes-e-espera-100-mil-visitantes",
+      "formato": "Gráfico",
+      "titulo": "Cataratas do Salto Saudades, no Oeste de SC, recebem R$ 10 milhões e devem quase dobrar o público, para 100 mil visitantes",
+      "resumo": "O parque em Quilombo, formado por sete quedas do Rio Chapecó, ganha 11 chalés temáticos e um restaurante panorâmico sobre as pedras.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cachoeira com várias quedas. O Salto Saudades fica a cerca de 60 km de Chapecó.",
+        "id": "salto-saudades-em-quilombo-recebe-r-10-milhoes-e-espera-100-mil-visitantes",
+        "evitar": [
+          "pixabay:5129717"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Visitantes do Salto Saudades por temporada",
+        "unidade": "mil visitantes",
+        "itens": [
+          {
+            "rotulo": "Temporada passada",
+            "valor": 56,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Temporada 2026/2027 (expectativa)",
+            "valor": 100,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: administração do parque e Prefeitura de Quilombo, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "As cataratas do Salto Saudades, em Quilombo, no Oeste de Santa Catarina, se preparam para a temporada com expectativa de receber mais de 100 mil turistas, quase o dobro dos cerca de 56 mil da temporada passada. O parque passa por uma modernização que já soma mais de R$ 10 milhões em investimentos."
+        },
+        {
+          "h": "Chalés e restaurante sobre as pedras"
+        },
+        {
+          "p": "Entre as novidades estão 11 chalés temáticos dentro do parque, três deles com adegas subterrâneas, e um restaurante construído sobre as pedras, com vista panorâmica. Desde 2024 o espaço é administrado por um casal de empresários de Xaxim, em parceria público-privada, com foco em turismo de experiência."
+        },
+        {
+          "h": "Sete quedas do Rio Chapecó"
+        },
+        {
+          "p": "O Salto Saudades é formado por sete quedas d'água do Rio Chapecó e fica a cerca de 15 km do Centro de Quilombo e 60 km de Chapecó. Pela primeira vez, o município organizou um evento para abrir oficialmente a temporada."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O turismo de natureza com hospedagem amplia o tempo de permanência dos visitantes no Oeste. Isso abre espaço para pousadas, restaurantes e imóveis voltados ao turismo rural na região de Chapecó."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Cataratas catarinenses recebem investimento de R$ 10 milhões",
+          "url": "https://ndmais.com.br/turismo/cataratas-catarinenses-recebem-investimento-de-r-10-milhoes-e-esperam-atrair-100-mil-visitantes/"
+        }
+      ]
+    },
+    {
+      "slug": "bombinhas-espera-1-8-milhao-de-turistas-no-verao",
+      "formato": "Em números",
+      "titulo": "Bombinhas, com 39 praias, espera 1,8 milhão de turistas no verão, cerca de 60 vezes a população da cidade",
+      "resumo": "A prefeitura reforçou limpeza, fiscalização nas praias e regras de trânsito. A Taxa de Preservação Ambiental vale até 15 de abril de 2027.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de costa rochosa com mar de águas claras. Bombinhas fica no Litoral Norte de SC.",
+        "id": "bombinhas-espera-1-8-milhao-de-turistas-no-verao",
+        "evitar": [
+          "pixabay:1799006"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1,8 milhão",
+        "legenda": "turistas esperados em Bombinhas na temporada de verão 2026/2027"
+      },
+      "corpo": [
+        {
+          "p": "Bombinhas, no Litoral Norte de Santa Catarina, conhecida pelas águas claras e pelas 39 praias, espera receber cerca de 1,8 milhão de turistas na temporada de verão 2026/2027, segundo a prefeitura."
+        },
+        {
+          "h": "60 vezes a população"
+        },
+        {
+          "p": "O volume equivale a cerca de 60,6 vezes a população da cidade, estimada em 29.722 habitantes em 2026 pelo IBGE, em um território de 34,5 km²."
+        },
+        {
+          "h": "Cidade preparada"
+        },
+        {
+          "p": "A coleta de lixo orgânico passa a ser diária no verão, e a coleta seletiva terá três dias por semana em cada bairro e frequência diária nas principais avenidas. A fiscalização nas praias foi intensificada, e um decreto definiu novo estacionamento para ônibus de excursão no bairro Bombas. A Taxa de Preservação Ambiental vale de 15 de novembro de 2026 a 15 de abril de 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma demanda tão concentrada em poucos meses sustenta diárias altas na locação por temporada. Com território pequeno e oferta limitada de terrenos, os imóveis em Bombinhas tendem a manter a valorização."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Pequeno paraíso de SC com 39 praias terá invasão de turistas",
+          "url": "https://ndmais.com.br/turismo/pequeno-paraiso-de-sc-com-39-praias-tera-verdadeira-invasao-de-turistas-com-volume-6-000-maior-que-a-populacao-no-verao/"
+        }
+      ]
+    },
+    {
+      "slug": "barragem-sul-em-ituporanga-tem-comportas-operadas-a-distancia",
+      "formato": "Notícia",
+      "titulo": "Comportas da Barragem Sul, em Ituporanga, passam a ser operadas de Florianópolis, a 148 km, para conter cheias no Vale do Itajaí",
+      "resumo": "O sistema remoto usa fibra óptica com satélite como reserva, e as barragens de Taió e José Boiteux devem receber a mesma modernização.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de comportas de barragem. A Barragem Sul fica em Ituporanga, no Alto Vale do Itajaí.",
+        "id": "barragem-sul-em-ituporanga-tem-comportas-operadas-a-distancia"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "148,7 km",
+        "legenda": "distância entre a Barragem Sul, em Ituporanga, e a central em Florianópolis que opera as comportas"
+      },
+      "corpo": [
+        {
+          "p": "As comportas da Barragem Sul, em Ituporanga, no Alto Vale do Itajaí, passaram a ser abertas e fechadas de forma remota, a partir de Florianópolis, a 148,7 km de distância. O sistema controla as cinco comportas principais e o canal de desvio da barragem."
+        },
+        {
+          "h": "Como funciona"
+        },
+        {
+          "p": "A comunicação é feita por rede de fibra óptica, com conexão via satélite Starlink como reserva. Durante as cheias, o nível do rio é monitorado por uma estação hidrometeorológica em Rio do Sul, e as comportas são operadas em sequência para reduzir o impacto da água e a erosão das margens. Em caso de falta de energia, um gerador e um banco de baterias mantêm o funcionamento."
+        },
+        {
+          "h": "Próximas barragens"
+        },
+        {
+          "p": "Segundo a Defesa Civil, a operação remota dá mais agilidade às manobras. O modelo vai servir de referência para a Barragem Oeste, em Taió, e a Barragem Norte, em José Boiteux, que devem ter troca de comportas e integração ao sistema."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Defesas contra cheias mais rápidas e confiáveis reduzem o risco para imóveis e empresas no Vale do Itajaí, uma das regiões mais industrializadas do estado. Menos risco de enchente pesa a favor da valorização de áreas residenciais e industriais de cidades como Rio do Sul e Blumenau."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Comportas de barragem de SC são operadas a 148 km de distância",
+          "url": "https://ndmais.com.br/infraestrutura/tecnologia-de-elon-musk-atravessa-148-km-para-comunicar-a-abertura-e-fechamento-online-de-comportas-de-barragem-de-sc-e-ajuda-a-evitar-enchentes/"
+        }
+      ]
+    },
+    {
+      "slug": "roda-gigante-de-60-metros-abre-em-itapema",
+      "formato": "Notícia",
+      "titulo": "Roda-gigante de 60 metros abre em Itapema, com 30 cabines climatizadas e vista para Meia Praia e Porto Belo",
+      "resumo": "A atração junto ao Píer Oporto tem passeio de 18 minutos, 1.200 m² de estrutura de apoio e show de luzes todas as noites às 20h.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de roda-gigante com cabines sob céu azul. A atração de Itapema tem 21.360 pontos de LED.",
+        "id": "roda-gigante-de-60-metros-abre-em-itapema",
+        "evitar": [
+          "pixabay:2069584",
+          "pixabay:4558064",
+          "pixabay:4681809"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "60 metros",
+        "legenda": "altura da roda-gigante aberta ao público na Meia Praia, em Itapema"
+      },
+      "corpo": [
+        {
+          "p": "A roda-gigante de 60 metros de altura instalada junto ao Píer Oporto, na Meia Praia, em Itapema, abriu ao público na terça-feira (22). A Sicredi It! Wheel oferece vista panorâmica do mar, da orla e das cidades de Itapema e Porto Belo."
+        },
+        {
+          "h": "Cabines climatizadas"
+        },
+        {
+          "p": "São 30 cabines com ar-condicionado, capacidade para até seis pessoas, interfone, telas informativas, câmeras e conexão Bluetooth para o visitante ouvir as próprias músicas. O passeio dura cerca de 18 minutos. A estrutura de apoio tem cerca de 1.200 m² em dois pavimentos, com bilheteria, loja, bar, cafeteria, brinquedos infantis e dois simuladores de realidade virtual."
+        },
+        {
+          "h": "Show de luzes"
+        },
+        {
+          "p": "A iluminação tem 21.360 pontos de LED, e todos os dias, às 20h, há uma apresentação especial de luzes. A roda-gigante pesa cerca de 246 toneladas e está apoiada em 150 estacas que chegam a 40 metros de profundidade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novas atrações na orla aumentam o fluxo de visitantes o ano todo na Meia Praia, um dos metros quadrados mais valorizados de Santa Catarina. Isso reforça a demanda por locação de temporada e por imóveis próximos ao píer."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Roda-gigante de 60 metros abre com 30 cabines climatizadas",
+          "url": "https://ndmais.com.br/turismo/roda-gigante-de-60-metros-abre-com-30-cabines-climatizadas-passeio-de-18-minutos-e-vista-panoramica-para-duas-praias-de-sc/"
+        }
+      ]
+    }
+  ]
+}

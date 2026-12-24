@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-24",
   "indices": [
     {
       "id": "selic",
@@ -115,16 +115,16 @@
     {
       "nome": "Dólar",
       "valor": "R$ 5,65",
-      "var": "-0,05%",
-      "dir": "estavel",
-      "ref": "fechamento 22/12"
+      "var": "-0,13%",
+      "dir": "baixa",
+      "ref": "fechamento 23/12"
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.945 pts",
-      "var": "-0,86%",
-      "dir": "baixa",
-      "ref": "fechamento 22/12"
+      "valor": "166.987 pts",
+      "var": "+0,63%",
+      "dir": "alta",
+      "ref": "fechamento 23/12"
     },
     {
       "nome": "Selic",
@@ -181,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 22/12/2026 (Money Times e Campo Grande News). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 23/12/2026 (Canal Rural, BPMoney e SpaceMoney). A B3 não abre em 24 e 25/12. CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }
