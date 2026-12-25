@@ -1,0 +1,267 @@
+{
+  "data": "2026-12-25",
+  "publicacoes": [
+    {
+      "slug": "florianopolis-assina-r-856-milhoes-com-o-bid-para-moradias-e-centro-historico",
+      "formato": "Análise",
+      "titulo": "Florianópolis assina R$ 856 milhões com o BID para 1.250 moradias, revitalização do Centro Histórico e transporte",
+      "resumo": "O programa Floripa para Todos será executado entre 2027 e 2031. O Centro terá intervenções inspiradas no projeto do escritório dinamarquês Gehl.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fachada colonial com sacadas de madeira. O Centro Histórico de Florianópolis será requalificado pelo programa.",
+        "id": "florianopolis-assina-r-856-milhoes-com-o-bid-para-moradias-e-centro-historico",
+        "evitar": [
+          "pixabay:1373971"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Composição do programa Floripa para Todos",
+        "unidade": "US$ milhões",
+        "itens": [
+          {
+            "rotulo": "Financiamento do BID",
+            "valor": 120,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Contrapartida do município",
+            "valor": 30,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Total de US$ 150 milhões, cerca de R$ 856 milhões. Fonte: Prefeitura de Florianópolis, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis terá R$ 856 milhões para construir cerca de 1.250 moradias populares, revitalizar o Centro Histórico, melhorar a mobilidade urbana e ampliar a estrutura de segurança. O contrato do programa Floripa para Todos foi assinado pela Prefeitura na quarta-feira (23) com o BID (Banco Interamericano de Desenvolvimento)."
+        },
+        {
+          "h": "Como o dinheiro será dividido"
+        },
+        {
+          "p": "O pacote prevê US$ 150 milhões entre 2027 e 2031. Desse total, US$ 120 milhões serão financiados pelo BID e US$ 30 milhões correspondem à contrapartida do município. A assinatura ocorreu 15 dias depois de o Senado autorizar a operação de crédito. Segundo a prefeitura, a cidade tem nota CAPAG A+ do Tesouro Nacional, o que reflete contas em dia."
+        },
+        {
+          "h": "Centro Histórico e mobilidade"
+        },
+        {
+          "p": "A habitação receberá mais da metade dos recursos, com unidades para famílias com renda de até três salários mínimos. O Centro Histórico terá ruas e praças mais acessíveis aos pedestres, com mais áreas verdes, em intervenções inspiradas no projeto Floripa Centro, do escritório dinamarquês Gehl. As obras se somam ao Parque Urbano e Marina Beira-Mar Norte, já em andamento, e à nova concessão do CentroSul. Na mobilidade, estão previstas faixas prioritárias para ônibus conectadas ao projeto de BRT entre o Centro, a Beira-Mar Norte, a Trindade, a UFSC e o Saco dos Limões."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A requalificação do Centro, somada à marina e ao BRT, tende a atrair moradores e comércio para a região central. Imóveis no Centro e nos bairros ligados ao corredor de ônibus podem ganhar valorização com as obras previstas até 2031."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Com financiamento do BID, Florianópolis terá R$ 856 milhões",
+          "url": "https://ndmais.com.br/infraestrutura/com-financiamento-do-bid-florianopolis-tera-r-856-milhoes-para-construir-mais-de-mil-moradias-revitalizar-centro-historico-e-melhorar-transporte/"
+        }
+      ]
+    },
+    {
+      "slug": "estrada-boa-soma-r-5-6-bilhoes-e-95-das-rodovias-de-sc-boas-ou-otimas",
+      "formato": "Gráfico",
+      "titulo": "Programa Estrada Boa soma R$ 5,6 bilhões e eleva de 26% para mais de 95% as rodovias estaduais de SC em condição boa ou ótima",
+      "resumo": "O balanço de fim de ano do governo reúne mais de 60 obras e 3.500 km de estradas contemplados desde 2023.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rodovia asfaltada cortando a mata, vista do alto. Santa Catarina recuperou a maior parte da malha estadual desde 2023.",
+        "id": "estrada-boa-soma-r-5-6-bilhoes-e-95-das-rodovias-de-sc-boas-ou-otimas",
+        "evitar": [
+          "pixabay:2108033"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Rodovias estaduais de SC em condição boa ou ótima",
+        "unidade": "%",
+        "itens": [
+          {
+            "rotulo": "2023, antes do programa",
+            "valor": 26,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Dezembro de 2026",
+            "valor": 95,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: Secretaria de Estado da Infraestrutura e Mobilidade (SIE), via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O Governo de Santa Catarina divulgou na quarta-feira (23) o balanço de fim de ano do Programa Estrada Boa, que já superou R$ 5,6 bilhões em investimentos nas rodovias estaduais desde o lançamento, em 2023."
+        },
+        {
+          "h": "Salto na qualidade"
+        },
+        {
+          "p": "Segundo a Secretaria de Estado da Infraestrutura e Mobilidade, mais de 3.500 quilômetros de estradas foram contemplados. Com isso, o índice de vias classificadas como boas ou ótimas saltou de 26% para mais de 95% em menos de quatro anos."
+        },
+        {
+          "h": "Mais de 60 obras"
+        },
+        {
+          "p": "O balanço reúne mais de 60 obras estruturantes, entre elas a pavimentação da Serra do Corvo Branco e da Serra do Faxinal e a triplicação da SC-401, em Florianópolis. Para o secretário Ricardo Grando, as obras têm impacto direto no escoamento da produção e na mobilidade das cidades."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Estradas em boas condições reduzem custos de frete e o tempo de viagem entre o interior, os portos e o litoral. Isso favorece novos galpões logísticos e loteamentos em cidades que antes tinham acesso precário."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Programa Estrada Boa investiu R$ 5,6 bilhões em SC",
+          "url": "https://ndmais.com.br/infraestrutura/programa-estrada-boa-investimentos-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "torre-de-406-metros-em-balneario-camboriu-tera-amortecedor-de-700-toneladas",
+      "formato": "Notícia",
+      "titulo": "Torre de 406 metros e 114 andares em Balneário Camboriú terá amortecedor de 700 toneladas no topo e VGV de R$ 2 bilhões",
+      "resumo": "O residencial da Lotisa terá 165 apartamentos em terreno de cerca de 5 mil m² no Centro, com engenharia da WSP e estudos de vento da canadense RWDI.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de torre residencial vista de baixo. O novo residencial da Lotisa ficará na região central de Balneário Camboriú.",
+        "id": "torre-de-406-metros-em-balneario-camboriu-tera-amortecedor-de-700-toneladas",
+        "evitar": [
+          "pixabay:2146761"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "406 metros",
+        "legenda": "altura prevista do residencial de 114 pavimentos da Lotisa em Balneário Camboriú"
+      },
+      "corpo": [
+        {
+          "p": "Um novo residencial de Balneário Camboriú, com 406 metros de altura e 114 pavimentos, terá um contrapeso de mais de 700 toneladas instalado a cerca de 400 metros de altura para reduzir as oscilações causadas pelo vento. O projeto é da incorporadora Lotisa."
+        },
+        {
+          "h": "Como funciona o amortecedor"
+        },
+        {
+          "p": "O equipamento, conhecido como amortecedor de massa sintonizada, funciona como um grande peso que se move de forma controlada para compensar o balanço provocado pelas rajadas. Segundo a empresa, a torre já foi projetada com vibrações muito abaixo dos limites das normas internacionais, e o amortecedor deixa os movimentos praticamente imperceptíveis nos andares mais altos. A engenharia é da multinacional WSP, e os estudos de vento são da canadense RWDI. Mais de US$ 4 milhões já foram destinados a estudos e projetos."
+        },
+        {
+          "h": "165 apartamentos e R$ 2 bilhões em VGV"
+        },
+        {
+          "p": "O empreendimento terá 165 unidades em um terreno de cerca de 5 mil m² na região central da cidade, com Valor Geral de Vendas estimado em R$ 2 bilhões. Uma mudança no desenho do topo reduziu em cerca de 30% os esforços sobre a fundação. O lançamento estava previsto para dezembro de 2026 e marca a estreia da Lotisa no superluxo de Balneário Camboriú. A incorporadora já entregou 36 empreendimentos e tem cerca de 1,4 mil unidades em construção."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um VGV de R$ 2 bilhões para 165 unidades indica ticket médio na casa de R$ 12 milhões, reflexo de um dos metros quadrados mais valorizados do país. Projetos desse porte reforçam Balneário Camboriú como vitrine do alto padrão e sustentam a valorização dos imóveis do Centro."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Arranha-céu de 114 andares em Balneário Camboriú terá amortecedor de 700 toneladas",
+          "url": "https://www.nsctotal.com.br/cotidiano/arranha-ceu-de-114-andares-em-balneario-camboriu-tera-amortecedor-de-700-toneladas-no-alto-da-torre-para-driblar-o-vento"
+        }
+      ]
+    },
+    {
+      "slug": "reveillon-de-balneario-camboriu-tera-20-minutos-de-fogos-e-arranha-ceus",
+      "formato": "Notícia",
+      "titulo": "Réveillon de Balneário Camboriú terá 20 minutos de fogos, com queima nos molhes e no topo de quatro arranha-céus da Avenida Atlântica",
+      "resumo": "Cinco minutos extras, pagos pela iniciativa privada, se somam à apresentação da Prefeitura, que passou de oito para nove balsas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de queima de fogos no céu noturno. O Réveillon é o maior evento do calendário turístico de Balneário Camboriú.",
+        "id": "reveillon-de-balneario-camboriu-tera-20-minutos-de-fogos-e-arranha-ceus",
+        "evitar": [
+          "pixabay:7319904"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "20 minutos",
+        "legenda": "duração do espetáculo de fogos da virada na Praia Central de Balneário Camboriú"
+      },
+      "corpo": [
+        {
+          "p": "O espetáculo de fogos do Ano-Novo de Balneário Camboriú terá cinco minutos a mais neste ano, chegando a 20 minutos. O complemento foi viabilizado por uma parceria com a FG Empreendimentos e o Balneário Camboriú Convention & Visitors Bureau, por meio dos associados Grupo Oceanic e Roda FG, e é integralmente custeado pela iniciativa privada."
+        },
+        {
+          "h": "Molhes e arranha-céus"
+        },
+        {
+          "p": "Pela primeira vez, os molhes da Barra Sul e do Pontal Norte farão parte do espetáculo, integrando toda a extensão da Praia Central. Durante os cinco minutos adicionais, a FG fará queima de fogos no topo de quatro arranha-céus da Avenida Atlântica: Le Classic, Seas Palace, Epic Tower e Infinity Coast."
+        },
+        {
+          "h": "Nove balsas"
+        },
+        {
+          "p": "A apresentação oficial da Prefeitura foi ampliada de oito para nove balsas, com mais de dez toneladas de fogos, todas já vistoriadas pela Marinha. Segundo a prefeitura, a ampliação torna a Praia Central palco do maior espetáculo de fogos de praia do Brasil."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O Réveillon é o maior evento turístico da cidade e concentra a maior procura do ano por hospedagem e locação de temporada. Usar os próprios prédios no espetáculo reforça a arquitetura vertical como marca de Balneário Camboriú e sustenta a valorização da orla."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Ano-Novo de Balneário Camboriú terá espetáculo de fogos ampliado para 20 minutos",
+          "url": "https://ndmais.com.br/turismo/ano-novo-de-balneario-camboriu-tera-espetaculo-de-fogos-ampliado-para-20-minutos-e-atracao-inedita-em-arranha-ceus-para-se-tornar-o-maior-do-brasil/"
+        }
+      ]
+    },
+    {
+      "slug": "industrias-de-moda-de-sc-reunidas-no-scmc-faturam-mais-de-r-9-bilhoes",
+      "formato": "Em números",
+      "titulo": "Indústrias de moda de SC reunidas no SCMC faturam mais de R$ 9 bilhões por ano e mapeiam 219 oportunidades de automação",
+      "resumo": "A comunidade nasceu em Blumenau com Marisol, Hering, Altenburg, Dudalina, Karsten e TecnoBlu e hoje reúne 49 empresas, de centenárias a startups.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rolos de tecido coloridos em indústria têxtil. Santa Catarina é um dos maiores polos têxteis do país.",
+        "id": "industrias-de-moda-de-sc-reunidas-no-scmc-faturam-mais-de-r-9-bilhoes"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 9 bilhões",
+        "legenda": "faturamento anual somado das 49 empresas associadas ao Santa Catarina Moda e Cultura (SCMC)"
+      },
+      "corpo": [
+        {
+          "p": "O Santa Catarina Moda e Cultura (SCMC) encerra 2026 como uma comunidade de 49 empresas associadas, de indústrias centenárias a startups, que juntas faturam mais de R$ 9 bilhões por ano."
+        },
+        {
+          "h": "De seis para 49 empresas"
+        },
+        {
+          "p": "A iniciativa nasceu em Blumenau, quando lideranças da Marisol, Hering, Altenburg, Dudalina, Karsten e TecnoBlu decidiram abrir suas fábricas umas às outras para ganhar competitividade diante do avanço dos importados."
+        },
+        {
+          "h": "219 oportunidades de automação"
+        },
+        {
+          "p": "Em 2026, equipes de 14 indústrias compartilharam seus desafios de produção com o pesquisador Júlio Frantz. O diagnóstico identificou 219 oportunidades de automação, das quais 103 já têm soluções disponíveis no mercado. Em 28 de janeiro, o Kickoff SCMC 2027, em Jaraguá do Sul, abre a programação do próximo ano com o tema \"Marca, Design e Comunidade\"."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Uma indústria têxtil que investe em automação e marca própria tende a manter empregos e renda no Vale do Itajaí e no Norte do estado. Isso sustenta a demanda por imóveis residenciais e galpões em cidades como Blumenau, Brusque e Jaraguá do Sul."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Economia SC: SCMC conecta 49 associadas para impulsionar negócios",
+          "url": "https://economiasc.com/2026/12/22/de-empresas-centenarias-a-startups-scmc-conecta-49-associadas-para-impulsionar-negocios-e-fortalecer-a-industria-de-sc/"
+        },
+        {
+          "nome": "Economia SC: Kickoff SCMC vai reunir nomes da Melissa e da Piet em Jaraguá do Sul",
+          "url": "https://economiasc.com/2026/12/23/kickoff-scmc-vai-reunir-nomes-da-melissa-e-da-piet-em-jaragua-do-sul/"
+        }
+      ]
+    }
+  ]
+}
