@@ -1,0 +1,267 @@
+{
+  "data": "2026-12-26",
+  "publicacoes": [
+    {
+      "slug": "weg-investe-r-330-milhoes-em-fabrica-de-baterias-em-itajai",
+      "formato": "Gráfico",
+      "titulo": "WEG investe R$ 330 milhões em fábrica de baterias em Itajaí, com 4 GWh por ano e 3,4 GWh já vendidos em leilões",
+      "resumo": "A unidade conta com R$ 280 milhões do BNDES, deve começar as entregas no segundo semestre de 2027 e prevê cerca de 90 empregos diretos.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de painéis solares em campo aberto. As baterias da WEG vão armazenar energia solar e eólica.",
+        "id": "weg-investe-r-330-milhoes-em-fabrica-de-baterias-em-itajai",
+        "evitar": [
+          "pixabay:2661147"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Fábrica de baterias da WEG em Itajaí",
+        "unidade": "GWh por ano",
+        "itens": [
+          {
+            "rotulo": "Capacidade inicial de produção",
+            "valor": 4,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Fornecimento já anunciado a vencedoras de leilões",
+            "valor": 3.4,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: WEG, via ND Mais e Estadão."
+      },
+      "corpo": [
+        {
+          "p": "A WEG vai investir R$ 330 milhões para construir uma fábrica de baterias em Itajaí, no Litoral Norte de Santa Catarina. A unidade terá capacidade inicial de 4 gigawatts-hora (GWh) por ano e deve começar as entregas no segundo semestre de 2027."
+        },
+        {
+          "h": "Contratos antes da inauguração"
+        },
+        {
+          "p": "No início de dezembro, a empresa anunciou que fornecerá equipamentos e soluções para cinco vencedoras dos primeiros leilões de armazenamento do país, em projetos que somam cerca de 3,4 GWh por ano. Os dois leilões federais reuniram 93 projetos, com quase 3 gigawatts de potência e previsão de R$ 20,4 bilhões em investimentos."
+        },
+        {
+          "h": "BNDES e 90 empregos"
+        },
+        {
+          "p": "A planta será erguida em uma área onde a WEG já opera e conta com R$ 280 milhões em financiamento do BNDES. O projeto prevê cerca de 90 empregos diretos, alto grau de automação e espaço para expansões. As baterias guardam o excedente da energia solar e eólica nos horários de maior geração e liberam eletricidade nos picos de consumo. Sediada em Jaraguá do Sul, a WEG teve receita líquida de R$ 40,8 bilhões em 2025."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A nova fábrica reforça Itajaí como polo industrial e logístico, somando-se ao porto. Indústrias de alta tecnologia trazem empregos qualificados e sustentam a demanda por imóveis residenciais e áreas industriais na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: WEG investe R$ 330 milhões em fábrica de baterias em SC",
+          "url": "https://ndmais.com.br/economia/agronegocios/weg-investe-330-milhoes-fabrica-baterias-itajai-leiloes-energia/"
+        }
+      ]
+    },
+    {
+      "slug": "sc-lidera-abate-de-suinos-no-brasil-com-27-4-do-total-nacional",
+      "formato": "Ranking",
+      "titulo": "SC lidera o abate de suínos no Brasil, com 27,4% do total em um trimestre recorde para o país",
+      "resumo": "Foram cerca de 4,56 milhões de animais abatidos no estado entre julho e setembro. A China autorizou mais sete frigoríficos brasileiros a exportar.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de suínos em granja. Santa Catarina responde por mais de um quarto do abate nacional.",
+        "id": "sc-lidera-abate-de-suinos-no-brasil-com-27-4-do-total-nacional"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Participação no abate de suínos do Brasil, 3º trimestre de 2026",
+        "unidade": "%",
+        "itens": [
+          {
+            "rotulo": "Santa Catarina",
+            "valor": 27.4,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Paraná",
+            "valor": 21.4,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Rio Grande do Sul",
+            "valor": 17.9,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: IBGE, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Santa Catarina respondeu por 27,4% dos suínos abatidos no Brasil no terceiro trimestre de 2026, o equivalente a cerca de 4,56 milhões de animais em três meses. Na prática, mais de um em cada quatro suínos abatidos no país passou por estabelecimentos catarinenses."
+        },
+        {
+          "h": "Recorde nacional"
+        },
+        {
+          "p": "Entre julho e setembro, o Brasil abateu 16,65 milhões de suínos e 1,79 bilhão de frangos, os maiores volumes da série histórica do IBGE. Em relação ao mesmo trimestre de 2025, o abate de suínos cresceu 5,2%. O Paraná ficou em segundo lugar, com 21,4%, e o Rio Grande do Sul em terceiro, com 17,9%."
+        },
+        {
+          "h": "Frango e mercado chinês"
+        },
+        {
+          "p": "No abate de frangos, Santa Catarina concentrou 13,1% do total nacional, cerca de 234 milhões de aves, atrás apenas do Paraná. A China, que comprou quase US$ 8 bilhões em carnes do Brasil entre janeiro e novembro, autorizou em 11 de dezembro outros sete frigoríficos brasileiros a exportar, um deles de carne suína."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A agroindústria é a base econômica do Oeste catarinense. Volumes recordes e mais acesso a mercados externos sustentam empregos e renda em cidades como Chapecó, Concórdia e Videira, o que favorece a demanda por imóveis na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: SC lidera segmento que bate recorde e ganha espaço no mercado com a China",
+          "url": "https://ndmais.com.br/economia/agronegocios/enquanto-abate-de-bovinos-cai-no-brasil-sc-lidera-segmento-que-bate-recorde-e-ganha-espaco-no-mercado-de-us-8-bilhoes-com-a-china/"
+        }
+      ]
+    },
+    {
+      "slug": "fabrica-da-gm-em-joinville-recebe-r-300-milhoes-no-plano-de-hibridos",
+      "formato": "Notícia",
+      "titulo": "Fábrica da GM em Joinville recebe R$ 300 milhões no plano de híbridos a etanol, gasolina e eletricidade",
+      "resumo": "A unidade fabrica motores, cabeçotes e blocos para toda a linha Chevrolet no país. Os primeiros híbridos leves devem chegar a partir de 2027.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de motor automotivo. A fábrica da GM em Joinville produz motores, cabeçotes e blocos para a Chevrolet.",
+        "id": "fabrica-da-gm-em-joinville-recebe-r-300-milhoes-no-plano-de-hibridos",
+        "evitar": [
+          "pixabay:3227990",
+          "pixabay:4941347"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 300 milhões",
+        "legenda": "investimento da GM na fábrica de motores de Joinville, dentro do plano de R$ 10,5 bilhões até 2028"
+      },
+      "corpo": [
+        {
+          "p": "A GM (General Motors) avança no desenvolvimento de uma nova geração de veículos que combinam etanol, gasolina e eletricidade, e a fábrica de Joinville, no Norte de Santa Catarina, entra no plano com R$ 300 milhões em investimentos."
+        },
+        {
+          "h": "Motores para toda a linha Chevrolet"
+        },
+        {
+          "p": "A unidade catarinense fabrica motores, cabeçotes e blocos que abastecem a produção nacional da Chevrolet. O valor faz parte do pacote de R$ 10,5 bilhões anunciado pela montadora para o Brasil até 2028."
+        },
+        {
+          "h": "Híbridos a partir de 2027"
+        },
+        {
+          "p": "A expectativa imediata é o sistema híbrido leve, com Sonic, Tracker e Montana apontados entre os possíveis estreantes a partir de 2027, ligados à família de motores turbo flex. A GM também desenvolve uma versão híbrida plug-in flex e prevê mais de 30 lançamentos na América do Sul até 2030."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Joinville é o maior polo industrial de Santa Catarina. Novos investimentos de montadoras sustentam empregos qualificados e a demanda por imóveis residenciais e galpões na região Norte do estado."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: GM aposta em híbridos; fábrica de Joinville entra no plano com R$ 300 milhões",
+          "url": "https://ndmais.com.br/economia/negocios/gm-joinville-hibridos-etanol-gasolina-eletricidade-investimentos/"
+        }
+      ]
+    },
+    {
+      "slug": "sc-encerra-focos-de-newcastle-e-pode-retomar-exportacoes-de-perus",
+      "formato": "Notícia",
+      "titulo": "SC encerra focos da doença de Newcastle e abre caminho para retomar exportações de perus",
+      "resumo": "O Ministério da Agricultura concluiu as ações nos cinco focos registrados entre outubro e novembro, sem disseminação para outras criações.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de perus em granja. Santa Catarina é um dos principais produtores de aves do país.",
+        "id": "sc-encerra-focos-de-newcastle-e-pode-retomar-exportacoes-de-perus"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "270",
+        "legenda": "amostras analisadas em laboratório para confirmar o encerramento dos focos em Santa Catarina"
+      },
+      "corpo": [
+        {
+          "p": "O Ministério da Agricultura e Pecuária (Mapa) concluiu o combate à doença de Newcastle que afetou as exportações de perus de Santa Catarina. A informação foi divulgada na quarta-feira (23)."
+        },
+        {
+          "h": "Infecção restrita"
+        },
+        {
+          "p": "As ações de controle e erradicação envolveram cinco focos identificados em estabelecimentos comerciais de perus de corte, entre outubro e novembro de 2026. As investigações mostraram que a infecção ficou restrita a esses locais, sem evidências de disseminação para outras criações comerciais ou de subsistência. Mais de 270 amostras foram analisadas em laboratório."
+        },
+        {
+          "h": "Próximos passos"
+        },
+        {
+          "p": "Com a conclusão, o Mapa vai comunicar oficialmente o encerramento à Organização Mundial de Saúde Animal (OMSA) e aos países importadores. A medida faz parte dos procedimentos para retomar as exportações aos mercados que haviam adotado restrições."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A resposta rápida do serviço veterinário protege a imagem sanitária da avicultura catarinense. A retomada das vendas externas preserva receitas e empregos nas agroindústrias do Oeste e do Meio-Oeste."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: SC conclui combate à doença de Newcastle",
+          "url": "https://www.nsctotal.com.br/saude/sc-conclui-combate-a-doenca-de-newcastle-problema-que-afetou-exportacoes-no-estado"
+        }
+      ]
+    },
+    {
+      "slug": "ilha-do-campeche-limita-visitas-a-800-pessoas-por-dia-no-verao",
+      "formato": "Em números",
+      "titulo": "Ilha do Campeche, o \"Caribe catarinense\", limita visitas a 800 pessoas por dia e reforça a conservação no verão",
+      "resumo": "A entrada exige autorização prévia no site da prefeitura de Florianópolis, inclusive para quem chega de caiaque, prancha ou a nado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de costão com vegetação nativa e mar azul. A Ilha do Campeche fica em Florianópolis.",
+        "id": "ilha-do-campeche-limita-visitas-a-800-pessoas-por-dia-no-verao",
+        "evitar": [
+          "pixabay:3343085",
+          "pixabay:9056229"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "800",
+        "legenda": "limite diário de visitantes na Ilha do Campeche, em Florianópolis"
+      },
+      "corpo": [
+        {
+          "p": "Visitar a Ilha do Campeche, em Florianópolis, conhecida como \"Caribe catarinense\", exige planejamento. A entrada depende de autorização individual emitida previamente pelo site da prefeitura, e a visitação é limitada a 800 pessoas por dia."
+        },
+        {
+          "h": "Regras para todos"
+        },
+        {
+          "p": "A exigência vale também para quem chega por meios próprios, como embarcação particular, caiaque, prancha ou a nado. Na temporada 2026/2027, a contribuição municipal de acesso é de R$ 35 por pessoa e vai para a gestão da unidade de conservação, com fiscalização, manutenção das trilhas, sinalização e sistema de agendamento."
+        },
+        {
+          "h": "Travessia"
+        },
+        {
+          "p": "Quem usa embarcações credenciadas contrata o passeio diretamente com as empresas, e o preço já inclui a contribuição e R$ 6,70 para o Instituto Ilha do Campeche. A reportagem encontrou travessias entre R$ 200 e R$ 370 por pessoa."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Atrativos naturais preservados, com acesso controlado, sustentam o apelo turístico do Sul da Ilha o ano todo. Isso favorece a locação por temporada e a valorização de imóveis nos bairros Campeche, Morro das Pedras e Armação."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Ilha paradisíaca de Florianópolis exige reserva e limita visitas a 800 pessoas",
+          "url": "https://www.nsctotal.com.br/turismo/ilha-paradisiaca-de-florianopolis-exige-reserva-limita-visitas-a-800-pessoas-e-tem-regras-ate-para-quem-chega-a-nado"
+        }
+      ]
+    }
+  ]
+}
