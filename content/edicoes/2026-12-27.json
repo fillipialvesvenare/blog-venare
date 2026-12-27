@@ -1,0 +1,263 @@
+{
+  "data": "2026-12-27",
+  "publicacoes": [
+    {
+      "slug": "camboriu-recebe-projeto-de-585-apartamentos-do-minha-casa-minha-vida",
+      "formato": "Gráfico",
+      "titulo": "Camboriú tem terreno vendido por R$ 64 milhões para até 585 apartamentos do Minha Casa, Minha Vida, ao lado de Balneário Camboriú",
+      "resumo": "A cidade quase dobrou de população desde 2010 e virou a principal opção de moradia de quem trabalha no balneário vizinho.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédios residenciais em obra com guindastes. Camboriú registrou 658 novas obras entre 2023 e 2025.",
+        "id": "camboriu-recebe-projeto-de-585-apartamentos-do-minha-casa-minha-vida",
+        "evitar": [
+          "pixabay:1080592"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Crescimento da população entre 2010 e 2026",
+        "unidade": "%",
+        "itens": [
+          {
+            "rotulo": "Camboriú",
+            "valor": 94,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Balneário Camboriú",
+            "valor": 43,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: IBGE, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Um terreno de 11 mil m² no bairro Tabuleiro, em Camboriú, foi vendido por R$ 64 milhões e deve receber até 585 apartamentos, com previsão de enquadramento no Minha Casa, Minha Vida. O projeto, de cerca de cinco torres, mira quem trabalha em Balneário Camboriú e procura moradia mais acessível ao lado."
+        },
+        {
+          "h": "Metro quadrado valorizado no balneário"
+        },
+        {
+          "p": "Em Balneário Camboriú, o metro quadrado anunciado custa em média R$ 15.323, segundo o Índice FipeZAP de novembro. Nesse valor, um apartamento de 50 m² sai por cerca de R$ 766 mil, acima do teto de R$ 600 mil do programa. Por isso, a demanda do Minha Casa, Minha Vida se desloca para Camboriú."
+        },
+        {
+          "h": "Cidade que quase dobrou"
+        },
+        {
+          "p": "Camboriú tinha 62.361 habitantes em 2010 e chegou a 121.040 na estimativa do IBGE de 2026, alta de 94%. No mesmo período, Balneário Camboriú cresceu 43%. Estimativas de mercado apontam 658 novas obras em Camboriú entre 2023 e 2025, ante 230 entre 2016 e 2018, avanço de 186%. Dividido pelas 585 unidades previstas, o terreno custou cerca de R$ 109 mil por apartamento."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A valorização de Balneário Camboriú empurra a demanda por moradia para as cidades vizinhas. Camboriú, Itajaí e Navegantes ganham espaço para projetos econômicos, e terrenos bem localizados na divisa tendem a se valorizar."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Minha Casa, Minha Vida avança ao lado de Balneário Camboriú",
+          "url": "https://ndmais.com.br/economia/negocios/minha-casa-minha-vida-balneario-camboriu/"
+        }
+      ]
+    },
+    {
+      "slug": "aeroporto-de-florianopolis-dobra-voos-fretados-com-estudantes-estrangeiros",
+      "formato": "Gráfico",
+      "titulo": "Aeroporto de Florianópolis dobra voos internacionais extras e fretados com estudantes de cinco países e espera 2,3 milhões de passageiros no verão",
+      "resumo": "Jovens da Argentina, Chile, Paraguai, Bolívia e Peru escolheram a capital para comemorar o fim do ano letivo. O terminal terá 29 rotas na temporada, recorde histórico.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de asa de avião acima das nuvens. O Floripa Airport terá a maior oferta de rotas da sua história neste verão.",
+        "id": "aeroporto-de-florianopolis-dobra-voos-fretados-com-estudantes-estrangeiros",
+        "evitar": [
+          "pixabay:7319904"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Passageiros no Floripa Airport de dezembro a março",
+        "unidade": "milhões",
+        "itens": [
+          {
+            "rotulo": "Temporada anterior (estimativa)",
+            "valor": 2.17,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Temporada 2026/2027 (previsão)",
+            "valor": 2.3,
+            "tom": "sc"
+          }
+        ],
+        "nota": "A temporada anterior foi calculada a partir do crescimento de 6% informado pela concessionária. Fonte: Floripa Airport, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O Floripa Airport, aeroporto internacional de Florianópolis, registrou em novembro e dezembro crescimento de 100% no número de voos internacionais extras e fretados em relação ao mesmo período de 2025. A maioria vem da América do Sul e traz estudantes que escolheram Santa Catarina para comemorar o fim do ano letivo."
+        },
+        {
+          "h": "De Ushuaia a Pisco"
+        },
+        {
+          "p": "Entre as cidades de origem estão Ushuaia, Bariloche, Neuquén, Trelew e Río Gallegos, na Argentina; Antofagasta, Concepción, Iquique e La Serena, no Chile; Assunção, no Paraguai; Santa Cruz de la Sierra, na Bolívia; e Pisco, no Peru. Os voos são operados por Latam, SKY e JetSmart, além da argentina Andes, que estreou em Florianópolis e responde por 20% dos fretamentos do período."
+        },
+        {
+          "h": "Verão recorde"
+        },
+        {
+          "p": "A concessionária informa que terá neste verão a maior oferta de rotas da sua história, com 29 destinos operados por nove companhias aéreas. A estimativa é receber 2,3 milhões de passageiros entre dezembro e março, crescimento de 6% sobre a temporada anterior."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Novos públicos internacionais ampliam a ocupação de hotéis e imóveis de temporada em Florianópolis. Jovens que conhecem a cidade agora tendem a voltar no futuro, o que reforça a demanda de longo prazo por hospedagem."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Estudantes de 5 países escolhem Florianópolis e voos fretados dobram",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/estudantes-de-5-paises-escolhem-florianopolis-para-o-fim-das-aulas-e-voos-internacionais-extras-e-fretados-dobram"
+        }
+      ]
+    },
+    {
+      "slug": "taschibra-de-indaial-fecha-2026-com-alta-de-20-nas-vendas",
+      "formato": "Notícia",
+      "titulo": "Taschibra, de Indaial, fecha 2026 com alta de 20% nas vendas e conquista pódio nacional em lâmpadas de LED",
+      "resumo": "Uma das maiores fabricantes de iluminação da América Latina avança no LED, em um setor que movimenta mais de R$ 8 bilhões por ano no Brasil.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de lâmpada de LED com filamento. A Taschibra tem sede em Indaial, no Vale do Itajaí.",
+        "id": "taschibra-de-indaial-fecha-2026-com-alta-de-20-nas-vendas",
+        "evitar": [
+          "pixabay:5539153"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "20%",
+        "legenda": "crescimento das vendas da Taschibra em 2026 frente ao ano anterior"
+      },
+      "corpo": [
+        {
+          "p": "A Taschibra, uma das maiores indústrias de lâmpadas e produtos de iluminação da América Latina, encerra 2026 com crescimento de 20% nas vendas frente ao ano anterior. A empresa tem sede em Indaial, no Vale do Itajaí, e vende cerca de 200 tipos de lâmpadas."
+        },
+        {
+          "h": "Transição para o LED"
+        },
+        {
+          "p": "O desempenho acompanha a transição energética do setor de iluminação, que movimenta mais de R$ 8 bilhões por ano no Brasil, segundo a Associação Brasileira da Indústria de Iluminação (Abilux). A Taschibra fecha o ano com o segundo lugar no 35º Prêmio Anamaco, na categoria Lâmpadas de LED no varejo."
+        },
+        {
+          "h": "Decoração feita pelos funcionários"
+        },
+        {
+          "p": "Todos os anos, os colaboradores da empresa criam uma decoração de Natal na sede, das estruturas metálicas ao projeto de iluminação, que virou atração em Indaial. A fábrica também tem uma loja própria na cidade."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Indústrias em crescimento no Vale do Itajaí mantêm empregos e renda em cidades médias como Indaial, Timbó e Blumenau. Isso sustenta a demanda por imóveis residenciais e galpões na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Taschibra fecha 2026 com alta de 20% nas vendas",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/gigante-de-iluminacao-catarinense-taschibra-fecha-2026-com-alta-de-20-nas-vendas"
+        }
+      ]
+    },
+    {
+      "slug": "acolhida-na-colonia-reune-200-familias-no-turismo-rural-de-sc",
+      "formato": "Em números",
+      "titulo": "Acolhida na Colônia reúne 200 famílias agricultoras e faz do turismo rural uma nova fonte de renda em SC",
+      "resumo": "A iniciativa nasceu em 1999 em Santa Rosa de Lima, capital catarinense da agroecologia, e hoje se espalha pelas Encostas da Serra Geral.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de propriedade rural com casa entre colinas verdes. O turismo rural cresce nas Encostas da Serra Geral.",
+        "id": "acolhida-na-colonia-reune-200-familias-no-turismo-rural-de-sc"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "200",
+        "legenda": "famílias agricultoras de Santa Catarina que recebem visitantes pela Acolhida na Colônia"
+      },
+      "corpo": [
+        {
+          "p": "Em Santa Rosa de Lima, no Sul de Santa Catarina, a agricultura familiar também movimenta o turismo. Nas propriedades, os visitantes acompanham a colheita, participam do preparo de receitas tradicionais e conhecem a rotina do campo."
+        },
+        {
+          "h": "Desde 1999"
+        },
+        {
+          "p": "A iniciativa ganhou força em 1999 com a criação da Acolhida na Colônia, associação que incentivou agricultores a oferecer hospedagem, alimentação e experiências rurais. Santa Rosa de Lima, capital catarinense da agroecologia e capital nacional da meliponicultura, foi o primeiro município a participar. Hoje o projeto reúne cerca de 200 famílias de diferentes regiões do estado."
+        },
+        {
+          "h": "Agroindústria aberta a visitas"
+        },
+        {
+          "p": "Em Águas Mornas, os irmãos Karini e Marcel Schmidt transformaram a produção familiar de geleias em uma agroindústria planejada para receber visitantes. A empresa compra frutas de outros agricultores da região, o que amplia a renda das famílias locais."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O turismo rural leva visitantes o ano todo para cidades próximas à Grande Florianópolis. Isso valoriza sítios, pousadas e propriedades com potencial de hospedagem nas Encostas da Serra Geral."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Turismo rural em Santa Catarina gera renda e valoriza a agricultura familiar",
+          "url": "https://ndmais.com.br/turismo/turismo-rural-em-santa-catarina-gera-renda-e-valoriza-a-agricultura-familiar/"
+        }
+      ]
+    },
+    {
+      "slug": "decanter-de-blumenau-nasceu-com-executivo-que-vendeu-o-patrimonio-aos-60",
+      "formato": "Notícia",
+      "titulo": "Decanter, de Blumenau, nasceu quando um executivo têxtil vendeu todo o patrimônio aos 60 anos e hoje está entre as maiores importadoras de vinho do país",
+      "resumo": "Adolar Leo Hermann fundou a empresa com o filho em 1997. O grupo tem rede de enotecas e vinícola própria desde 2009.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de vinho tinto sendo servido em taça. A Decanter foi fundada em Blumenau em 1997.",
+        "id": "decanter-de-blumenau-nasceu-com-executivo-que-vendeu-o-patrimonio-aos-60",
+        "evitar": [
+          "pixabay:1655325"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1997",
+        "legenda": "ano de fundação da Decanter, em Blumenau, hoje uma das maiores importadoras de vinho do Brasil"
+      },
+      "corpo": [
+        {
+          "p": "Aos 60 anos, Adolar Leo Hermann vendeu todo o patrimônio construído em quatro décadas como executivo da indústria têxtil e transformou a paixão por vinhos em negócio. Assim nasceu a Decanter, em Blumenau, em 1997, fundada ao lado do filho Edson. Hoje a empresa está entre as maiores importadoras de vinho do Brasil."
+        },
+        {
+          "h": "De office-boy a diretor"
+        },
+        {
+          "p": "Natural de Guaramirim, no Norte catarinense, Adolar chegou a Blumenau aos 19 anos e fez uma carreira de 38 anos na indústria têxtil. Começou como office-boy e ocupou a diretoria por 28 anos. As viagens de trabalho e as feiras o aproximaram do vinho, que era um hobby."
+        },
+        {
+          "h": "Enotecas e vinícola própria"
+        },
+        {
+          "p": "A Decanter passou a reunir rótulos de dezenas de países e opera uma rede de enotecas em diferentes estados. Em 2009, o grupo entrou na produção própria com a Vinícola Hermann, na Serra do Sudeste gaúcha. Aos 88 anos, Adolar acompanha de perto a operação, hoje conduzida também pelos três filhos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Empresas que nascem em Blumenau e ganham escala nacional mostram a força empreendedora do Vale do Itajaí. A presença de sedes de grupos desse porte sustenta a demanda por escritórios e imóveis de alto padrão na cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Empresário vende todo o patrimônio aos 60 anos e transforma paixão por vinhos em negócio em SC",
+          "url": "https://ndmais.com.br/economia/negocios/empresario-vende-todo-o-patrimonio-aos-60-anos-e-transforma-paixao-por-vinhos-em-negocio-em-sc-sempre-gostei-de-arriscar/"
+        }
+      ]
+    }
+  ]
+}
