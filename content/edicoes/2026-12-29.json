@@ -1,0 +1,283 @@
+{
+  "data": "2026-12-29",
+  "publicacoes": [
+    {
+      "slug": "balneario-camboriu-tem-8-dos-10-predios-mais-altos-do-brasil",
+      "formato": "Ranking",
+      "titulo": "Balneário Camboriú tem 8 dos 10 prédios mais altos do Brasil, entre torres prontas e em obras",
+      "resumo": "O levantamento inclui o Senna Tower, com mais de 550 metros previstos, e o residencial da Lotisa, de 406 metros. Itapema completa a lista catarinense.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de torres de vidro vistas de baixo. Balneário Camboriú concentra os prédios mais altos do país.",
+        "id": "balneario-camboriu-tem-8-dos-10-predios-mais-altos-do-brasil",
+        "evitar": [
+          "pixabay:2624317"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Prédios mais altos do Brasil em Balneário Camboriú, concluídos ou em obras",
+        "unidade": "metros",
+        "itens": [
+          {
+            "rotulo": "Senna Tower (em obras)",
+            "valor": 550,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Lotisa Brasil Park (em obras)",
+            "valor": 406,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "One Tower",
+            "valor": 290,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Yachthouse by Pininfarina",
+            "valor": 281,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Boreal Tower",
+            "valor": 241,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Titanium Tower",
+            "valor": 240,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Senna Tower com mais de 550 m previstos. Fonte: levantamento de Jeferson Andrei Cherobin, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Balneário Camboriú, no Litoral Norte de Santa Catarina, concentra oito dos dez empreendimentos mais altos do Brasil, considerando edifícios concluídos e obras em andamento, segundo levantamento do especialista em construção civil Jeferson Andrei Cherobin."
+        },
+        {
+          "h": "No topo, o Senna Tower"
+        },
+        {
+          "p": "O destaque é o Senna Tower, da FG Empreendimentos em parceria com a Marca Senna e a Havan, que prevê mais de 550 metros e 157 pavimentos. Em segundo lugar aparece o Lotisa Brasil Park, com 406 metros e 114 pavimentos, que já tem os trabalhos de fundação em andamento."
+        },
+        {
+          "h": "Torres já prontas"
+        },
+        {
+          "p": "Entre os prédios concluídos estão o One Tower, com 290 metros e 84 andares, e as torres gêmeas do Yachthouse by Pininfarina, com 281 metros e 81 pavimentos cada. A FG também aparece com o Boreal Tower (241 metros), o Titanium Tower (240 metros) e o Infinity Coast (234,8 metros). Fora de Balneário Camboriú, Itapema entra na lista com o Empire 234, de 234 metros, em fase de fundação."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A concentração de arranha-céus mantém Balneário Camboriú como referência nacional do alto padrão. Projetos inéditos em altura reforçam a visibilidade da cidade e sustentam a valorização dos imóveis na orla e no Centro."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Balneário Camboriú tem 8 dos 10 prédios mais altos do Brasil",
+          "url": "https://ndmais.com.br/arquitetura-e-decoracao/balneario-camboriu-tem-8-dos-10-predios-mais-altos-do-brasil-e-impressiona-com-arranha-ceus/"
+        }
+      ]
+    },
+    {
+      "slug": "industria-de-chapeco-gera-1-5-mil-empregos-e-fica-no-top-10-do-pais",
+      "formato": "Notícia",
+      "titulo": "Indústria de Chapecó gera mais de 1,5 mil empregos em 2026 e coloca a cidade no top 10 do país",
+      "resumo": "O município soma 3,3 mil novos postos de trabalho até outubro e fecha o ano com recorde de 61.522 empresas ativas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de trabalhador operando máquina em indústria. Chapecó é o principal polo econômico do Oeste catarinense.",
+        "id": "industria-de-chapeco-gera-1-5-mil-empregos-e-fica-no-top-10-do-pais",
+        "evitar": [
+          "pixabay:258786"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "61.522",
+        "legenda": "empresas ativas em Chapecó no fim de 2026, o maior número da história do município"
+      },
+      "corpo": [
+        {
+          "p": "A indústria de Chapecó, no Oeste catarinense, gerou mais de 1,5 mil novos empregos em 2026 e colocou o município entre os dez do Brasil com maior geração de vagas industriais. No total, a cidade acumulou cerca de 3,3 mil novos postos de trabalho até outubro, segundo a Secretaria de Desenvolvimento Econômico, Turismo e Inovação."
+        },
+        {
+          "h": "Recorde de empresas"
+        },
+        {
+          "p": "Chapecó encerra 2026 com 61.522 empresas ativas, o maior número já registrado. Ao longo do ano, foram abertos cerca de 11.402 novos CNPJs, incluindo negócios de empreendedores vindos de outras cidades."
+        },
+        {
+          "h": "Distrito industrial"
+        },
+        {
+          "p": "Em novembro, quatro terrenos do Distrito Industrial Governador Luiz Henrique da Silveira foram arrematados em leilão por duas empresas, em negócio de R$ 9,7 milhões. Três serão usados em logística e um para uma indústria. Para 2027, a prefeitura vai buscar interessados nos 17 lotes industriais ainda disponíveis."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais empregos e empresas atraem moradores para Chapecó e aquecem a demanda por moradia e aluguel. Lotes industriais e áreas logísticas também ganham procura com a chegada de novos negócios."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Indústria de cidade catarinense gera mais de 1,5 mil empregos em um ano",
+          "url": "https://ndmais.com.br/economia/industria-de-cidade-catarinense-gera-mais-de-15-mil-empregos-em-um-ano-e-coloca-municipio-no-top-10-do-pais/"
+        }
+      ]
+    },
+    {
+      "slug": "criciuma-bate-recorde-com-us-668-milhoes-no-comercio-internacional",
+      "formato": "Gráfico",
+      "titulo": "Criciúma bate recorde histórico com US$ 668,9 milhões no comércio internacional, e exportações crescem 19,6%",
+      "resumo": "Máquinas para agricultura e avicultura lideram as vendas externas, seguidas dos revestimentos cerâmicos. A cidade exportou para 76 países.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de contêineres empilhados em pátio de cargas. Criciúma é um dos principais polos industriais do Sul de SC.",
+        "id": "criciuma-bate-recorde-com-us-668-milhoes-no-comercio-internacional",
+        "evitar": [
+          "pixabay:1156567"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Exportações de Criciúma de janeiro a novembro",
+        "unidade": "US$ milhões",
+        "itens": [
+          {
+            "rotulo": "2025",
+            "valor": 111.9,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "2026",
+            "valor": 133.8,
+            "tom": "sc"
+          }
+        ],
+        "nota": "O valor de 2025 é o de 2026 menos os US$ 21,9 milhões de alta informados. Fonte: MDIC, via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Criciúma, no Sul de Santa Catarina, movimentou US$ 668,9 milhões (cerca de R$ 3,6 bilhões) no comércio internacional entre janeiro e novembro de 2026. É o maior valor desde 1997, quando começa a série histórica do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)."
+        },
+        {
+          "h": "Exportações em alta"
+        },
+        {
+          "p": "As exportações somaram US$ 133,8 milhões, alta de 19,6% sobre o mesmo período de 2025, ou US$ 21,9 milhões a mais. As máquinas para agricultura e avicultura lideraram, com 46% do valor, seguidas dos revestimentos cerâmicos, com 25,2%. As empresas da cidade venderam para 76 países, com Venezuela, Argentina e Paraguai entre os principais destinos."
+        },
+        {
+          "h": "Importações"
+        },
+        {
+          "p": "As importações passaram de US$ 469,3 milhões para US$ 535,1 milhões, alta de 14%, puxadas por alumínio em formas brutas e polímeros plásticos. A China foi a principal fornecedora."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O recorde mostra a força da indústria de máquinas e cerâmica do Sul catarinense. Mais negócios com o exterior sustentam empregos e a demanda por galpões, áreas logísticas e imóveis residenciais em Criciúma e região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Cidade no Sul de SC movimenta US$ 668 milhões no comércio internacional",
+          "url": "https://www.nsctotal.com.br/economia/cidade-no-sul-de-sc-movimenta-us-668-milhoes-no-comercio-internacional-e-bate-recorde-historico"
+        }
+      ]
+    },
+    {
+      "slug": "escritorio-de-sc-em-xangai-atrai-r-1-4-bilhao-em-investimentos-chineses",
+      "formato": "Notícia",
+      "titulo": "Escritório de SC em Xangai atrai R$ 1,4 bilhão em investimentos chineses em oito meses, e mais três empresas devem anunciar projetos em 2027",
+      "resumo": "A executiva Caroline Canale, de Seara, comanda o escritório da InvestSC na China e também atua na busca de parceiros para a ViaMar.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de horizonte de cidade asiática à noite. O escritório da InvestSC fica em Xangai, na China.",
+        "id": "escritorio-de-sc-em-xangai-atrai-r-1-4-bilhao-em-investimentos-chineses"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 1,4 bilhão",
+        "legenda": "investimentos chineses em Santa Catarina intermediados pelo escritório da InvestSC em Xangai em oito meses"
+      },
+      "corpo": [
+        {
+          "p": "Desde que assumiu o escritório da agência de promoção de investimentos InvestSC em Xangai, na China, há oito meses, a executiva Caroline Canale intermediou a atração de R$ 1,4 bilhão em investimentos chineses para Santa Catarina. Segundo ela, três empresas chinesas devem anunciar novos projetos no estado no primeiro trimestre de 2027."
+        },
+        {
+          "h": "Missões e ViaMar"
+        },
+        {
+          "p": "Em dezembro, Caroline acompanhou o governador Jorginho Mello na missão ao Catar e ao Marrocos, focada em investimentos e exportações, e depois uma comitiva de empresários catarinenses em polos de inovação da China. Ela também atua nos contatos para atrair parceiros para a ViaMar."
+        },
+        {
+          "h": "China, maior parceira"
+        },
+        {
+          "p": "A China é o maior parceiro comercial de Santa Catarina. O escritório recebe desde pedidos de intercâmbio acadêmico até empresas que querem negociar com os chineses, e acompanha feiras como a CIIE, que teve delegação de 40 catarinenses neste ano. Nascida em Seara, no Oeste, Caroline tem 33 anos e 12 de experiência em atração de investimentos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Capital estrangeiro em indústria e infraestrutura gera empregos e acelera obras no estado. Novos projetos chineses tendem a aquecer a demanda por áreas industriais e imóveis nas regiões escolhidas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: R$ 1,4 bilhão de investimentos e Via Mar na mira: os bastidores da embaixadora de SC na Ásia",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/r-14-bilhao-de-investimentos-e-via-mar-na-mira-os-bastidores-da-embaixadora-de-sc-na-asia"
+        }
+      ]
+    },
+    {
+      "slug": "joinville-libera-nova-pista-da-duplicacao-da-avenida-santos-dumont",
+      "formato": "Notícia",
+      "titulo": "Joinville libera nova pista da duplicação de R$ 24 milhões da Avenida Santos Dumont, com acesso ao aeroporto",
+      "resumo": "A mudança cria novas opções de trajeto para a Zona Norte e para os bairros Aventureiro, Jardim Sofia e Cubatão. A obra segue em andamento.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de cruzamento de avenidas visto do alto. A Avenida Santos Dumont fica na Zona Norte de Joinville.",
+        "id": "joinville-libera-nova-pista-da-duplicacao-da-avenida-santos-dumont",
+        "evitar": [
+          "pixabay:209732"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 24 milhões",
+        "legenda": "investimento na duplicação da Avenida Santos Dumont, na Zona Norte de Joinville"
+      },
+      "corpo": [
+        {
+          "p": "A nova pista duplicada da Avenida Santos Dumont, na Zona Norte de Joinville, foi liberada para o tráfego na segunda-feira (28). A obra de duplicação soma R$ 24 milhões."
+        },
+        {
+          "h": "Novas opções de trajeto"
+        },
+        {
+          "p": "Com a liberação, os motoristas ganham uma nova opção de acesso ao Aeroporto de Joinville e aos bairros Aventureiro, Jardim Sofia e Cubatão, além de novas alças de retorno ao longo da via. O trecho liberado vai da rotatória com a Rua Dom Bosco até os acessos para a Zona Norte."
+        },
+        {
+          "h": "Obra continua"
+        },
+        {
+          "p": "Segundo a prefeitura, a abertura foi programada para as férias escolares e o recesso de fim de ano, quando o movimento é menor. As obras de duplicação ainda não foram concluídas, e agentes de trânsito acompanham a adaptação dos motoristas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Melhor acesso ao aeroporto e à Zona Norte reduz o tempo de deslocamento na maior cidade de Santa Catarina. Bairros beneficiados pela duplicação tendem a ganhar atratividade para moradia e comércio."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Obra de megaduplicação de R$ 24 milhões avança em Joinville",
+          "url": "https://ndmais.com.br/infraestrutura/duplicacao-avenida-santos-dumont-pista-joinville/"
+        }
+      ]
+    }
+  ]
+}
