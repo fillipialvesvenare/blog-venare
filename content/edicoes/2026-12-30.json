@@ -1,0 +1,268 @@
+{
+  "data": "2026-12-30",
+  "publicacoes": [
+    {
+      "slug": "portonave-poe-em-operacao-guindastes-de-r-145-milhoes-em-navegantes",
+      "formato": "Gráfico",
+      "titulo": "Portonave põe em operação guindastes de R$ 145 milhões em Navegantes e amplia capacidade para 2 milhões de contêineres por ano",
+      "resumo": "Os dois guindastes têm 55 metros de altura e atendem navios de até 400 metros. Os investimentos do terminal em obras e equipamentos passam de R$ 2 bilhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de guindaste portuário sob céu nublado. O Porto de Navegantes fica no Litoral Norte de SC.",
+        "id": "portonave-poe-em-operacao-guindastes-de-r-145-milhoes-em-navegantes",
+        "evitar": [
+          "pixabay:6849995",
+          "pixabay:7418239"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Capacidade anual de movimentação da Portonave",
+        "unidade": "milhões de TEUs",
+        "itens": [
+          {
+            "rotulo": "Antes da modernização",
+            "valor": 1.5,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Com a ampliação",
+            "valor": 2.0,
+            "tom": "sc"
+          }
+        ],
+        "nota": "TEU é a medida de um contêiner de 20 pés. Fonte: Portonave, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Os dois novos guindastes do Porto de Navegantes, no Litoral Norte de Santa Catarina, começaram a operar no sábado (26). Com 55 metros de altura, equivalentes a um prédio de cerca de 18 andares, os equipamentos custaram R$ 145 milhões e fazem parte da modernização da Portonave."
+        },
+        {
+          "h": "Navios maiores"
+        },
+        {
+          "p": "Fabricados pela chinesa ZPMC, os guindastes do tipo STS (do navio ao cais) atendem embarcações de até 400 metros de comprimento e 61 metros de largura, e içam cargas de até 100 toneladas. Por causa da altura, as cartas aeronáuticas do Aeroporto de Navegantes foram revisadas preventivamente, com aprovação das autoridades em 2024."
+        },
+        {
+          "h": "Capacidade 33% maior"
+        },
+        {
+          "p": "Com os novos equipamentos, a Portonave passa a ter oito guindastes de cais e 32 guindastes de pátio. O projeto eleva a capacidade anual do terminal de 1,5 milhão para 2 milhões de TEUs, alta de cerca de 33%. Segundo a empresa, os investimentos em obras e equipamentos passam de R$ 2 bilhões."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais capacidade portuária fortalece a vocação logística da foz do Rio Itajaí. Isso sustenta a demanda por galpões, áreas industriais e moradia em Navegantes, Itajaí e cidades vizinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Guindastes gigantes começam a funcionar em porto de Navegantes",
+          "url": "https://ndmais.com.br/transportes/guindastes-gigantes-da-altura-de-predio-de-18-andares-e-que-mudaram-rotas-de-avioes-comecam-a-funcionar-em-porto-de-navegantes/"
+        }
+      ]
+    },
+    {
+      "slug": "weg-fabrica-de-r-1-1-bilhao-em-guaramirim-maior-investimento-da-historia",
+      "formato": "Gráfico",
+      "titulo": "WEG chama fábrica de R$ 1,1 bilhão em Guaramirim de maior investimento da sua história, com cerca de mil empregos",
+      "resumo": "A unidade vai produzir máquinas elétricas de grande porte em um terreno de 730 mil m². Somada à nova fábrica de Itajaí, a aposta da empresa em SC chega a R$ 1,38 bilhão.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de máquina elétrica de grande porte. A WEG tem sede em Jaraguá do Sul, no Norte de SC.",
+        "id": "weg-fabrica-de-r-1-1-bilhao-em-guaramirim-maior-investimento-da-historia",
+        "evitar": [
+          "pixabay:3241229"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Novas fábricas da WEG em Santa Catarina",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "Guaramirim: máquinas de grande porte",
+            "valor": 1100,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Itajaí: armazenamento de energia",
+            "valor": 280,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Valores informados pelo presidente da WEG à revista Exame, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A WEG, com sede em Jaraguá do Sul, prepara um dos maiores ciclos de expansão da sua história. Em entrevista à revista Exame, o presidente Alberto Kuba detalhou a fábrica de R$ 1,1 bilhão em Guaramirim: \"É o maior investimento da nossa história\"."
+        },
+        {
+          "h": "Máquinas de grande porte"
+        },
+        {
+          "p": "A nova unidade vai produzir máquinas elétricas de grande porte, usadas na indústria e em infraestrutura. Segundo Kuba, a empresa não tinha capacidade nem espaço para produzir esses equipamentos nas fábricas atuais. O terreno tem cerca de 730 mil metros quadrados, com espaço para ampliações, e a fábrica deve gerar cerca de mil empregos quando estiver em plena operação."
+        },
+        {
+          "h": "Itajaí e o mundo"
+        },
+        {
+          "p": "Em Itajaí, a WEG vai investir R$ 280 milhões em uma fábrica de sistemas de armazenamento de energia em baterias, com cerca de 100 empregos, segundo o presidente. Os dois projetos somam R$ 1,38 bilhão. A empresa faturou R$ 40,8 bilhões em 2025 e tem 49 fábricas no exterior, em 18 países."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mil empregos industriais qualificados devem aquecer a procura por moradia em Guaramirim, Jaraguá do Sul e região. O Norte catarinense reforça sua posição como um dos polos industriais mais fortes do país."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: CEO da WEG fala sobre fábrica bilionária em SC que vai gerar mil empregos",
+          "url": "https://ndmais.com.br/economia/negocios/weg-fabrica-bilionaria-sc-mil-empregos-investimento-historico/"
+        }
+      ]
+    },
+    {
+      "slug": "balneario-camboriu-reduz-itbi-pela-metade-em-integralizacao-de-imoveis",
+      "formato": "Guia",
+      "titulo": "Balneário Camboriú reduz o ITBI pela metade na transferência de imóveis para empresas, e pedido do desconto retroativo vai até 16 de janeiro",
+      "resumo": "A nova lei corta a alíquota de 2% para 1% quando um sócio passa um imóvel para o capital social da empresa, prática comum em holdings patrimoniais.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de assinatura de contrato com chaves de imóvel. Balneário Camboriú tem um dos metros quadrados mais valorizados do país.",
+        "id": "balneario-camboriu-reduz-itbi-pela-metade-em-integralizacao-de-imoveis",
+        "evitar": [
+          "pixabay:4758681"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1%",
+        "legenda": "nova alíquota do ITBI em Balneário Camboriú para imóveis integralizados ao capital de empresas, metade dos 2% anteriores"
+      },
+      "corpo": [
+        {
+          "p": "Empresas que receberam imóveis no seu capital social podem ter desconto de 50% no Imposto sobre a Transmissão de Bens Imóveis (ITBI) em Balneário Camboriú. A Lei Municipal nº 5.318/2026 reduz a alíquota de 2% para 1% nessas operações, chamadas de integralização de capital."
+        },
+        {
+          "h": "Prazo para operações antigas"
+        },
+        {
+          "p": "Para integralizações feitas antes da publicação da lei, o pedido da guia com alíquota de 1% deve ser feito pela internet até as 23h59 de 16 de janeiro de 2027. O benefício vale apenas se o imposto ainda não tiver sido pago. É preciso apresentar o ato societário da transferência, o contrato social atualizado e a matrícula do imóvel emitida há no máximo 30 dias, entre outros documentos."
+        },
+        {
+          "h": "Desconto permanente"
+        },
+        {
+          "p": "Para as integralizações feitas depois da publicação da lei, a alíquota de 1% é permanente. Nesses casos, a guia deve ser pedida em até 120 dias após o registro na Junta Comercial."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O imposto menor barateia a organização de patrimônio em holdings para quem tem imóveis em Balneário Camboriú. Investidores com operações pendentes devem conferir o prazo de janeiro com seu contador."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Donos de imóveis milionários têm prazo para conseguir desconto de 50% em imposto em Balneário Camboriú",
+          "url": "https://ndmais.com.br/economia/donos-de-imoveis-milionarios-tem-prazo-para-conseguir-desconto-de-50-em-imposto-em-balneario-camboriu/"
+        }
+      ]
+    },
+    {
+      "slug": "autodromo-de-chapeco-tera-museu-do-automobilismo-de-r-10-milhoes",
+      "formato": "Notícia",
+      "titulo": "Autódromo Internacional de Chapecó terá museu do automobilismo de R$ 10 milhões, com espaço para 60 veículos",
+      "resumo": "O prédio de 1.144 m² terá formato de curva de pista e recursos previstos no orçamento estadual de 2027. O complexo do autódromo soma cerca de R$ 120 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pista de corrida vista do alto. O Autódromo Internacional de Chapecó fica no Oeste de SC.",
+        "id": "autodromo-de-chapeco-tera-museu-do-automobilismo-de-r-10-milhoes",
+        "busca": [
+          "race track aerial",
+          "racing circuit asphalt"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 10 milhões",
+        "legenda": "investimento previsto no orçamento estadual de 2027 para o Museu do Automobilismo de Chapecó"
+      },
+      "corpo": [
+        {
+          "p": "O Autódromo Internacional de Chapecó, no Oeste de Santa Catarina, vai ganhar um Museu do Automobilismo com espaço para expor até 60 veículos, entre carros de competição e caminhões. O projeto já está pronto e prevê 1.144 metros quadrados, com R$ 10 milhões previstos no orçamento estadual de 2027."
+        },
+        {
+          "h": "Prédio em forma de pista"
+        },
+        {
+          "p": "Assinado pelo escritório Bragaglia Arquitetos, o prédio terá o formato de uma curva ascendente, inspirada no traçado de uma pista de corrida, com café e espaço para eventos. O museu ficará na entrada do autódromo, perto do lago."
+        },
+        {
+          "h": "Complexo de R$ 120 milhões"
+        },
+        {
+          "p": "Segundo o presidente do Automóvel Clube Chapecó, Valdir Moratelli, o museu deve virar ponto turístico junto com o autódromo. A pista usa revestimento empregado em circuitos de Fórmula 1, e o complexo integra um projeto de cerca de R$ 120 milhões para colocar Chapecó no circuito de grandes eventos do automobilismo."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Grandes eventos esportivos movimentam hotéis, restaurantes e o aluguel por temporada. O autódromo amplia o calendário de turismo de Chapecó, a principal cidade do Oeste catarinense."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Autódromo com pista padrão F1 terá museu do automobilismo de R$ 10 milhões",
+          "url": "https://ndmais.com.br/infraestrutura/autodromo-com-pista-padrao-f1-tera-museu-do-automobilismo-de-r-10-milhoes-com-espaco-para-expor-ate-60-veiculos-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "casa-enxaimel-de-1913-e-reconstruida-em-fazenda-de-jaragua-do-sul",
+      "formato": "Notícia",
+      "titulo": "Casa enxaimel de 1913 é desmontada em Ibirama e reconstruída em fazenda de Jaraguá do Sul pela família fundadora da Choco Leite",
+      "resumo": "A restauração levou cerca de dois anos e aproveitou a maior parte dos materiais originais da construção de arquitetura germânica.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de casa enxaimel no campo, com estrutura de madeira aparente. A técnica é herança da imigração alemã em SC.",
+        "id": "casa-enxaimel-de-1913-e-reconstruida-em-fazenda-de-jaragua-do-sul",
+        "evitar": [
+          "pixabay:7816711"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1913",
+        "legenda": "ano de construção da casa enxaimel reconstruída na Fazenda São Jerônimo, em Jaraguá do Sul"
+      },
+      "corpo": [
+        {
+          "p": "Uma casa enxaimel construída em 1913 ganhou novo endereço em Santa Catarina. Depois de desmontada em Ibirama, restaurada e reconstruída, ela foi inaugurada no dia 19 de dezembro na Fazenda São Jerônimo, no bairro Rio Cerro II, em Jaraguá do Sul, no Norte do estado."
+        },
+        {
+          "h": "Dois anos de trabalho"
+        },
+        {
+          "p": "A casa foi comprada pelo casal Cássio Fernando Lago Reis e Viviane Gumz Lazzaris Lago Reis, e a transferência teve autorização do órgão de patrimônio histórico de Ibirama. A reconstrução, a cargo da Heimat Arquitetura, levou cerca de dois anos e aproveitou a maior parte dos materiais originais."
+        },
+        {
+          "h": "Herança germânica"
+        },
+        {
+          "p": "O enxaimel é uma técnica da arquitetura alemã, com estrutura de madeira aparente que forma desenhos nas paredes, e marca cidades do Vale do Itajaí e do Norte catarinense. A fazenda tem raízes na década de 1950 e é ligada à família Gumz, fundadora da Choco Leite."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A preservação do patrimônio germânico reforça a identidade que atrai turistas ao Norte e ao Vale catarinense. Propriedades rurais com construções históricas ganham valor para turismo e eventos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Família por trás de tradicional empresa de achocolatado recupera casa enxaimel centenária",
+          "url": "https://ndmais.com.br/arquitetura-e-decoracao/familia-empresaria-resgata-casa-enxaimel-centenaria-em-sc/"
+        }
+      ]
+    }
+  ]
+}

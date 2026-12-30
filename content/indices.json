@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29",
+  "atualizado_em": "2026-12-30",
   "indices": [
     {
       "id": "selic",
@@ -115,16 +115,16 @@
     {
       "nome": "Dólar",
       "valor": "R$ 5,68",
-      "var": "+0,57%",
-      "dir": "alta",
-      "ref": "fechamento 28/12"
+      "var": "-0,03%",
+      "dir": "estavel",
+      "ref": "fechamento 29/12"
     },
     {
       "nome": "Ibovespa",
-      "valor": "166.997 pts",
-      "var": "+0,01%",
-      "dir": "estavel",
-      "ref": "fechamento 28/12"
+      "valor": "168.225 pts",
+      "var": "+0,74%",
+      "dir": "alta",
+      "ref": "fechamento 29/12"
     },
     {
       "nome": "Selic",
@@ -181,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 28/12/2026 (Canal Rural e SpaceMoney). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 29/12/2026 (Campo Grande News, O Reporter e SpaceMoney). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }
