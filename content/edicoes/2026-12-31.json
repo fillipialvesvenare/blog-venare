@@ -1,0 +1,288 @@
+{
+  "data": "2026-12-31",
+  "publicacoes": [
+    {
+      "slug": "construcao-civil-em-chapeco-cresce-183-8-em-cinco-meses",
+      "formato": "Gráfico",
+      "titulo": "Construção civil dispara em Chapecó: área de novos projetos cresce 183,8% em cinco meses e passa de 610 mil m²",
+      "resumo": "O Sinduscon recebeu 96 comunicados de novas obras até novembro. Os apartamentos de três dormitórios saltaram de 80 para 453 unidades.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de gruas em canteiro de obras de prédios. Chapecó é o principal polo do Oeste catarinense.",
+        "id": "construcao-civil-em-chapeco-cresce-183-8-em-cinco-meses",
+        "evitar": [
+          "pixabay:4652557"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Área acumulada de projetos de construção em Chapecó",
+        "unidade": "mil m²",
+        "itens": [
+          {
+            "rotulo": "1º semestre de 2026",
+            "valor": 215,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Até 24 de novembro",
+            "valor": 610,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Projetos com mais de 300 m². Fonte: Sinduscon Oeste, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "A área acumulada de projetos de construção civil com mais de 300 metros quadrados em Chapecó, no Oeste de Santa Catarina, cresceu 183,8% em cinco meses. Passou de 215 mil para mais de 610 mil metros quadrados, cerca de 395 mil metros quadrados a mais, segundo levantamento do Sinduscon Oeste."
+        },
+        {
+          "h": "Mais obras e mais unidades"
+        },
+        {
+          "p": "O sindicato comparou o primeiro semestre de 2026 com o período de julho a 24 de novembro. Ao todo, recebeu 96 comunicados de novas obras, 42 a mais que no primeiro período. Os apartamentos de dois dormitórios chegaram a 1.259, e os de três dormitórios passaram de 80 para 453. Os pavimentos previstos subiram de 390 para 731, e as unidades comerciais, de 62 para 344."
+        },
+        {
+          "h": "Cidade que atrai moradores"
+        },
+        {
+          "p": "Para o presidente do Sinduscon, Alexandre Fiorini, a expansão vem da capacidade de Chapecó de atrair novos moradores: os imóveis são entregues e ocupados, e as construtoras acompanham o ritmo. Parte do movimento também se deve aos lançamentos preparados para a Construtech e o Salão do Imóvel."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O volume recorde de projetos confirma a demanda por moradia em Chapecó. A maior oferta de apartamentos de três dormitórios mostra um mercado que amadurece e atrai famílias de renda mais alta."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Construção civil dispara em Chapecó, cresce 183,8% em cinco meses",
+          "url": "https://ndmais.com.br/economia/negocios/construcao-civil-dispara-em-chapeco-cresce-1838-em-cinco-meses-e-surpreende-pelo-volume-de-projetos/"
+        }
+      ]
+    },
+    {
+      "slug": "pomerode-garante-r-140-milhoes-do-bndes-para-levar-esgoto-a-98-da-populacao",
+      "formato": "Gráfico",
+      "titulo": "Pomerode garante R$ 140 milhões do BNDES para projeto de R$ 224,3 milhões que leva o esgoto tratado a 98% da população",
+      "resumo": "Hoje só 2,5% dos moradores têm coleta de esgoto. O projeto prevê 217 km de redes, duas estações de tratamento e 49% mais produção de água.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de estação de tratamento de água. Pomerode fica no Vale do Itajaí, em SC.",
+        "id": "pomerode-garante-r-140-milhoes-do-bndes-para-levar-esgoto-a-98-da-populacao"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Produção de água em Pomerode",
+        "unidade": "litros por segundo",
+        "itens": [
+          {
+            "rotulo": "Hoje",
+            "valor": 120.8,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Com o projeto",
+            "valor": 180,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fonte: BNDES e Pomerwasser Ambiental, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O BNDES aprovou financiamento de R$ 140 milhões para a Pomerwasser Ambiental, concessionária de água e esgoto de Pomerode, no Vale do Itajaí. O valor cobre 62% de um projeto de R$ 224,3 milhões que pretende levar a cobertura de esgoto dos atuais 2,5% para 98% da população."
+        },
+        {
+          "h": "217 quilômetros de redes"
+        },
+        {
+          "p": "O projeto prevê 217,26 quilômetros de redes coletoras, duas estações de tratamento de esgoto e 53 estações elevatórias. Segundo o banco, as obras na área urbana vão beneficiar quase 40 mil moradores. A meta supera os 90% de atendimento exigidos pelo Marco Legal do Saneamento até o fim de 2033."
+        },
+        {
+          "h": "Mais água"
+        },
+        {
+          "p": "No abastecimento, a produção vai passar de 120,8 para 180 litros por segundo, alta de 49%, e a capacidade de reservação cresce 3.475 metros cúbicos. Os recursos vêm do FGTS, pelo programa Saneamento para Todos. A Pomerwasser opera desde 2023, em concessão de 35 anos."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Saneamento completo valoriza imóveis e é pré-requisito para novos loteamentos e empreendimentos. Pomerode, conhecida como a cidade mais alemã do Brasil, ganha infraestrutura para crescer com qualidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Mercadante diz que obra em Pomerode é prioridade de Lula",
+          "url": "https://ndmais.com.br/economia/aloizio-mercadante-lula-pomerode-saneamento-bndes/"
+        }
+      ]
+    },
+    {
+      "slug": "florianopolis-deve-receber-700-mil-pessoas-na-virada-117-da-populacao",
+      "formato": "Ranking",
+      "titulo": "Florianópolis deve receber 700 mil pessoas na virada, o equivalente a 117% da sua população, e é a 7ª capital mais procurada do país",
+      "resumo": "A estimativa é do Ministério do Turismo. A festa terá shows gratuitos em quatro pontos da cidade e 15 minutos de fogos de baixo ruído na Baía Norte.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fogos de artifício coloridos no céu noturno. Florianópolis espera uma das maiores viradas da sua história.",
+        "id": "florianopolis-deve-receber-700-mil-pessoas-na-virada-117-da-populacao",
+        "evitar": [
+          "pixabay:7319904"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Visitantes previstos na virada de 2027",
+        "unidade": "milhões de pessoas",
+        "itens": [
+          {
+            "rotulo": "Fortaleza",
+            "valor": 2.7,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Rio de Janeiro",
+            "valor": 2.5,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Salvador",
+            "valor": 2.0,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "São Paulo",
+            "valor": 2.0,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Florianópolis (7ª)",
+            "valor": 0.7,
+            "tom": "sc"
+          }
+        ],
+        "nota": "A lista mostra as quatro primeiras e Florianópolis. Fonte: Ministério do Turismo, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "Florianópolis deve receber cerca de 700 mil pessoas na virada do ano, segundo estimativa do Ministério do Turismo divulgada na quarta-feira (30). O público equivale a cerca de 117% dos 598.370 moradores da Capital, pela estimativa do IBGE."
+        },
+        {
+          "h": "Sétima entre as capitais"
+        },
+        {
+          "p": "Florianópolis é a sétima capital com mais visitantes previstos. A lista é liderada por Fortaleza, com 2,7 milhões de pessoas, seguida pelo Rio de Janeiro, com 2,5 milhões, e por Salvador e São Paulo, com 2 milhões cada."
+        },
+        {
+          "h": "Festa em quatro pontos"
+        },
+        {
+          "p": "A programação gratuita começa às 20h desta quinta-feira (31) e terá como palco principal a Beira-Mar Norte, com Ana Castela conduzindo a contagem regressiva. Também haverá festa na Beira-Mar Continental, na Lagoa da Conceição e, pela primeira vez, na Praia dos Ingleses. A queima de fogos principal terá 15 minutos, a partir de 16 balsas na Baía Norte, com fogos de baixo impacto sonoro."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um público maior que a população da cidade lota hotéis e imóveis de temporada. O Réveillon reforça Florianópolis como destino de verão e sustenta a rentabilidade do aluguel por temporada."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Florianópolis se prepara para virada histórica",
+          "url": "https://ndmais.com.br/turismo/com-expectativa-de-receber-publico-equivalente-a-117-de-toda-a-populacao-florianopolis-se-prepara-para-virada-historica/"
+        }
+      ]
+    },
+    {
+      "slug": "alfabiodiesel-de-r-280-milhoes-chega-a-92-em-chapeco-com-110-empregos",
+      "formato": "Notícia",
+      "titulo": "Fábrica de biodiesel de R$ 280 milhões da Cooperalfa chega a 92% em Chapecó e vai gerar 110 empregos diretos",
+      "resumo": "A Alfabiodiesel poderá produzir até 1,15 milhão de litros de biodiesel por dia, com 60% da matéria-prima vinda da indústria de soja ao lado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de planta industrial com tanques e tubulações. A Alfabiodiesel fica no complexo industrial da Cooperalfa, em Chapecó.",
+        "id": "alfabiodiesel-de-r-280-milhoes-chega-a-92-em-chapeco-com-110-empregos",
+        "evitar": [
+          "pixabay:1553550"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "1,15 milhão",
+        "legenda": "litros de biodiesel por dia que a Alfabiodiesel poderá produzir em Chapecó"
+      },
+      "corpo": [
+        {
+          "p": "A construção da Alfabiodiesel, nova indústria da Cooperalfa em Chapecó, no Oeste de Santa Catarina, entrou na reta final. Com investimento de R$ 280 milhões, a obra chegou a 92% e já mobilizou mais de 700 trabalhadores desde o início."
+        },
+        {
+          "h": "Fase de testes"
+        },
+        {
+          "p": "Com a estrutura e o parque de tanques prontos, a fábrica passa pelo comissionamento a frio, que usa água para simular o caminho do óleo e testar segurança e desempenho. Em dezembro, a cooperativa iniciou os pedidos de licença de operação junto ao Corpo de Bombeiros, órgãos ambientais, Prefeitura e ANP."
+        },
+        {
+          "h": "Soja da própria cooperativa"
+        },
+        {
+          "p": "A unidade poderá produzir até 1.150 metros cúbicos (1,15 milhão de litros) de biodiesel por dia, com tecnologia da americana Crown. Cerca de 60% da matéria-prima virá da indústria de esmagamento de soja instalada ao lado. A operação vai gerar cerca de 110 empregos diretos, e 60% das vagas já foram preenchidas."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Mais uma indústria de grande porte reforça a economia de Chapecó, que já vive expansão recorde da construção civil. Agregar valor à soja no próprio Oeste gera renda local e sustenta a demanda por imóveis na região."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Gigante do biodiesel de R$ 280 milhões entra na reta final",
+          "url": "https://ndmais.com.br/economia/agronegocios/gigante-do-biodiesel-de-r-280-milhoes-entra-na-reta-final-para-transformar-soja-em-combustivel-e-preve-110-empregos-em-sc/"
+        }
+      ]
+    },
+    {
+      "slug": "bistek-compra-orleans-tenis-clube-por-r-10-4-milhoes-para-nova-loja",
+      "formato": "Notícia",
+      "titulo": "Bistek compra o Orleans Tênis Clube por R$ 10,4 milhões e terá sua 24ª loja em Santa Catarina",
+      "resumo": "A rede fundada em Nova Veneza estima faturar R$ 3 bilhões em 2026 e tem cerca de 6 mil colaboradores em 29 lojas em SC e no RS.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de corredor de supermercado. O Bistek tem sede no Sul de Santa Catarina.",
+        "id": "bistek-compra-orleans-tenis-clube-por-r-10-4-milhoes-para-nova-loja"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 10,4 milhões",
+        "legenda": "valor pago pelo Bistek pelo imóvel do Orleans Tênis Clube, no Centro de Orleans"
+      },
+      "corpo": [
+        {
+          "p": "O Bistek Supermercados assinou na segunda-feira (28) um contrato de R$ 10,4 milhões para comprar o Orleans Tênis Clube, em Orleans, no Sul de Santa Catarina. O imóvel tem cerca de 5 mil metros quadrados e fica na Rua Aristiliano Ramos, no Centro da cidade."
+        },
+        {
+          "h": "24ª loja em SC"
+        },
+        {
+          "p": "A unidade será a 24ª da rede em Santa Catarina e a primeira em Orleans. Em novembro, o Bistek comprou três lojas no Rio Grande do Sul: duas em Porto Alegre, antes operadas pelo Supermercado Nacional, e uma em Novo Hamburgo, que pertencia ao Carrefour."
+        },
+        {
+          "h": "Rede do Sul catarinense"
+        },
+        {
+          "p": "Fundada por um imigrante italiano há 47 anos, em Nova Veneza, a rede estima faturar R$ 3 bilhões em 2026. Tem cerca de 6 mil colaboradores em 29 lojas em SC e no RS, um centro de distribuição de 23 mil metros quadrados às margens da BR-101 e frigorífico próprio."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A chegada de uma grande rede valoriza o entorno e sinaliza confiança no consumo das cidades médias do Sul catarinense. Imóveis centrais de grande porte seguem disputados pelo varejo."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Supermercado compra tênis clube de R$ 10,4 milhões para expandir presença em SC",
+          "url": "https://ndmais.com.br/economia/negocios/bistek-supermercados-compra-tenis-clube-por-10-mi-em-sc/"
+        }
+      ]
+    }
+  ]
+}

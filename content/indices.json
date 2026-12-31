@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "indices": [
     {
       "id": "selic",
@@ -114,17 +114,17 @@
   "ticker": [
     {
       "nome": "Dólar",
-      "valor": "R$ 5,68",
-      "var": "-0,03%",
-      "dir": "estavel",
-      "ref": "fechamento 29/12"
+      "valor": "R$ 5,71",
+      "var": "+0,56%",
+      "dir": "alta",
+      "ref": "fechamento 30/12"
     },
     {
       "nome": "Ibovespa",
-      "valor": "168.225 pts",
-      "var": "+0,74%",
-      "dir": "alta",
-      "ref": "fechamento 29/12"
+      "valor": "168.104 pts",
+      "var": "-0,07%",
+      "dir": "estavel",
+      "ref": "fechamento 30/12"
     },
     {
       "nome": "Selic",
@@ -181,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 29/12/2026 (Campo Grande News, O Reporter e SpaceMoney). CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 30/12/2026, último pregão do ano (SpaceMoney). A B3 não abre em 31/12 e 1/1. CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }
