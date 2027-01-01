@@ -1,0 +1,278 @@
+{
+  "data": "2027-01-01",
+  "publicacoes": [
+    {
+      "slug": "igp-m-fecha-2026-com-alta-de-6-73-e-reajusta-alugueis-de-janeiro",
+      "formato": "Gráfico",
+      "titulo": "IGP-M fecha 2026 com alta de 6,73%, e aluguéis com aniversário em janeiro podem ser reajustados por esse índice",
+      "resumo": "O índice saiu de uma queda de 1,05% em 2025 para alta em 2026, puxado pelos preços ao produtor. Contratos pelo IPCA têm correção menor, de 4,82%.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de calculadora diante de uma casa. O IGP-M ainda é o índice mais usado nos contratos de aluguel.",
+        "id": "igp-m-fecha-2026-com-alta-de-6-73-e-reajusta-alugueis-de-janeiro",
+        "evitar": [
+          "pixabay:4758681"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Índices de reajuste de aluguel em 12 meses",
+        "unidade": "%",
+        "itens": [
+          {
+            "rotulo": "IGP-M em 2026",
+            "valor": 6.73,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "IPCA até novembro",
+            "valor": 4.82,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "IGP-M em 2025",
+            "valor": -1.05,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Fonte: FGV IBRE e IBGE, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O reajuste do aluguel em janeiro pode chegar a 6,73% nos contratos corrigidos pelo IGP-M. Foi quanto o índice acumulou em 2026, segundo a Fundação Getulio Vargas, depois de subir 0,43% em dezembro. Em 2025, o IGP-M tinha fechado com queda de 1,05%."
+        },
+        {
+          "h": "O contrato manda"
+        },
+        {
+          "p": "O que define o reajuste é o índice escrito no contrato, e a correção só pode ser aplicada uma vez a cada 12 meses. Nos contratos pelo IPCA, a conta é menor: a inflação oficial soma 4,82% em 12 meses até novembro. Alguns contratos usam o índice do mês anterior; nesse caso, vale o IGP-M de novembro, de 6,26%."
+        },
+        {
+          "h": "Como calcular"
+        },
+        {
+          "p": "Basta multiplicar o aluguel atual por 1,0673 no IGP-M ou por 1,0482 no IPCA. Uma sala comercial de R$ 10 mil passa a R$ 10.673 pelo IGP-M. Segundo pesquisa do DataZAP, o IGP-M é o índice indicado por 56% de quem pretende alugar, à frente do INPC (24%) e do IPCA (16%). A Lei do Inquilinato permite negociar outro valor ou trocar o índice, se as duas partes concordarem."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Para quem tem imóveis alugados, o IGP-M de 2026 devolve ganho real ao aluguel depois de um ano de queda. Vale conferir a cláusula e o mês de aniversário de cada contrato antes de aplicar o reajuste."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Reajuste do aluguel em janeiro? Veja a conta do IGP-M",
+          "url": "https://ndmais.com.br/economia/financas-pessoais/reajuste-aluguel-janeiro-2027-igpm/"
+        }
+      ]
+    },
+    {
+      "slug": "gasolina-fecha-2026-mais-barata-em-sc-e-abaixo-da-media-nacional",
+      "formato": "Gráfico",
+      "titulo": "Gasolina fecha 2026 mais barata em Santa Catarina, a R$ 6,31 por litro, abaixo da média nacional",
+      "resumo": "O litro caiu R$ 0,10 desde janeiro, segundo a ANP. Em 2027, a redução do desconto federal e o novo ICMS de fevereiro podem pesar no preço.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de motorista abastecendo o carro. O preço médio da gasolina em SC ficou abaixo da média do país.",
+        "id": "gasolina-fecha-2026-mais-barata-em-sc-e-abaixo-da-media-nacional",
+        "evitar": [
+          "pixabay:1914310"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço médio da gasolina comum",
+        "unidade": "R$ por litro",
+        "itens": [
+          {
+            "rotulo": "SC, janeiro de 2026",
+            "valor": 6.41,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "SC, fim de dezembro",
+            "valor": 6.31,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Brasil, fim de dezembro",
+            "valor": 6.44,
+            "tom": "ref"
+          }
+        ],
+        "nota": "Semanas de 4 a 10/1 e de 20 a 26/12/2026. Fonte: ANP, via ND Mais."
+      },
+      "corpo": [
+        {
+          "p": "O preço da gasolina em Santa Catarina termina 2026 R$ 0,10 mais barato por litro do que na primeira semana completa de janeiro. Segundo a ANP, o litro da gasolina comum custava em média R$ 6,41 na semana encerrada em 10 de janeiro e caiu para R$ 6,31 no levantamento de 20 a 26 de dezembro."
+        },
+        {
+          "h": "Abaixo da média do país"
+        },
+        {
+          "p": "A queda, de cerca de 1,56%, representa economia de R$ 5 em um tanque de 50 litros. O preço médio catarinense também ficou abaixo da média nacional, de R$ 6,44 por litro."
+        },
+        {
+          "h": "O que muda em 2027"
+        },
+        {
+          "p": "O governo federal prorrogou a desoneração da gasolina até 31 de janeiro, mas o desconto cai de R$ 0,89 para R$ 0,79 por litro a partir desta sexta-feira (1º). Em 1º de fevereiro, o ICMS sobre a gasolina passa de R$ 1,57 para R$ 1,64 por litro, alta de cerca de 4,5%, conforme decisão do Confaz de outubro."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Combustível mais barato que a média do país ajuda a manter o custo de vida e a logística competitivos em Santa Catarina. Os ajustes de impostos no início do ano devem ser acompanhados por quem depende de transporte."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Gasolina fica mais barata em SC no fim de 2026",
+          "url": "https://ndmais.com.br/economia/gasolina-fica-mais-barata-em-sc-no-fim-de-2026-mas-mudancas-nos-impostos-podem-pesar-no-bolso-dos-motoristas-a-partir-de-janeiro/"
+        }
+      ]
+    },
+    {
+      "slug": "consorcio-catarinense-sera-convocado-para-assumir-o-centrosul",
+      "formato": "Notícia",
+      "titulo": "Consórcio catarinense será convocado para assumir a concessão do CentroSul, e Florianópolis prevê novo operador ainda em janeiro",
+      "resumo": "O Consórcio Floripa Eventos, segundo colocado no leilão, vai apresentar os documentos depois que a vencedora não pagou a outorga de R$ 31,5 milhões.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de auditório de centro de convenções. O CentroSul fica no Centro de Florianópolis.",
+        "id": "consorcio-catarinense-sera-convocado-para-assumir-o-centrosul",
+        "evitar": [
+          "pixabay:668616"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "R$ 31,5 milhões",
+        "legenda": "outorga inicial prevista na concessão do Centro de Convenções de Florianópolis"
+      },
+      "corpo": [
+        {
+          "p": "A concessão do CentroSul, o Centro de Convenções de Florianópolis, entrou em nova etapa. A Prefeitura vai convocar o Consórcio Floripa Eventos, segundo colocado no leilão, para apresentar os documentos de habilitação. A empresa vencedora foi desclassificada por não pagar a outorga inicial de R$ 31,5 milhões nem apresentar o plano de negócios atualizado."
+        },
+        {
+          "h": "Próximos passos"
+        },
+        {
+          "p": "A convocação ainda não significa que o consórcio venceu: a Prefeitura vai analisar a documentação e cumprir as etapas do processo. O município projeta que a nova concessão comece ainda em janeiro."
+        },
+        {
+          "h": "Eventos garantidos"
+        },
+        {
+          "p": "O contrato emergencial com a operadora anterior terminou em 31 de dezembro, e a guarda do CentroSul passou à Prefeitura a partir de 1º de janeiro. Segundo o município, a programação está garantida: o primeiro evento no espaço está marcado para março, e o Carnaval deve ocupar principalmente a área externa."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Um centro de convenções bem administrado fortalece o turismo de negócios, que ocupa hotéis fora da temporada. A concessão ao grupo catarinense pode destravar investimentos no espaço, no Centro da Capital."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Consórcio catarinense pode assumir CentroSul",
+          "url": "https://ndmais.com.br/economia/negocios/consorcio-catarinense-pode-assumir-centrosul-apos-empresa-ligada-a-show-cancelado-de-shakira-perder-a-concessao/"
+        }
+      ]
+    },
+    {
+      "slug": "blumenau-tem-63-obras-em-licitacao-para-2027",
+      "formato": "Notícia",
+      "titulo": "Blumenau tem 63 obras e serviços em licitação para 2027, de novas pontes a projetos contra enchentes",
+      "resumo": "A lista da Secretaria de Infraestrutura inclui o Complexo Viário da Itoupava Norte, pavimentações em vários bairros e projetos de macrodrenagem para 21 áreas.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de rolo compactador em obra de pavimentação. Blumenau tem 63 obras em licitação para 2027.",
+        "id": "blumenau-tem-63-obras-em-licitacao-para-2027",
+        "evitar": [
+          "pixabay:1803504",
+          "pixabay:2674054"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "63",
+        "legenda": "obras e serviços de infraestrutura em licitação em Blumenau para 2027"
+      },
+      "corpo": [
+        {
+          "p": "Blumenau tem 63 obras e serviços de infraestrutura em fase de licitação para 2027, segundo o relatório de gestão 2025–2026 da Secretaria Municipal de Infraestrutura (Seinfra). A lista vai de pavimentações e requalificações de ruas a pontes, contenção de encostas e projetos contra enchentes."
+        },
+        {
+          "h": "Pontes e vias"
+        },
+        {
+          "p": "Entre os projetos está o Complexo Viário da Itoupava Norte, além de uma ponte com acesso na Rua Bruno Kimmichs, na Vila Itoupava, e o alargamento de uma curva da Rua Progresso. Há pavimentações e revitalizações em bairros como Itoupava Norte, Vila Itoupava, Progresso, Testo Salto, Salto do Norte, Garcia e Itoupava Central."
+        },
+        {
+          "h": "Drenagem"
+        },
+        {
+          "p": "O relatório prevê quatro lotes para contratar projetos executivos de macrodrenagem, que abrangem 21 áreas da cidade. Como os itens ainda estavam em licitação, a inclusão na lista não garante contrato assinado ou início das obras em 2027."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Obras viárias e de drenagem melhoram o acesso e reduzem riscos nos bairros atendidos, o que valoriza terrenos e imóveis. A Itoupava Norte, um dos eixos de crescimento da cidade, concentra parte dos projetos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: 63 projetos entram no radar de Blumenau",
+          "url": "https://ndmais.com.br/infraestrutura/de-novas-pontes-a-obras-contra-enchentes-63-projetos-entram-no-radar-de-blumenau-e-prometem-mudar-a-infraestrutura-da-cidade-em-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "balneario-camboriu-abre-2027-com-20-minutos-de-fogos-e-10-toneladas",
+      "formato": "Notícia",
+      "titulo": "Balneário Camboriú abre 2027 com 20 minutos de fogos, mais de 10 toneladas e lançamentos do topo de quatro edifícios",
+      "resumo": "Cinco dos 20 minutos foram bancados pela iniciativa privada. Pela primeira vez, os molhes da Barra Sul e do Pontal Norte entraram no espetáculo.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de fogos de artifício sobre a orla de uma cidade. Balneário Camboriú recebeu milhares de turistas na virada.",
+        "id": "balneario-camboriu-abre-2027-com-20-minutos-de-fogos-e-10-toneladas"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "10 toneladas",
+        "legenda": "de fogos lançados de nove balsas, dois molhes e quatro edifícios na virada de Balneário Camboriú"
+      },
+      "corpo": [
+        {
+          "p": "Balneário Camboriú entrou em 2027 com um espetáculo de 20 minutos de fogos na Praia Central. A queima usou nove balsas posicionadas no mar, uma a mais que na virada anterior, e mais de dez toneladas de fogos com disparos sincronizados."
+        },
+        {
+          "h": "Fogos do alto dos prédios"
+        },
+        {
+          "p": "A novidade foi a ampliação dos pontos de lançamento. Além das balsas, a cerca de 400 metros da areia, houve disparos nos molhes da Barra Sul e do Pontal Norte, pela primeira vez, e no topo de quatro edifícios da Avenida Atlântica: Le Classic, Seas Palace, Epic Tower e Infinity Coast."
+        },
+        {
+          "h": "Parceria privada"
+        },
+        {
+          "p": "Dos 20 minutos, 15 foram contratados pela Prefeitura. Os outros cinco foram pagos pela iniciativa privada, sem custo para os cofres públicos, em parceria da FG Empreendimentos com o Balneário Camboriú Convention & Visitors Bureau. Segundo os comerciantes da orla, a cidade recebeu turistas de vários estados e de países como Argentina, Chile e Paraguai."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O Réveillon é a vitrine da temporada de Balneário Camboriú e mantém alta a ocupação de hotéis e imóveis de temporada. A participação de incorporadoras no evento mostra o peso do mercado imobiliário na economia da cidade."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Balneário Camboriú entra em 2027 com espetáculo de 20 minutos de fogos",
+          "url": "https://ndmais.com.br/turismo/video-balneario-camboriu-entra-em-2027-com-espetaculo-de-20-minutos-de-fogos-que-ilumina-a-praia-central/"
+        },
+        {
+          "nome": "ND Mais: Comerciantes de Balneário Camboriú apostam em virada de ano com vendas melhores",
+          "url": "https://ndmais.com.br/economia/negocios/comerciantes-de-balneario-camboriu-virada-de-ano/"
+        }
+      ]
+    }
+  ]
+}

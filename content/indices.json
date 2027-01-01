@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31",
+  "atualizado_em": "2027-01-01",
   "indices": [
     {
       "id": "selic",
@@ -146,9 +146,9 @@
     },
     {
       "nome": "IGP-M 12m",
-      "valor": "5,24%",
+      "valor": "6,73%",
       "dir": "alta",
-      "ref": "FGV, out/26"
+      "ref": "FGV, 2026"
     },
     {
       "nome": "INCC-M 12m",
@@ -181,6 +181,6 @@
       "ref": "FipeZAP, out/26"
     }
   ],
-  "ticker_fontes": "Dólar e Ibovespa: fechamento de 30/12/2026, último pregão do ano (SpaceMoney). A B3 não abre em 31/12 e 1/1. CDI: B3. IGP-M e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
+  "ticker_fontes": "Dólar e Ibovespa: fechamento de 30/12/2026, último pregão do ano (SpaceMoney). A B3 não abriu em 31/12 e 1/1. CDI: B3. IGP-M (acumulado de 2026) e INCC-M: FGV IBRE. IPCA: IBGE. FipeZAP: Fipe.",
   "ticker_nota": "Dólar e Ibovespa: variação do dia. Demais índices: seta indica alta, queda ou estabilidade em relação à divulgação anterior."
 }
