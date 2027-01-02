@@ -1,0 +1,293 @@
+{
+  "data": "2027-01-02",
+  "publicacoes": [
+    {
+      "slug": "balneario-picarras-valoriza-61-2-em-cinco-anos-e-encosta-em-bc",
+      "formato": "Gráfico",
+      "titulo": "Balneário Piçarras valoriza 61,2% em cinco anos, e metro quadrado de R$ 15.232 já encosta no de Balneário Camboriú",
+      "resumo": "A cidade tem 6,3 km de praias com Bandeira Azul e espera 500 mil visitantes na temporada, 100 mil a mais que no verão passado.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de orla com prédios e guarda-sóis vista do alto. Balneário Piçarras fica no Litoral Norte de SC.",
+        "id": "balneario-picarras-valoriza-61-2-em-cinco-anos-e-encosta-em-bc",
+        "evitar": [
+          "pixabay:8042"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Metro quadrado residencial no Litoral Norte",
+        "unidade": "R$ por m²",
+        "itens": [
+          {
+            "rotulo": "Balneário Camboriú (FipeZAP)",
+            "valor": 15323,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Balneário Piçarras (FIESC/Brain)",
+            "valor": 15232,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Fontes diferentes: Índice FipeZAP para BC e estudo do Observatório FIESC com dados da Brain para Piçarras. Via NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O metro quadrado residencial em Balneário Piçarras, no Litoral Norte de Santa Catarina, valorizou 61,2% nos últimos cinco anos e chegou a R$ 15.232, segundo estudo do Observatório FIESC feito a pedido do Sinduscon da Foz do Rio Itajaí, com dados da Brain Inteligência Estratégica. Em Balneário Camboriú, o Índice FipeZAP apontava R$ 15.323 em novembro."
+        },
+        {
+          "h": "Praias com Bandeira Azul"
+        },
+        {
+          "p": "Com 31.604 habitantes, a cidade tem toda a orla de 6,3 quilômetros certificada com o selo Bandeira Azul. A Praia Central passou por uma obra de alargamento, concluída em abril, com investimento de mais de R$ 50 milhões e mais de 493 mil metros cúbicos de areia."
+        },
+        {
+          "h": "Temporada recorde"
+        },
+        {
+          "p": "Entre dezembro de 2026 e março de 2027, a cidade espera 500 mil visitantes, 100 mil a mais que na temporada anterior. Para o presidente do Sinduscon da Foz do Rio Itajaí, Eduardo Agostini, a construção acompanha a chegada de pessoas que vêm morar, trabalhar e investir na região."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "Piçarras se consolida como alternativa no Litoral Norte, com praia alargada e selo ambiental. A valorização de 61,2% em cinco anos mostra a força da demanda que transborda de Balneário Camboriú para as cidades vizinhas."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Cidade com 6,3 km de praia vira ouro imobiliário",
+          "url": "https://www.nsctotal.com.br/economia/cidade-com-63-km-de-praia-vira-ouro-imobiliario-com-valor-do-metro-quadrado-menor-que-balneario-camboriu-a-dubai-brasileira"
+        }
+      ]
+    },
+    {
+      "slug": "tonino-lamborghini-residences-unidades-de-bc-passaram-de-r-4-para-r-9-milhoes",
+      "formato": "Gráfico",
+      "titulo": "Tonino Lamborghini Residences: unidades em Balneário Camboriú passaram de R$ 4 milhões no lançamento para R$ 9 milhões na entrega",
+      "resumo": "O primeiro prédio da grife no mundo foi entregue em BC em maio de 2026. Em Chapecó, terra natal da diretora criativa da marca, o próximo projeto já está em obras.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de prédio residencial de alto padrão com sacadas amplas. Balneário Camboriú recebeu o primeiro prédio da grife no mundo.",
+        "id": "tonino-lamborghini-residences-unidades-de-bc-passaram-de-r-4-para-r-9-milhoes",
+        "evitar": [
+          "pixabay:1514540"
+        ]
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Preço das unidades do Tonino Lamborghini Residences Balneário Camboriú",
+        "unidade": "R$ milhões",
+        "itens": [
+          {
+            "rotulo": "No lançamento",
+            "valor": 4,
+            "tom": "ref"
+          },
+          {
+            "rotulo": "Na entrega (maio/2026)",
+            "valor": 9,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Valores informados pela marca à NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "O braço imobiliário da grife italiana Tonino Lamborghini cresce no Brasil a partir de Santa Catarina. O primeiro edifício Tonino Lamborghini Residences do mundo foi entregue em Balneário Camboriú em 30 de maio de 2026, pela incorporadora Embraed. Segundo a marca, as unidades custavam R$ 4 milhões no lançamento e chegaram a R$ 9 milhões na entrega."
+        },
+        {
+          "h": "Projeto em Chapecó"
+        },
+        {
+          "p": "Em Chapecó, terra natal da diretora criativa Angela Destri Krieger, esposa do empresário, o Tonino Lamborghini Residences está sendo construído pela incorporadora SM Santa Maria, na esquina de duas avenidas. As unidades custam de R$ 3,5 milhões a R$ 5,5 milhões, e o metro quadrado subiu de R$ 16 mil no lançamento para R$ 28 mil, segundo a reportagem."
+        },
+        {
+          "h": "Expansão no país"
+        },
+        {
+          "p": "A marca tem seis projetos no Brasil, incluindo São Paulo, com conclusão prevista para 2027, Goiânia e Fortaleza, lançado com valor geral de vendas de R$ 300 milhões. O próximo lançamento será em João Pessoa, no primeiro trimestre de 2027. A marca diz que seus prédios valorizam cerca de 30% acima da média do mercado."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "As branded residences, prédios assinados por grifes, se firmam como nicho do alto padrão catarinense. A chegada do conceito a Chapecó mostra que esse mercado já vai além do litoral."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Tonino Lamborghini avança no Brasil e no mundo com prédios de luxo",
+          "url": "https://www.nsctotal.com.br/colunista/estela-benetti/tonino-lamborghini-avanca-no-brasil-e-no-mundo-com-predios-de-luxo-faco-por-paixao"
+        }
+      ]
+    },
+    {
+      "slug": "piratuba-lidera-crescimento-do-pib-entre-as-cidades-de-sc",
+      "formato": "Ranking",
+      "titulo": "Piratuba lidera o crescimento do PIB entre as cidades catarinenses, com alta de 127%, e pequenos municípios dominam o top 10",
+      "resumo": "O ranking, com base na última medição do IBGE, aparece em análise sobre como a reforma tributária vai dividir o novo imposto entre as prefeituras.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de pequena cidade do interior cercada por campos verdes. Piratuba fica no Meio-Oeste de SC.",
+        "id": "piratuba-lidera-crescimento-do-pib-entre-as-cidades-de-sc"
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Cidades de SC com maior crescimento do PIB",
+        "unidade": "%",
+        "itens": [
+          {
+            "rotulo": "Piratuba",
+            "valor": 127.17,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Urupema",
+            "valor": 54.8,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Águas de Chapecó",
+            "valor": 50.55,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Capão Alto",
+            "valor": 44.75,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Cerro Negro",
+            "valor": 42.78,
+            "tom": "sc"
+          },
+          {
+            "rotulo": "Antônio Carlos",
+            "valor": 42.02,
+            "tom": "sc"
+          }
+        ],
+        "nota": "Última medição do PIB municipal do IBGE. Fonte: NSC Total."
+      },
+      "corpo": [
+        {
+          "p": "Piratuba, no Meio-Oeste de Santa Catarina, teve o maior crescimento do PIB entre as cidades do estado na última medição do IBGE: alta de 127,17%, para R$ 953,6 milhões. O ranking foi publicado pela NSC Total em análise sobre os efeitos da reforma tributária nas prefeituras."
+        },
+        {
+          "h": "Pequenas cidades no topo"
+        },
+        {
+          "p": "Depois de Piratuba aparecem Urupema (+54,8%, R$ 131,8 milhões), Águas de Chapecó (+50,55%, R$ 240,6 milhões), Capão Alto (+44,75%, R$ 281,8 milhões) e Cerro Negro (+42,78%, R$ 152,3 milhões). Antônio Carlos, na Grande Florianópolis, é a sexta, com alta de 42,02% e PIB de R$ 1,16 bilhão. Completam o top 10 São Miguel da Boa Vista, Paulo Lopes, Iomerê e Coronel Martins."
+        },
+        {
+          "h": "Reforma tributária"
+        },
+        {
+          "p": "A arrecadação de ISS e da cota de ICMS de cada cidade entre 2019 e 2026 forma a média que vai repartir parte do IBS, o novo imposto, entre as prefeituras até 2077. Para as empresas, os benefícios de ICMS diminuem de 2029 a 2032 e terminam no fim de 2032."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O crescimento forte em pequenos municípios mostra que a economia catarinense vai além dos grandes polos. Quem investe em galpões ou terrenos atraídos por incentivo de ICMS deve refazer as contas para depois de 2032."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "NSC Total: Arrecadação de 2026 define imposto das cidades de SC até 2077",
+          "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/arrecadacao-de-2026-define-imposto-das-cidades-de-sc-ate-2077-mas-beneficio-para-empresas-acaba-em-2032"
+        }
+      ]
+    },
+    {
+      "slug": "aluguel-de-lanchas-bate-recorde-na-virada-no-litoral-catarinense",
+      "formato": "Notícia",
+      "titulo": "Aluguel de lanchas bate recorde na virada no litoral catarinense, com mais de 46 embarcações de uma só empresa no mar",
+      "resumo": "A Safety Yachts, que opera em Balneário Camboriú, Porto Belo e Florianópolis, registrou o maior volume de locações em 12 anos de atuação.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de lancha navegando em mar azul. O turismo náutico cresce no litoral de SC.",
+        "id": "aluguel-de-lanchas-bate-recorde-na-virada-no-litoral-catarinense",
+        "evitar": [
+          "pixabay:7319904"
+        ]
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "46",
+        "legenda": "lanchas de uma mesma empresa no mar durante a virada de 2027 no litoral catarinense"
+      },
+      "corpo": [
+        {
+          "p": "Enquanto milhares de pessoas acompanharam a chegada de 2027 nas praias de Santa Catarina, outras escolheram o mar. A Safety Yachts, empresa de turismo náutico que opera em Balneário Camboriú, Porto Belo e Florianópolis, colocou mais de 46 lanchas na água durante as comemorações."
+        },
+        {
+          "h": "Maior movimento em 12 anos"
+        },
+        {
+          "p": "Segundo a empresa, foi o maior volume de locações em 12 anos de atividade. Famílias e grupos de amigos alugaram as embarcações para assistir aos shows de fogos diretamente do mar."
+        },
+        {
+          "h": "Temporada de verão"
+        },
+        {
+          "p": "O resultado acompanha a intensa movimentação turística no litoral catarinense no verão, quando o aluguel de lanchas se torna uma das opções de lazer mais procuradas por moradores e visitantes."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "O turismo náutico é um dos motores do alto padrão no litoral catarinense. A procura por lanchas sustenta marinas, serviços e a valorização de imóveis perto do mar."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "ND Mais: Empresa de SC coloca mais de 46 lanchas no mar durante virada de ano e bate recorde",
+          "url": "https://ndmais.com.br/turismo/empresa-de-sc-coloca-mais-de-46-lanchas-no-mar-durante-virada-de-ano-e-bate-recorde-historico-com-mais-de-2-mil-embarcacoes-de-luxo-alugadas-em-um-dia/"
+        }
+      ]
+    },
+    {
+      "slug": "porto-de-sao-francisco-do-sul-planta-210-mil-mudas-de-restinga-em-itapoa",
+      "formato": "Notícia",
+      "titulo": "Porto de São Francisco do Sul planta 210 mil mudas de restinga em Itapoá e cria programa ambiental integrado da Babitonga",
+      "resumo": "As ações acompanham a dragagem de aprofundamento do canal de acesso à baía. A meta é chegar a 300 mil mudas em 31 áreas da orla.",
+      "foto": {
+        "legenda": "Imagem ilustrativa de vegetação de restinga sobre dunas à beira-mar. A Baía da Babitonga fica no Norte de SC.",
+        "id": "porto-de-sao-francisco-do-sul-planta-210-mil-mudas-de-restinga-em-itapoa"
+      },
+      "visual": {
+        "tipo": "numero",
+        "valor": "210 mil",
+        "legenda": "mudas nativas de restinga plantadas na orla de Itapoá, de uma meta de 300 mil"
+      },
+      "corpo": [
+        {
+          "p": "O Porto de São Francisco do Sul, no Norte de Santa Catarina, já plantou 210 mil mudas de seis espécies nativas de restinga em 31 áreas da orla de Itapoá. O trabalho acompanha o projeto de dragagem de aprofundamento do canal de acesso à Baía da Babitonga, e a meta é chegar a 300 mil mudas."
+        },
+        {
+          "h": "Dunas e passarelas"
+        },
+        {
+          "p": "O projeto também prevê um sistema contínuo de dunas de até 1,5 metro de altura e cerca de 26 metros de largura, com cercas ecológicas, passarelas elevadas e sinalização. Como compensação ambiental, o porto destinou R$ 443 mil para comprar dois imóveis dentro do Parque Estadual Acaraí."
+        },
+        {
+          "h": "Monitoramento conjunto"
+        },
+        {
+          "p": "O porto também coordena, com o Ibama, o Programa de Monitoramento Ambiental Integrado, que reúne os terminais do Complexo Portuário da Babitonga em 17 frentes, da fauna e flora à qualidade da água e do ar. A baía abriga a maior área de manguezais de Santa Catarina."
+        },
+        {
+          "h": "O que isso significa para o investidor"
+        },
+        {
+          "p": "A dragagem do canal permite receber navios maiores e fortalece o complexo portuário do Norte catarinense. A recuperação da orla de Itapoá protege a praia e o valor dos imóveis próximos."
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Governo de SC: Retrospectiva 2026 do Porto de São Francisco do Sul",
+          "url": "https://noticias.sc.gov.br/retrospectiva-2026-porto-de-sao-francisco-do-sul"
+        }
+      ]
+    }
+  ]
+}
